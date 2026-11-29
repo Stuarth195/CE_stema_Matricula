@@ -1,33 +1,43 @@
-:- module(incompatibilidades, [
-    cumple_incompatibilidades/2,
-    cursos_incompatibles/3
+
+:- module(evaluador, [
+    evaluar_combinacion/4
 ]).
 
-:- use_module(library(lists)).
+:- use_module('balance_Carrera.pl').
+:- use_module('Limite_Area.pl').
+:- use_module('Incompatibilidades.pl').
 
 
-% Comprueba la incompatibilidad en ambos sentidos.
-% Basta con declarar el par una sola vez en las politicas.
+% Predicado principal del motor logico.
+% evaluar_combinacion(+Cursos, +Politicas, -Cumple, -Razon).
 
-cursos_incompatibles(Codigo1, Codigo2, Politicas) :-
-    member(incompatibles(Codigo1, Codigo2), Politicas).
-
-cursos_incompatibles(Codigo1, Codigo2, Politicas) :-
-    member(incompatibles(Codigo2, Codigo1), Politicas).
-
-
-% Detecta un par incompatible dentro de la combinacion.
-% Cada curso se compara solamente con los que le siguen.
-
-existe_incompatibilidad([curso(Codigo1, _, _, _, _) | Resto], Politicas) :-
-    member(curso(Codigo2, _, _, _, _), Resto),
-    cursos_incompatibles(Codigo1, Codigo2, Politicas).
-
-existe_incompatibilidad([_ | Resto], Politicas) :-
-    existe_incompatibilidad(Resto, Politicas).
+evaluar_combinacion(Cursos, Politicas, Cumple, Razon) :-
+    resultado(Cursos, Politicas, CumpleReal, RazonReal),
+    Cumple = CumpleReal,
+    Razon = RazonReal.
 
 
-% La regla se cumple si no existe ningun par incompatible.
+% Regla 1: Balance de creditos entre carreras.
 
-cumple_incompatibilidades(Cursos, Politicas) :-
-    \+ existe_incompatibilidad(Cursos, Politicas).
+resultado(Cursos, Politicas, false, balance_carreras) :-
+    \+ cumple_balance(Cursos, Politicas),
+    !.
+
+
+% Regla 2: Limite de cursos por area.
+
+resultado(Cursos, Politicas, false, limite_area) :-
+    \+ cumple_limite_area(Cursos, Politicas),
+    !.
+
+
+% Regla 3: Incompatibilidades entre cursos.
+
+resultado(Cursos, Politicas, false, incompatibilidad) :-
+    \+ cumple_incompatibilidades(Cursos, Politicas),
+    !.
+
+
+% Si ninguna regla falla, la combinacion es valida.
+
+resultado(_, _, true, ninguna).
