@@ -1,7 +1,7 @@
 using System;
 using System.Collections.Generic;
 using System.Drawing;
-using System.Linq;
+using System.Diagnostics;
 using System.Windows.Forms;
 
 namespace CEstema_Matricula_GUI
@@ -38,47 +38,29 @@ namespace CEstema_Matricula_GUI
         private OpenFileDialog dialogo_SeleccionArchivo;
         private ToolTip ayuda_Controles;
 
-        // INTEGRACION: esta coleccion es una copia para presentar datos en la interfaz.
-        // El controlador externo debe conservar el modelo real de David y solicitar el ordenamiento a Claudio.
-        // No usar esta lista para validar reglas academicas ni generar combinaciones nuevas.
-        private readonly List<CombinacionVista> combinaciones = new List<CombinacionVista>();
-        private bool actualizandoCombinaciones;
-        private bool actualizandoCriterios;
-        private bool datosPresentados;
+        // Bloquean los eventos durante actualizaciones programáticas.
+        private bool actualizandoCombinaciones = true;
+        private bool actualizandoCriterios = true;
 
-        // Puntos de conexión para el Adapter de David y las Strategy de Claudio.
-        // TODO [01 - CARGA EXTERNA]: en ControladorInterfaz.cs suscribir:
-        // interfaz.ArchivoSeleccionado += CargarArchivo;
-        // CargarArchivo(ruta) debe llamar al Adapter de David, adaptar los resultados al modelo de vista
-        // y devolverlos a la interfaz mediante interfaz.MostrarCombinaciones(resultadosVista).
-        // El Form solo comunica la ruta; no lee ni deserializa el archivo.
+        // Notifica la ruta del archivo seleccionado.
         public event Action<string> ArchivoSeleccionado;
-        // TODO [02 - ORDENAMIENTO EXTERNO]: en ControladorInterfaz.cs suscribir:
-        // interfaz.CriterioSeleccionado += OrdenarCombinaciones;
-        // OrdenarCombinaciones(criterio) debe elegir la Strategy de Claudio por criterio.Identificador,
-        // ordenar el modelo real y llamar a interfaz.MostrarCombinaciones(resultadosOrdenadosVista).
+
+        // Notifica el criterio de ordenamiento seleccionado.
         public event Action<CriterioOrdenVista> CriterioSeleccionado;
 
         public Form1()
         {
             InitializeComponent();
-            // CONSERVAR: construccion visual solamente. Crear el controlador fuera de Form1 (Program.cs).
-            // Ejemplo futuro en Program.cs: crear Form1, conectar ControladorInterfaz y ejecutar Application.Run(formulario).
             ConstruirInterfaz();
+            actualizandoCombinaciones = false;
+            actualizandoCriterios = false;
             Load -= Form1_Load;
             Load += Form1_Load;
         }
 
         private void Form1_Load(object sender, EventArgs e)
         {
-            if (!datosPresentados)
-            {
-                // TODO [03 - INICIO REAL / CAMBIAR AQUI]: retirar esta llamada y el mensaje de demostracion
-                // cuando la carga real este conectada. Si se desea carga automatica, solicitarla al controlador externo.
-                // Si la carga es manual, iniciar con la lista vacia y esperar el boton Cargar archivo.
-                CargarDatosDemostracion(); // Eliminar esta llamada cuando esté conectado el modelo real.
-                MostrarEstado("Modo demostración · Los datos son simulados.");
-            }
+            Debug.WriteLine("[INFO] Formulario iniciado.");
         }
 
         private void ConstruirInterfaz()
@@ -123,15 +105,6 @@ namespace CEstema_Matricula_GUI
             Controls.Add(tabla_DistribucionPrincipal);
             ResumeLayout(true);
 
-            // TODO [04 - CRITERIOS REALES / CAMBIAR AQUI]: estos criterios son provisionales.
-            // Cuando Claudio confirme los criterios, quitar este bloque de prueba y hacer que el controlador
-            // invoque interfaz.ConfigurarCriterios(criteriosDisponibles) con los identificadores reales.
-            // ConfigurarCriterios no ejecuta el ordenamiento inicial; el controlador puede aplicarlo al cargar datos.
-            ConfigurarCriterios(new[]
-            {
-                new CriterioOrdenVista("dias", "Menos días en el TEC"),
-                new CriterioOrdenVista("huecos", "Menos huecos entre clases")
-            });
         }
 
         private void ConstruirEncabezado()
@@ -173,8 +146,7 @@ namespace CEstema_Matricula_GUI
             boton_CargarArchivo.FlatAppearance.BorderSize = 0;
             boton_CargarArchivo.FlatAppearance.MouseOverBackColor = PaletaVisual.AcentoHover;
             boton_CargarArchivo.FlatAppearance.MouseDownBackColor = PaletaVisual.Acento;
-            // CONEXION DEL BOTON: este evento llama al metodo visual de seleccion de archivo (TODO 01/05).
-            // Conservar aunque el boton cambie de posicion; la lectura real va fuera de Form1.
+            // Asociar el evento de selección de archivo.
             boton_CargarArchivo.Click += Boton_CargarArchivo_Click;
             ayuda_Controles.SetToolTip(boton_CargarArchivo, "Seleccionar el archivo de resultados de las etapas anteriores.");
 
@@ -195,8 +167,10 @@ namespace CEstema_Matricula_GUI
                 MaxDropDownItems = 10,
                 Margin = new Padding(0, 3, 0, 0)
             };
+            // El selector empieza vacío e inactivo hasta recibir datos reales.
+            combo_CriterioOrden.Enabled = false;
             combo_CriterioOrden.DrawItem += Combo_CriterioOrden_DrawItem;
-            // CONEXION DEL SELECTOR: notifica el criterio elegido a la logica externa (TODO 02/06).
+            // Asociar el evento de cambio de criterio.
             combo_CriterioOrden.SelectedIndexChanged += Combo_CriterioOrden_SelectedIndexChanged;
             tabla_Herramientas.Controls.Add(boton_CargarArchivo, 0, 0);
             tabla_Herramientas.Controls.Add(etiqueta_CriterioOrden, 1, 0);
@@ -247,11 +221,7 @@ namespace CEstema_Matricula_GUI
             pestana_CombinacionesRechazadas.Controls.Add(lista_CombinacionesRechazadas);
             pestanas_Combinaciones.TabPages.Add(pestana_CombinacionesValidas);
             pestanas_Combinaciones.TabPages.Add(pestana_CombinacionesRechazadas);
-            // CONEXION DEL FILTRO VISUAL: cambiar de pestana muestra las combinaciones ya clasificadas.
-            // No se recalculan las reglas de Prolog. Si luego se necesita un filtro funcional adicional,
-            // crear un evento propio para que el controlador aplique ese filtro fuera del Form.
             pestanas_Combinaciones.SelectedIndexChanged += Pestanas_Combinaciones_SelectedIndexChanged;
-            // CONEXION DE LAS LISTAS: seleccionar una combinacion actualiza su detalle y horario.
             lista_CombinacionesValidas.SelectedIndexChanged += Lista_Combinaciones_SelectedIndexChanged;
             lista_CombinacionesRechazadas.SelectedIndexChanged += Lista_Combinaciones_SelectedIndexChanged;
 
@@ -301,182 +271,458 @@ namespace CEstema_Matricula_GUI
             etiqueta_ResumenHorario = CrearEtiqueta("etiqueta_ResumenHorario", "Seleccioná una combinación", 9f, false, PaletaVisual.TextoSecundario);
             etiqueta_ResumenHorario.AutoEllipsis = true;
             control_HorarioSemanal = new HorarioControl { Margin = new Padding(0, 4, 0, 0) };
+            // Estado visual inicial: sin bloques de cursos.
+            control_HorarioSemanal.MostrarHorario(null, "No hay una combinación seleccionada.");
             tabla_Horario.Controls.Add(etiqueta_TituloHorario, 0, 0);
             tabla_Horario.Controls.Add(etiqueta_ResumenHorario, 0, 1);
             tabla_Horario.Controls.Add(control_HorarioSemanal, 0, 2);
             tabla_Contenido.Controls.Add(tabla_Horario, 1, 0);
         }
 
-        // API pública de presentación: admite cualquier cantidad de combinaciones.
-        // Invocar en el hilo de interfaz de WinForms.
-        // TODO [07 - RECIBIR RESULTADOS]: el controlador llamara a este metodo despues de cargar,
-        // ordenar o aplicar un filtro externo. No cambiarlo por un lector de archivos ni un algoritmo de ordenamiento.
-        // Ejemplo: interfaz.MostrarCombinaciones(resultadosVista);
-        // Adaptar el modelo real de David a CombinacionVista fuera del formulario.
+        // ================================================================
+        // ================================================================
+
+        // Actualiza las listas respetando el orden recibido y conserva la selección.
+        // Debe ejecutarse en el hilo de interfaz.
         public void MostrarCombinaciones(IEnumerable<CombinacionVista> nuevasCombinaciones)
         {
-            List<CombinacionVista> entrada = (nuevasCombinaciones ?? Enumerable.Empty<CombinacionVista>())
-                .Where(combinacion => combinacion != null).ToList();
-            CombinacionVista anterior = ObtenerCombinacionSeleccionada();
-            int pestanaAnterior = pestanas_Combinaciones.SelectedIndex;
-            datosPresentados = true;
-            actualizandoCombinaciones = true;
-            lista_CombinacionesValidas.BeginUpdate();
-            lista_CombinacionesRechazadas.BeginUpdate();
             try
             {
-                combinaciones.Clear();
-                combinaciones.AddRange(entrada);
-                lista_CombinacionesValidas.Items.Clear();
-                lista_CombinacionesRechazadas.Items.Clear();
-                foreach (CombinacionVista combinacion in combinaciones)
+                // Materializar la colección antes de modificar los controles.
+                var entrada = new List<CombinacionVista>();
+                if (nuevasCombinaciones != null)
                 {
-                    // CONSERVAR: distribucion visual segun el estado que ya fue calculado por Prolog.
-                    // No es una validacion academica ni un algoritmo de filtrado del dominio.
-                    ListBox destino = combinacion.EsValida ? lista_CombinacionesValidas : lista_CombinacionesRechazadas;
-                    destino.Items.Add(combinacion);
-                }
-                ActualizarAnchoLista(lista_CombinacionesValidas);
-                ActualizarAnchoLista(lista_CombinacionesRechazadas);
-                int validas = lista_CombinacionesValidas.Items.Count;
-                int rechazadas = lista_CombinacionesRechazadas.Items.Count;
-                etiqueta_ResumenCombinaciones.Text = validas + " válidas  /  " + rechazadas + " rechazadas";
-                ayuda_Controles.SetToolTip(etiqueta_ResumenCombinaciones, etiqueta_ResumenCombinaciones.Text);
-                if (anterior != null)
-                {
-                    ListBox listaAnterior = anterior.EsValida ? lista_CombinacionesValidas : lista_CombinacionesRechazadas;
-                    int indice = -1;
-                    for (int i = 0; i < listaAnterior.Items.Count; i++)
+                    foreach (CombinacionVista combinacion in nuevasCombinaciones)
                     {
-                        if (((CombinacionVista)listaAnterior.Items[i]).Identificador == anterior.Identificador) { indice = i; break; }
-                    }
-                    if (indice >= 0)
-                    {
-                        pestanas_Combinaciones.SelectedIndex = anterior.EsValida ? 0 : 1;
-                        listaAnterior.SelectedIndex = indice;
+                        if (combinacion != null)
+                            entrada.Add(combinacion);
                     }
                 }
-                if (ObtenerCombinacionSeleccionada() == null)
+
+                CombinacionVista anterior = ObtenerCombinacionSeleccionada();
+                int pestanaAnterior = pestanas_Combinaciones.SelectedIndex;
+                bool estadoAnterior = actualizandoCombinaciones;
+                actualizandoCombinaciones = true;
+                try
                 {
-                    pestanas_Combinaciones.SelectedIndex = pestanaAnterior == 1 && rechazadas > 0 ? 1 : validas > 0 ? 0 : rechazadas > 0 ? 1 : 0;
-                    SeleccionarPrimeraCombinacionDisponible();
+                    lista_CombinacionesValidas.BeginUpdate();
+                    try
+                    {
+                        lista_CombinacionesRechazadas.BeginUpdate();
+                        try
+                        {
+                            // Reemplazar los elementos anteriores sin recalcular su estado.
+                            lista_CombinacionesValidas.Items.Clear();
+                            lista_CombinacionesRechazadas.Items.Clear();
+                            foreach (CombinacionVista combinacion in entrada)
+                            {
+                                ListBox destino = combinacion.EsValida
+                                    ? lista_CombinacionesValidas : lista_CombinacionesRechazadas;
+                                destino.Items.Add(combinacion);
+                            }
+
+                            int validas = lista_CombinacionesValidas.Items.Count;
+                            int rechazadas = lista_CombinacionesRechazadas.Items.Count;
+                            etiqueta_ResumenCombinaciones.Text =
+                                validas + " válidas / " + rechazadas + " rechazadas";
+                            ayuda_Controles.SetToolTip(etiqueta_ResumenCombinaciones,
+                                etiqueta_ResumenCombinaciones.Text);
+                            ActualizarAnchoLista(lista_CombinacionesValidas);
+                            ActualizarAnchoLista(lista_CombinacionesRechazadas);
+                            ActualizarDisponibilidadOrden();
+
+                            // Buscar la selección anterior por identificador.
+                            if (anterior != null)
+                            {
+                                ListBox destino = anterior.EsValida
+                                    ? lista_CombinacionesValidas : lista_CombinacionesRechazadas;
+                                for (int i = 0; i < destino.Items.Count; i++)
+                                {
+                                    CombinacionVista actual = destino.Items[i] as CombinacionVista;
+                                    if (actual != null && actual.Identificador == anterior.Identificador)
+                                    {
+                                        pestanas_Combinaciones.SelectedIndex = anterior.EsValida ? 0 : 1;
+                                        destino.SelectedIndex = i;
+                                        break;
+                                    }
+                                }
+                            }
+
+                            // Seleccionar la primera combinación disponible si es necesario.
+                            if (ObtenerCombinacionSeleccionada() == null)
+                            {
+                                if (pestanaAnterior == 1 && rechazadas > 0)
+                                    pestanas_Combinaciones.SelectedIndex = 1;
+                                else if (validas > 0)
+                                    pestanas_Combinaciones.SelectedIndex = 0;
+                                else if (rechazadas > 0)
+                                    pestanas_Combinaciones.SelectedIndex = 1;
+                                else
+                                    pestanas_Combinaciones.SelectedIndex = 0;
+
+                                SeleccionarPrimeraCombinacionDisponible();
+                            }
+
+                            Debug.WriteLine("[INFO] Válidas: " + validas);
+                            Debug.WriteLine("[INFO] Rechazadas: " + rechazadas);
+                        }
+                        finally
+                        {
+                            lista_CombinacionesRechazadas.EndUpdate();
+                        }
+                    }
+                    finally
+                    {
+                        lista_CombinacionesValidas.EndUpdate();
+                    }
                 }
+                finally
+                {
+                    actualizandoCombinaciones = estadoAnterior;
+                }
+
+                // Actualizar el detalle después de finalizar los cambios de selección.
+                MostrarSeleccionActual();
+                MostrarEstado(entrada.Count + " combinaciones disponibles.");
+                Debug.WriteLine("[OK] Combinaciones presentadas: " + entrada.Count);
+            }
+            catch (Exception ex)
+            {
+                Debug.WriteLine("[ERROR] MostrarCombinaciones: " + ex);
+                throw;
+            }
+        }
+
+        // Carga los criterios sin emitir eventos de cambio de selección.
+        public void ConfigurarCriterios(IEnumerable<CriterioOrdenVista> criterios)
+        {
+            bool estadoAnterior = actualizandoCriterios;
+            try
+            {
+                var entrada = new List<CriterioOrdenVista>();
+                if (criterios != null)
+                {
+                    foreach (CriterioOrdenVista criterio in criterios)
+                    {
+                        if (criterio != null)
+                            entrada.Add(criterio);
+                    }
+                }
+
+                actualizandoCriterios = true;
+                combo_CriterioOrden.BeginUpdate();
+                try
+                {
+                    combo_CriterioOrden.Items.Clear();
+                    foreach (CriterioOrdenVista criterio in entrada)
+                        combo_CriterioOrden.Items.Add(criterio);
+
+                    combo_CriterioOrden.SelectedIndex = entrada.Count > 0 ? 0 : -1;
+                    ActualizarDisponibilidadOrden();
+                }
+                finally
+                {
+                    combo_CriterioOrden.EndUpdate();
+                }
+                Debug.WriteLine("[OK] Criterios cargados: " + entrada.Count);
+            }
+            catch (Exception ex)
+            {
+                Debug.WriteLine("[ERROR] ConfigurarCriterios: " + ex);
+                throw;
             }
             finally
             {
-                lista_CombinacionesValidas.EndUpdate();
-                lista_CombinacionesRechazadas.EndUpdate();
-                actualizandoCombinaciones = false;
+                actualizandoCriterios = estadoAnterior;
             }
-            MostrarSeleccionActual();
-            MostrarEstado(combinaciones.Count + " combinaciones disponibles.");
         }
 
-        // ENTRADA DESDE EL CONTROLADOR: recibe las opciones disponibles de ordenamiento (TODO 04).
-        // Este metodo solo llena el ComboBox; no ejecuta ninguna Strategy.
-        public void ConfigurarCriterios(IEnumerable<CriterioOrdenVista> criterios)
+        // Habilita el selector únicamente cuando existen criterios y combinaciones.
+        private void ActualizarDisponibilidadOrden()
         {
-            actualizandoCriterios = true;
-            combo_CriterioOrden.BeginUpdate();
+            combo_CriterioOrden.Enabled = combo_CriterioOrden.Items.Count > 0 &&
+                (lista_CombinacionesValidas.Items.Count > 0 || lista_CombinacionesRechazadas.Items.Count > 0);
+            Debug.WriteLine("[INFO] Selector habilitado: " + combo_CriterioOrden.Enabled);
+        }
+
+        // Selecciona un criterio por identificador sin emitir eventos.
+        public void SeleccionarCriterio(string identificador)
+        {
+            bool estadoAnterior = actualizandoCriterios;
             try
             {
-                combo_CriterioOrden.Items.Clear();
-                foreach (CriterioOrdenVista criterio in criterios ?? Enumerable.Empty<CriterioOrdenVista>())
-                    if (criterio != null) combo_CriterioOrden.Items.Add(criterio);
-                combo_CriterioOrden.SelectedIndex = combo_CriterioOrden.Items.Count > 0 ? 0 : -1;
-                combo_CriterioOrden.Enabled = combo_CriterioOrden.Items.Count > 0;
+                actualizandoCriterios = true;
+                for (int i = 0; i < combo_CriterioOrden.Items.Count; i++)
+                {
+                    CriterioOrdenVista criterio = combo_CriterioOrden.Items[i] as CriterioOrdenVista;
+                    if (criterio != null && criterio.Identificador == identificador)
+                    {
+                        combo_CriterioOrden.SelectedIndex = i;
+                        Debug.WriteLine("[OK] Criterio establecido: " + identificador);
+                        return;
+                    }
+                }
+                Debug.WriteLine("[WARNING] Criterio no encontrado: " + identificador);
             }
-            finally { combo_CriterioOrden.EndUpdate(); actualizandoCriterios = false; }
+            catch (Exception ex)
+            {
+                Debug.WriteLine("[ERROR] SeleccionarCriterio: " + ex);
+                throw;
+            }
+            finally
+            {
+                actualizandoCriterios = estadoAnterior;
+            }
         }
 
-        // ENTRADA DESDE EL CONTROLADOR: mostrar mensajes de carga, errores o resultados de operaciones.
-        // Ejemplo: interfaz.MostrarEstado("Archivo cargado correctamente");
+        // Reemplaza los bloques del horario semanal.
+        public void MostrarHorario(IEnumerable<BloqueHorarioVista> bloques)
+        {
+            try
+            {
+                control_HorarioSemanal.MostrarHorario(bloques);
+                Debug.WriteLine("[OK] Horario actualizado.");
+            }
+            catch (Exception ex)
+            {
+                Debug.WriteLine("[ERROR] MostrarHorario: " + ex);
+                throw;
+            }
+        }
+
+        // Actualiza el texto y el color del estado de la combinación.
+        public void MostrarEstadoCombinacion(bool esValida)
+        {
+            etiqueta_EstadoCombinacion.Text = esValida
+                ? "Combinación válida" : "Combinación rechazada";
+            etiqueta_EstadoCombinacion.ForeColor = esValida
+                ? PaletaVisual.Valida : PaletaVisual.Rechazada;
+            Debug.WriteLine("[OK] Estado de combinación: " + esValida);
+        }
+
+        // Muestra el motivo de rechazo o la información recibida.
+        public void MostrarMotivoRechazo(string motivo)
+        {
+            texto_MotivoRechazo.Text = motivo ?? "";
+            Debug.WriteLine("[OK] Información de combinación actualizada.");
+        }
+
+        // Actualiza la barra de estado y su texto de ayuda.
         public void MostrarEstado(string mensaje)
         {
             etiqueta_EstadoAplicacion.Text = mensaje ?? "";
             ayuda_Controles.SetToolTip(etiqueta_EstadoAplicacion, etiqueta_EstadoAplicacion.Text);
+            Debug.WriteLine("[INFO] " + mensaje);
         }
 
+        // Presenta un error en la barra de estado y en un cuadro de diálogo.
+        public void MostrarError(string mensaje)
+        {
+            MostrarEstado(mensaje);
+            Debug.WriteLine("[ERROR] " + mensaje);
+            MessageBox.Show(this, mensaje, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+        }
+
+        // Restablece los campos de detalle y elimina los bloques anteriores.
+        private void LimpiarDetalleCombinacion()
+        {
+            etiqueta_EstadoCombinacion.Text = "Sin selección";
+            etiqueta_EstadoCombinacion.ForeColor = PaletaVisual.TextoSecundario;
+            texto_MotivoRechazo.Text = "No hay una combinación seleccionada.";
+            etiqueta_ResumenHorario.Text = "Seleccioná una combinación";
+            ayuda_Controles.SetToolTip(etiqueta_ResumenHorario, "");
+            control_HorarioSemanal.MostrarHorario(null, "No hay una combinación seleccionada.");
+        }
+
+        // Restablece las listas, los criterios y los campos de presentación.
+        public void LimpiarInterfaz()
+        {
+            try
+            {
+                MostrarCombinaciones(null);
+                ConfigurarCriterios(null);
+                etiqueta_ResumenCombinaciones.Text = "0 combinaciones";
+                ayuda_Controles.SetToolTip(etiqueta_ResumenCombinaciones, etiqueta_ResumenCombinaciones.Text);
+                MostrarEstado("Listo para cargar datos.");
+                Debug.WriteLine("[OK] Interfaz restablecida.");
+            }
+            catch (Exception ex)
+            {
+                Debug.WriteLine("[ERROR] LimpiarInterfaz: " + ex);
+                throw;
+            }
+        }
+
+        // Obtiene la lista correspondiente a la pestaña activa.
         private ListBox ObtenerListaActiva()
         {
             return pestanas_Combinaciones.SelectedTab == pestana_CombinacionesRechazadas
                 ? lista_CombinacionesRechazadas : lista_CombinacionesValidas;
         }
+
+        // Obtiene el objeto seleccionado de la lista activa.
         private CombinacionVista ObtenerCombinacionSeleccionada()
         {
             return ObtenerListaActiva().SelectedItem as CombinacionVista;
         }
+
+        // Selecciona el primer elemento si no existe una selección.
         private void SeleccionarPrimeraCombinacionDisponible()
         {
             ListBox lista = ObtenerListaActiva();
-            if (lista.SelectedIndex < 0 && lista.Items.Count > 0) lista.SelectedIndex = 0;
-        }
-        private void MostrarSeleccionActual()
-        {
-            CombinacionVista combinacion = ObtenerCombinacionSeleccionada();
-            if (combinacion == null)
-            {
-                etiqueta_EstadoCombinacion.Text = "Sin selección";
-                etiqueta_EstadoCombinacion.ForeColor = PaletaVisual.TextoSecundario;
-                texto_MotivoRechazo.Text = "No hay combinaciones en esta pestaña.";
-                etiqueta_ResumenHorario.Text = "Seleccioná una combinación";
-                control_HorarioSemanal.MostrarHorario(null, "No hay una combinación seleccionada.");
-                return;
-            }
-            // CONSERVAR: mostrar el estado y el motivo que llegaron desde el modelo de datos.
-            // Si David cambia su modelo, adaptar los datos antes de llamar a MostrarCombinaciones.
-            etiqueta_EstadoCombinacion.Text = combinacion.EsValida ? "Combinación válida" : "Combinación rechazada";
-            etiqueta_EstadoCombinacion.ForeColor = combinacion.EsValida ? PaletaVisual.Valida : PaletaVisual.Rechazada;
-            texto_MotivoRechazo.Text = combinacion.EsValida ? "No se reportaron reglas incumplidas."
-                : string.IsNullOrWhiteSpace(combinacion.MotivoRechazo) ? "No se recibió un motivo de rechazo." : combinacion.MotivoRechazo;
-            etiqueta_ResumenHorario.Text = combinacion.ToString();
-            ayuda_Controles.SetToolTip(etiqueta_ResumenHorario, etiqueta_ResumenHorario.Text);
-            // CONSERVAR: el componente dibuja los bloques ya recibidos, no calcula choques.
-            control_HorarioSemanal.MostrarHorario(combinacion.Bloques);
+            if (lista.SelectedIndex < 0 && lista.Items.Count > 0)
+                lista.SelectedIndex = 0;
         }
 
-        // TODO [05 - BOTON CARGAR ARCHIVO]: punto de salida de la ruta hacia el controlador externo.
-        // No introducir aqui la lectura del JSON, el Adapter ni la ejecucion de otras etapas.
+        // Actualiza el estado, el motivo y el horario de la selección actual.
+        private void MostrarSeleccionActual()
+        {
+            try
+            {
+                CombinacionVista combinacion = ObtenerCombinacionSeleccionada();
+                if (combinacion == null)
+                {
+                    LimpiarDetalleCombinacion();
+                    Debug.WriteLine("[INFO] Sin combinación seleccionada.");
+                    return;
+                }
+
+                MostrarEstadoCombinacion(combinacion.EsValida);
+                MostrarMotivoRechazo(combinacion.EsValida
+                    ? "No se reportaron reglas incumplidas."
+                    : string.IsNullOrWhiteSpace(combinacion.MotivoRechazo)
+                        ? "No se recibió un motivo de rechazo." : combinacion.MotivoRechazo);
+
+                etiqueta_ResumenHorario.Text = combinacion.ToString();
+                ayuda_Controles.SetToolTip(etiqueta_ResumenHorario, etiqueta_ResumenHorario.Text);
+                MostrarHorario(combinacion.Bloques);
+                Debug.WriteLine("[OK] Combinación seleccionada: " + combinacion.Identificador);
+            }
+            catch (Exception ex)
+            {
+                Debug.WriteLine("[ERROR] MostrarSeleccionActual: " + ex);
+                throw;
+            }
+        }
+
+        // ================================================================
+        // EVENTOS DEL USUARIO
+        // ================================================================
+
+        // Obtiene la ruta seleccionada y notifica el evento correspondiente.
         private void Boton_CargarArchivo_Click(object sender, EventArgs e)
         {
-            if (dialogo_SeleccionArchivo.ShowDialog(this) != DialogResult.OK) return;
-            Action<string> receptor = ArchivoSeleccionado;
-            // TODO [05 - CAMBIAR AQUI SOLO SI ES NECESARIO]: este mensaje es un aviso provisional.
-            // Al suscribir CargarArchivo al evento ArchivoSeleccionado, se ejecuta el else automaticamente.
-            // El controlador recibe FileName, procesa el archivo y retorna los resultados mediante MostrarCombinaciones.
-            if (receptor == null)
-                MostrarEstado("Archivo seleccionado: " + dialogo_SeleccionArchivo.FileName + " · Adapter pendiente de conexión.");
-            else receptor(dialogo_SeleccionArchivo.FileName);
+            try
+            {
+                if (dialogo_SeleccionArchivo.ShowDialog(this) != DialogResult.OK)
+                {
+                    Debug.WriteLine("[INFO] Selección de archivo cancelada.");
+                    return;
+                }
+
+                string rutaArchivo = dialogo_SeleccionArchivo.FileName;
+                Debug.WriteLine("[OK] Ruta obtenida: " + rutaArchivo);
+
+                Action<string> receptor = ArchivoSeleccionado;
+                if (receptor != null)
+                {
+                    Debug.WriteLine("[INFO] Enviando ruta al controlador.");
+                    receptor.Invoke(rutaArchivo);
+                    Debug.WriteLine("[OK] Evento de archivo notificado.");
+                }
+                else
+                {
+                    Debug.WriteLine("[WARNING] Controlador no conectado.");
+                    MostrarEstado("Controlador no conectado.");
+                }
+            }
+            catch (Exception ex)
+            {
+                Debug.WriteLine("[ERROR] Boton_CargarArchivo_Click: " + ex);
+                MostrarError("Error al seleccionar el archivo: " + ex.Message);
+            }
         }
-        // TODO [06 - CAMBIO DE CRITERIO]: punto de salida del criterio hacia el controlador externo.
-        // No escribir aqui los algoritmos de ordenamiento ni instanciar las Strategy.
+
+        // Obtiene el criterio seleccionado y notifica su cambio.
         private void Combo_CriterioOrden_SelectedIndexChanged(object sender, EventArgs e)
         {
-            if (actualizandoCriterios) return;
-            CriterioOrdenVista criterio = combo_CriterioOrden.SelectedItem as CriterioOrdenVista;
-            if (criterio == null) return;
-            Action<CriterioOrdenVista> receptor = CriterioSeleccionado;
-            // TODO [06 - CAMBIAR AQUI SOLO SI ES NECESARIO]: aviso provisional mientras no exista controlador.
-            // Al suscribir OrdenarCombinaciones al evento CriterioSeleccionado, se ejecuta el else automaticamente.
-            // El controlador llama a Claudio y devuelve los resultados por MostrarCombinaciones.
-            if (receptor == null) MostrarEstado("Criterio elegido: " + criterio.Nombre + " · Strategy pendiente de conexión.");
-            else receptor(criterio);
+            if (actualizandoCriterios)
+                return;
+
+            try
+            {
+                CriterioOrdenVista criterio = combo_CriterioOrden.SelectedItem as CriterioOrdenVista;
+                if (criterio == null)
+                {
+                    Debug.WriteLine("[INFO] Ningún criterio seleccionado.");
+                    return;
+                }
+
+                Debug.WriteLine("[OK] Criterio seleccionado: " + criterio.Nombre);
+                Debug.WriteLine("[INFO] Identificador: " + criterio.Identificador);
+                Action<CriterioOrdenVista> receptor = CriterioSeleccionado;
+                if (receptor != null)
+                {
+                    receptor.Invoke(criterio);
+                    Debug.WriteLine("[OK] Evento de criterio notificado.");
+                }
+                else
+                {
+                    Debug.WriteLine("[WARNING] Controlador no conectado.");
+                    MostrarEstado("Controlador no conectado.");
+                }
+            }
+            catch (Exception ex)
+            {
+                Debug.WriteLine("[ERROR] Combo_CriterioOrden_SelectedIndexChanged: " + ex);
+                MostrarError("Error al cambiar de criterio: " + ex.Message);
+            }
         }
-        // CONSERVAR: cambiar entre validas/rechazadas es solo una operacion de presentacion.
-        // Si se incorpora otro filtro funcional, notificarlo mediante un evento al controlador externo.
+
+        // Actualiza la selección al cambiar de pestaña.
         private void Pestanas_Combinaciones_SelectedIndexChanged(object sender, EventArgs e)
         {
-            if (actualizandoCombinaciones) return;
-            actualizandoCombinaciones = true;
-            try { SeleccionarPrimeraCombinacionDisponible(); }
-            finally { actualizandoCombinaciones = false; }
-            MostrarSeleccionActual();
+            if (actualizandoCombinaciones)
+                return;
+
+            try
+            {
+                actualizandoCombinaciones = true;
+                SeleccionarPrimeraCombinacionDisponible();
+                MostrarSeleccionActual();
+                Debug.WriteLine("[OK] Pestaña seleccionada: " + pestanas_Combinaciones.SelectedTab?.Text);
+            }
+            catch (Exception ex)
+            {
+                Debug.WriteLine("[ERROR] Pestanas_Combinaciones_SelectedIndexChanged: " + ex);
+                MostrarError("Error al cambiar de pestaña: " + ex.Message);
+            }
+            finally
+            {
+                actualizandoCombinaciones = false;
+            }
         }
-        // CONSERVAR: seleccion visual. Ya tenemos la combinacion y sus bloques; no hace falta consultar Prolog.
+
+        // Actualiza el detalle cuando cambia la selección de la lista activa.
         private void Lista_Combinaciones_SelectedIndexChanged(object sender, EventArgs e)
         {
-            if (!actualizandoCombinaciones && ReferenceEquals(sender, ObtenerListaActiva())) MostrarSeleccionActual();
+            if (actualizandoCombinaciones)
+                return;
+
+            try
+            {
+                if (ReferenceEquals(sender, ObtenerListaActiva()))
+                    MostrarSeleccionActual();
+            }
+            catch (Exception ex)
+            {
+                Debug.WriteLine("[ERROR] Lista_Combinaciones_SelectedIndexChanged: " + ex);
+                MostrarError("Error al seleccionar la combinación: " + ex.Message);
+            }
         }
+
+        // ================================================================
+        // ================================================================
 
         private static TableLayoutPanel CrearTabla(string nombre, Color fondo, int columnas, int filas)
         {
@@ -525,6 +771,7 @@ namespace CEstema_Matricula_GUI
             lista.DrawItem += Lista_Combinaciones_DrawItem;
             return lista;
         }
+        // Ajusta el ancho del desplazamiento horizontal al contenido.
         private static void ActualizarAnchoLista(ListBox lista)
         {
             int ancho = 0;
@@ -565,36 +812,6 @@ namespace CEstema_Matricula_GUI
             TextRenderer.DrawText(e.Graphics, combo_CriterioOrden.Items[e.Index].ToString(), e.Font, area, PaletaVisual.Texto,
                 TextFormatFlags.VerticalCenter | TextFormatFlags.Left | TextFormatFlags.EndEllipsis | TextFormatFlags.NoPrefix);
             if ((e.State & DrawItemState.Focus) != 0) e.DrawFocusRectangle();
-        }
-
-        // Datos exclusivamente visuales. No generan combinaciones ni validan reglas.
-        // TODO [08 - RETIRAR DEMOSTRACION]: cuando se conecten los datos reales, dejar de llamar a este metodo
-        // (ver Form1_Load, TODO 03). Se puede eliminar por completo una vez probada la integracion.
-        private void CargarDatosDemostracion()
-        {
-            BloqueHorarioVista[] horarioA =
-            {
-                new BloqueHorarioVista("CE1106", "Paradigmas de Programación", "01", DayOfWeek.Monday, new TimeSpan(7, 0, 0), new TimeSpan(9, 0, 0)),
-                new BloqueHorarioVista("CE1106", "Paradigmas de Programación", "01", DayOfWeek.Wednesday, new TimeSpan(7, 0, 0), new TimeSpan(9, 0, 0)),
-                new BloqueHorarioVista("DEMO02", "Álgebra Lineal", "02", DayOfWeek.Tuesday, new TimeSpan(9, 30, 0), new TimeSpan(11, 0, 0)),
-                new BloqueHorarioVista("DEMO02", "Álgebra Lineal", "02", DayOfWeek.Thursday, new TimeSpan(9, 30, 0), new TimeSpan(11, 0, 0)),
-                new BloqueHorarioVista("DEMO03", "Física General", "03", DayOfWeek.Friday, new TimeSpan(13, 0, 0), new TimeSpan(15, 0, 0)),
-                new BloqueHorarioVista("DEMO04", "Laboratorio de Computadores", "01", DayOfWeek.Monday, new TimeSpan(17, 0, 0), new TimeSpan(18, 30, 0))
-            };
-            BloqueHorarioVista[] horarioB =
-            {
-                new BloqueHorarioVista("CE1106", "Paradigmas de Programación", "02", DayOfWeek.Tuesday, new TimeSpan(7, 0, 0), new TimeSpan(9, 0, 0)),
-                new BloqueHorarioVista("CE1106", "Paradigmas de Programación", "02", DayOfWeek.Thursday, new TimeSpan(7, 0, 0), new TimeSpan(9, 0, 0)),
-                new BloqueHorarioVista("DEMO02", "Álgebra Lineal", "04", DayOfWeek.Friday, new TimeSpan(10, 0, 0), new TimeSpan(12, 0, 0)),
-                new BloqueHorarioVista("DEMO03", "Física General", "02", DayOfWeek.Friday, new TimeSpan(13, 0, 0), new TimeSpan(15, 0, 0))
-            };
-            MostrarCombinaciones(new[]
-            {
-                new CombinacionVista("Combinación 001", true, "", horarioA),
-                new CombinacionVista("Combinación 002", true, "", horarioB),
-                new CombinacionVista("Combinación 003", false, "Ejemplo simulado: se supera el límite permitido de cursos de un área académica.", horarioA),
-                new CombinacionVista("Combinación 004", false, "Ejemplo simulado: incompatibilidad entre dos cursos.", horarioB)
-            });
         }
 
         protected override void OnFormClosed(FormClosedEventArgs e)
