@@ -1,0 +1,48 @@
+{
+  "carnet": "2024551101",
+  "nombre": "Estudiante IC 1",
+  "carrera": "Ingeniería en Computación",
+  "cursos_aprobados": [
+    "MA1403",
+    "IC1400",
+    "IC1802",
+    "IC1803",
+    "CI1106",
+    "MA1102",
+    "IC2001",
+    "IC2101",
+    "IC3101",
+    "CI1107",
+    "CI1230",
+    "MA1103",
+    "CI1231"
+  ],
+  "cursos_interes": [
+    {
+      "codigo": "IC3002",
+      "grupos": [1, 2]
+    },
+    {
+      "codigo": "IC4301",
+      "grupos": [1, 2]
+    },
+    {
+      "codigo": "IC5821",
+      "grupos": [1, 2]
+    },
+    {
+      "codigo": "MA2404",
+      "grupos": [1]
+    },
+    {
+      "codigo": "CS2101",
+      "grupos": [1]
+    },
+    {
+      "codigo": "IC4003",
+      "grupos": [1]
+    }
+  ],
+  "creditos_min": 12,
+  "creditos_max": 18
+}
