@@ -19,13 +19,15 @@
   (hasheq 'numero (Grupo-numero g)
           'bloques (map horario->jsexpr (Grupo-Horario-Grupo g))))
 
-;; 3. Convierte un Curso a JSExpr.
+;; 3. Convierte un Curso a JSExpr (propaga bloque y area hacia Prolog).
 (: curso->jsexpr (-> Curso JSExpr))
 (define (curso->jsexpr c)
   (hasheq 'carrera (Curso-carrera c)
           'codigo (Curso-codigo c)
           'nombre (Curso-nombre c)
           'creditos (Curso-creditos c)
+          'bloque (Curso-bloque c)
+          'area (Curso-area c)
           'grupos (map grupo->jsexpr (Curso-grupos c))
           'requisitos (Curso-requisitos c)
           'correquisito (or (Curso-correquisito c) 'null)
@@ -41,7 +43,6 @@
             'grupo (grupo->jsexpr grupo))))
 
 ;; 5. Convierte una Combinacion a JSExpr.
-;; Los pares de UNA combinacion siguen siendo una lista finita.
 (: combinacion->jsexpr (-> Combinacion JSExpr))
 (define (combinacion->jsexpr comb)
   (hasheq 'pares (map par->jsexpr (Combinacion-pares comb))
@@ -61,7 +62,6 @@
        (for ([k keys] [i (in-naturals)])
          (for ([_ (in-range (+ nivel 1))])
            (display "  " port))
-         ;; write-json garantiza el escapado correcto de las claves.
          (write-json (symbol->string k) port)
          (display ": " port)
          (escribir-json-bonito (hash-ref val k) port (+ nivel 1))
@@ -93,9 +93,6 @@
        [else (write-json val port) (void)])]))
 
 ;; 6. Recorre una secuencia de combinaciones sin materializarla.
-;; Los streams de Racket son secuencias, por lo que pueden
-;; pasarse directamente.
-;; Se mantienen las comas correctas sin usar set!.
 (: escribir-combinaciones-stream
    (-> (Sequenceof Combinacion) Output-Port Void))
 (define (escribir-combinaciones-stream combinaciones port)
@@ -105,8 +102,7 @@
     (display "  " port)
     (escribir-json-bonito (combinacion->jsexpr comb) port 1)))
 
-;; 7. Exporta un stream u otra secuencia sin construir
-;; una lista completa.
+;; 7. Exporta un stream u otra secuencia sin construir una lista completa.
 (: exportar-combinaciones-json
    (-> String (Sequenceof Combinacion) Void))
 (define (exportar-combinaciones-json ruta combinaciones)
