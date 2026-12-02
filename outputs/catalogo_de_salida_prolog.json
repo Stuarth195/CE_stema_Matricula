@@ -1,1 +1,3304 @@
-[]
+{
+  "combinaciones": [
+    {
+      "bloque_max":6,
+      "bloque_min":6,
+      "creditos_totales":18,
+      "cumple":false,
+      "cursos": [
+	{
+	  "area":"computacion",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1108",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1109",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1110",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE4301",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"humanidades",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CI3203",
+	  "creditos":2,
+	  "grupo":1
+	}
+      ],
+      "dispersion_bloques":0,
+      "id":1,
+      "razon":"incompatibilidad"
+    },
+    {
+      "bloque_max":6,
+      "bloque_min":6,
+      "creditos_totales":16,
+      "cumple":false,
+      "cursos": [
+	{
+	  "area":"computacion",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1108",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1109",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1110",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE4301",
+	  "creditos":4,
+	  "grupo":1
+	}
+      ],
+      "dispersion_bloques":0,
+      "id":2,
+      "razon":"incompatibilidad"
+    },
+    {
+      "bloque_max":6,
+      "bloque_min":5,
+      "creditos_totales":17,
+      "cumple":false,
+      "cursos": [
+	{
+	  "area":"computacion",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1108",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1109",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1110",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"gestion",
+	  "bloque":5,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"PI5516",
+	  "creditos":3,
+	  "grupo":2
+	},
+	{
+	  "area":"humanidades",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CI3203",
+	  "creditos":2,
+	  "grupo":1
+	}
+      ],
+      "dispersion_bloques":1,
+      "id":3,
+      "razon":"incompatibilidad"
+    },
+    {
+      "bloque_max":7,
+      "bloque_min":5,
+      "creditos_totales":18,
+      "cumple":false,
+      "cursos": [
+	{
+	  "area":"computacion",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1108",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1109",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1110",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"gestion",
+	  "bloque":5,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"PI5516",
+	  "creditos":3,
+	  "grupo":2
+	},
+	{
+	  "area":"computacion",
+	  "bloque":7,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1111",
+	  "creditos":3,
+	  "grupo":1
+	}
+      ],
+      "dispersion_bloques":2,
+      "id":4,
+      "razon":"incompatibilidad"
+    },
+    {
+      "bloque_max":6,
+      "bloque_min":5,
+      "creditos_totales":15,
+      "cumple":false,
+      "cursos": [
+	{
+	  "area":"computacion",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1108",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1109",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1110",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"gestion",
+	  "bloque":5,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"PI5516",
+	  "creditos":3,
+	  "grupo":2
+	}
+      ],
+      "dispersion_bloques":1,
+      "id":5,
+      "razon":"incompatibilidad"
+    },
+    {
+      "bloque_max":7,
+      "bloque_min":6,
+      "creditos_totales":17,
+      "cumple":false,
+      "cursos": [
+	{
+	  "area":"computacion",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1108",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1109",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1110",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"humanidades",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CI3203",
+	  "creditos":2,
+	  "grupo":1
+	},
+	{
+	  "area":"computacion",
+	  "bloque":7,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1111",
+	  "creditos":3,
+	  "grupo":1
+	}
+      ],
+      "dispersion_bloques":1,
+      "id":6,
+      "razon":"incompatibilidad"
+    },
+    {
+      "bloque_max":6,
+      "bloque_min":6,
+      "creditos_totales":14,
+      "cumple":false,
+      "cursos": [
+	{
+	  "area":"computacion",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1108",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1109",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1110",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"humanidades",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CI3203",
+	  "creditos":2,
+	  "grupo":1
+	}
+      ],
+      "dispersion_bloques":0,
+      "id":7,
+      "razon":"incompatibilidad"
+    },
+    {
+      "bloque_max":7,
+      "bloque_min":6,
+      "creditos_totales":15,
+      "cumple":false,
+      "cursos": [
+	{
+	  "area":"computacion",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1108",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1109",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1110",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"computacion",
+	  "bloque":7,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1111",
+	  "creditos":3,
+	  "grupo":1
+	}
+      ],
+      "dispersion_bloques":1,
+      "id":8,
+      "razon":"incompatibilidad"
+    },
+    {
+      "bloque_max":6,
+      "bloque_min":6,
+      "creditos_totales":12,
+      "cumple":false,
+      "cursos": [
+	{
+	  "area":"computacion",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1108",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1109",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1110",
+	  "creditos":4,
+	  "grupo":1
+	}
+      ],
+      "dispersion_bloques":0,
+      "id":9,
+      "razon":"incompatibilidad"
+    },
+    {
+      "bloque_max":6,
+      "bloque_min":5,
+      "creditos_totales":17,
+      "cumple":true,
+      "cursos": [
+	{
+	  "area":"computacion",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1108",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1109",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE4301",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"gestion",
+	  "bloque":5,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"PI5516",
+	  "creditos":3,
+	  "grupo":2
+	},
+	{
+	  "area":"humanidades",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CI3203",
+	  "creditos":2,
+	  "grupo":1
+	}
+      ],
+      "dispersion_bloques":1,
+      "id":10,
+      "razon":"ninguna"
+    },
+    {
+      "bloque_max":7,
+      "bloque_min":5,
+      "creditos_totales":18,
+      "cumple":true,
+      "cursos": [
+	{
+	  "area":"computacion",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1108",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1109",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE4301",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"gestion",
+	  "bloque":5,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"PI5516",
+	  "creditos":3,
+	  "grupo":2
+	},
+	{
+	  "area":"computacion",
+	  "bloque":7,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1111",
+	  "creditos":3,
+	  "grupo":1
+	}
+      ],
+      "dispersion_bloques":2,
+      "id":11,
+      "razon":"ninguna"
+    },
+    {
+      "bloque_max":6,
+      "bloque_min":5,
+      "creditos_totales":15,
+      "cumple":true,
+      "cursos": [
+	{
+	  "area":"computacion",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1108",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1109",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE4301",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"gestion",
+	  "bloque":5,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"PI5516",
+	  "creditos":3,
+	  "grupo":2
+	}
+      ],
+      "dispersion_bloques":1,
+      "id":12,
+      "razon":"ninguna"
+    },
+    {
+      "bloque_max":7,
+      "bloque_min":6,
+      "creditos_totales":17,
+      "cumple":true,
+      "cursos": [
+	{
+	  "area":"computacion",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1108",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1109",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE4301",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"humanidades",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CI3203",
+	  "creditos":2,
+	  "grupo":1
+	},
+	{
+	  "area":"computacion",
+	  "bloque":7,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1111",
+	  "creditos":3,
+	  "grupo":1
+	}
+      ],
+      "dispersion_bloques":1,
+      "id":13,
+      "razon":"ninguna"
+    },
+    {
+      "bloque_max":6,
+      "bloque_min":6,
+      "creditos_totales":14,
+      "cumple":true,
+      "cursos": [
+	{
+	  "area":"computacion",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1108",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1109",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE4301",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"humanidades",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CI3203",
+	  "creditos":2,
+	  "grupo":1
+	}
+      ],
+      "dispersion_bloques":0,
+      "id":14,
+      "razon":"ninguna"
+    },
+    {
+      "bloque_max":7,
+      "bloque_min":6,
+      "creditos_totales":15,
+      "cumple":true,
+      "cursos": [
+	{
+	  "area":"computacion",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1108",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1109",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE4301",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"computacion",
+	  "bloque":7,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1111",
+	  "creditos":3,
+	  "grupo":1
+	}
+      ],
+      "dispersion_bloques":1,
+      "id":15,
+      "razon":"ninguna"
+    },
+    {
+      "bloque_max":6,
+      "bloque_min":6,
+      "creditos_totales":12,
+      "cumple":true,
+      "cursos": [
+	{
+	  "area":"computacion",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1108",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1109",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE4301",
+	  "creditos":4,
+	  "grupo":1
+	}
+      ],
+      "dispersion_bloques":0,
+      "id":16,
+      "razon":"ninguna"
+    },
+    {
+      "bloque_max":7,
+      "bloque_min":5,
+      "creditos_totales":16,
+      "cumple":true,
+      "cursos": [
+	{
+	  "area":"computacion",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1108",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1109",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"gestion",
+	  "bloque":5,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"PI5516",
+	  "creditos":3,
+	  "grupo":2
+	},
+	{
+	  "area":"humanidades",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CI3203",
+	  "creditos":2,
+	  "grupo":1
+	},
+	{
+	  "area":"computacion",
+	  "bloque":7,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1111",
+	  "creditos":3,
+	  "grupo":1
+	}
+      ],
+      "dispersion_bloques":2,
+      "id":17,
+      "razon":"ninguna"
+    },
+    {
+      "bloque_max":6,
+      "bloque_min":5,
+      "creditos_totales":13,
+      "cumple":true,
+      "cursos": [
+	{
+	  "area":"computacion",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1108",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1109",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"gestion",
+	  "bloque":5,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"PI5516",
+	  "creditos":3,
+	  "grupo":2
+	},
+	{
+	  "area":"humanidades",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CI3203",
+	  "creditos":2,
+	  "grupo":1
+	}
+      ],
+      "dispersion_bloques":1,
+      "id":18,
+      "razon":"ninguna"
+    },
+    {
+      "bloque_max":7,
+      "bloque_min":5,
+      "creditos_totales":14,
+      "cumple":true,
+      "cursos": [
+	{
+	  "area":"computacion",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1108",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1109",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"gestion",
+	  "bloque":5,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"PI5516",
+	  "creditos":3,
+	  "grupo":2
+	},
+	{
+	  "area":"computacion",
+	  "bloque":7,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1111",
+	  "creditos":3,
+	  "grupo":1
+	}
+      ],
+      "dispersion_bloques":2,
+      "id":19,
+      "razon":"ninguna"
+    },
+    {
+      "bloque_max":7,
+      "bloque_min":6,
+      "creditos_totales":13,
+      "cumple":true,
+      "cursos": [
+	{
+	  "area":"computacion",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1108",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1109",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"humanidades",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CI3203",
+	  "creditos":2,
+	  "grupo":1
+	},
+	{
+	  "area":"computacion",
+	  "bloque":7,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1111",
+	  "creditos":3,
+	  "grupo":1
+	}
+      ],
+      "dispersion_bloques":1,
+      "id":20,
+      "razon":"ninguna"
+    },
+    {
+      "bloque_max":6,
+      "bloque_min":5,
+      "creditos_totales":17,
+      "cumple":true,
+      "cursos": [
+	{
+	  "area":"computacion",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1108",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1110",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE4301",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"gestion",
+	  "bloque":5,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"PI5516",
+	  "creditos":3,
+	  "grupo":1
+	},
+	{
+	  "area":"humanidades",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CI3203",
+	  "creditos":2,
+	  "grupo":1
+	}
+      ],
+      "dispersion_bloques":1,
+      "id":21,
+      "razon":"ninguna"
+    },
+    {
+      "bloque_max":7,
+      "bloque_min":5,
+      "creditos_totales":18,
+      "cumple":true,
+      "cursos": [
+	{
+	  "area":"computacion",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1108",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1110",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE4301",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"gestion",
+	  "bloque":5,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"PI5516",
+	  "creditos":3,
+	  "grupo":1
+	},
+	{
+	  "area":"computacion",
+	  "bloque":7,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1111",
+	  "creditos":3,
+	  "grupo":1
+	}
+      ],
+      "dispersion_bloques":2,
+      "id":22,
+      "razon":"ninguna"
+    },
+    {
+      "bloque_max":6,
+      "bloque_min":5,
+      "creditos_totales":15,
+      "cumple":true,
+      "cursos": [
+	{
+	  "area":"computacion",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1108",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1110",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE4301",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"gestion",
+	  "bloque":5,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"PI5516",
+	  "creditos":3,
+	  "grupo":1
+	}
+      ],
+      "dispersion_bloques":1,
+      "id":23,
+      "razon":"ninguna"
+    },
+    {
+      "bloque_max":6,
+      "bloque_min":5,
+      "creditos_totales":17,
+      "cumple":true,
+      "cursos": [
+	{
+	  "area":"computacion",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1108",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1110",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE4301",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"gestion",
+	  "bloque":5,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"PI5516",
+	  "creditos":3,
+	  "grupo":2
+	},
+	{
+	  "area":"humanidades",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CI3203",
+	  "creditos":2,
+	  "grupo":1
+	}
+      ],
+      "dispersion_bloques":1,
+      "id":24,
+      "razon":"ninguna"
+    },
+    {
+      "bloque_max":7,
+      "bloque_min":5,
+      "creditos_totales":18,
+      "cumple":true,
+      "cursos": [
+	{
+	  "area":"computacion",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1108",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1110",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE4301",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"gestion",
+	  "bloque":5,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"PI5516",
+	  "creditos":3,
+	  "grupo":2
+	},
+	{
+	  "area":"computacion",
+	  "bloque":7,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1111",
+	  "creditos":3,
+	  "grupo":1
+	}
+      ],
+      "dispersion_bloques":2,
+      "id":25,
+      "razon":"ninguna"
+    },
+    {
+      "bloque_max":6,
+      "bloque_min":5,
+      "creditos_totales":15,
+      "cumple":true,
+      "cursos": [
+	{
+	  "area":"computacion",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1108",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1110",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE4301",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"gestion",
+	  "bloque":5,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"PI5516",
+	  "creditos":3,
+	  "grupo":2
+	}
+      ],
+      "dispersion_bloques":1,
+      "id":26,
+      "razon":"ninguna"
+    },
+    {
+      "bloque_max":7,
+      "bloque_min":6,
+      "creditos_totales":17,
+      "cumple":true,
+      "cursos": [
+	{
+	  "area":"computacion",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1108",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1110",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE4301",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"humanidades",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CI3203",
+	  "creditos":2,
+	  "grupo":1
+	},
+	{
+	  "area":"computacion",
+	  "bloque":7,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1111",
+	  "creditos":3,
+	  "grupo":1
+	}
+      ],
+      "dispersion_bloques":1,
+      "id":27,
+      "razon":"ninguna"
+    },
+    {
+      "bloque_max":6,
+      "bloque_min":6,
+      "creditos_totales":14,
+      "cumple":true,
+      "cursos": [
+	{
+	  "area":"computacion",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1108",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1110",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE4301",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"humanidades",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CI3203",
+	  "creditos":2,
+	  "grupo":1
+	}
+      ],
+      "dispersion_bloques":0,
+      "id":28,
+      "razon":"ninguna"
+    },
+    {
+      "bloque_max":7,
+      "bloque_min":6,
+      "creditos_totales":15,
+      "cumple":true,
+      "cursos": [
+	{
+	  "area":"computacion",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1108",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1110",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE4301",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"computacion",
+	  "bloque":7,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1111",
+	  "creditos":3,
+	  "grupo":1
+	}
+      ],
+      "dispersion_bloques":1,
+      "id":29,
+      "razon":"ninguna"
+    },
+    {
+      "bloque_max":6,
+      "bloque_min":6,
+      "creditos_totales":12,
+      "cumple":true,
+      "cursos": [
+	{
+	  "area":"computacion",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1108",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1110",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE4301",
+	  "creditos":4,
+	  "grupo":1
+	}
+      ],
+      "dispersion_bloques":0,
+      "id":30,
+      "razon":"ninguna"
+    },
+    {
+      "bloque_max":7,
+      "bloque_min":5,
+      "creditos_totales":16,
+      "cumple":true,
+      "cursos": [
+	{
+	  "area":"computacion",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1108",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1110",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"gestion",
+	  "bloque":5,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"PI5516",
+	  "creditos":3,
+	  "grupo":1
+	},
+	{
+	  "area":"humanidades",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CI3203",
+	  "creditos":2,
+	  "grupo":1
+	},
+	{
+	  "area":"computacion",
+	  "bloque":7,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1111",
+	  "creditos":3,
+	  "grupo":1
+	}
+      ],
+      "dispersion_bloques":2,
+      "id":31,
+      "razon":"ninguna"
+    },
+    {
+      "bloque_max":6,
+      "bloque_min":5,
+      "creditos_totales":13,
+      "cumple":true,
+      "cursos": [
+	{
+	  "area":"computacion",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1108",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1110",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"gestion",
+	  "bloque":5,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"PI5516",
+	  "creditos":3,
+	  "grupo":1
+	},
+	{
+	  "area":"humanidades",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CI3203",
+	  "creditos":2,
+	  "grupo":1
+	}
+      ],
+      "dispersion_bloques":1,
+      "id":32,
+      "razon":"ninguna"
+    },
+    {
+      "bloque_max":7,
+      "bloque_min":5,
+      "creditos_totales":14,
+      "cumple":true,
+      "cursos": [
+	{
+	  "area":"computacion",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1108",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1110",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"gestion",
+	  "bloque":5,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"PI5516",
+	  "creditos":3,
+	  "grupo":1
+	},
+	{
+	  "area":"computacion",
+	  "bloque":7,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1111",
+	  "creditos":3,
+	  "grupo":1
+	}
+      ],
+      "dispersion_bloques":2,
+      "id":33,
+      "razon":"ninguna"
+    },
+    {
+      "bloque_max":7,
+      "bloque_min":5,
+      "creditos_totales":16,
+      "cumple":true,
+      "cursos": [
+	{
+	  "area":"computacion",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1108",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1110",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"gestion",
+	  "bloque":5,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"PI5516",
+	  "creditos":3,
+	  "grupo":2
+	},
+	{
+	  "area":"humanidades",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CI3203",
+	  "creditos":2,
+	  "grupo":1
+	},
+	{
+	  "area":"computacion",
+	  "bloque":7,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1111",
+	  "creditos":3,
+	  "grupo":1
+	}
+      ],
+      "dispersion_bloques":2,
+      "id":34,
+      "razon":"ninguna"
+    },
+    {
+      "bloque_max":6,
+      "bloque_min":5,
+      "creditos_totales":13,
+      "cumple":true,
+      "cursos": [
+	{
+	  "area":"computacion",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1108",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1110",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"gestion",
+	  "bloque":5,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"PI5516",
+	  "creditos":3,
+	  "grupo":2
+	},
+	{
+	  "area":"humanidades",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CI3203",
+	  "creditos":2,
+	  "grupo":1
+	}
+      ],
+      "dispersion_bloques":1,
+      "id":35,
+      "razon":"ninguna"
+    },
+    {
+      "bloque_max":7,
+      "bloque_min":5,
+      "creditos_totales":14,
+      "cumple":true,
+      "cursos": [
+	{
+	  "area":"computacion",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1108",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1110",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"gestion",
+	  "bloque":5,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"PI5516",
+	  "creditos":3,
+	  "grupo":2
+	},
+	{
+	  "area":"computacion",
+	  "bloque":7,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1111",
+	  "creditos":3,
+	  "grupo":1
+	}
+      ],
+      "dispersion_bloques":2,
+      "id":36,
+      "razon":"ninguna"
+    },
+    {
+      "bloque_max":7,
+      "bloque_min":6,
+      "creditos_totales":13,
+      "cumple":true,
+      "cursos": [
+	{
+	  "area":"computacion",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1108",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1110",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"humanidades",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CI3203",
+	  "creditos":2,
+	  "grupo":1
+	},
+	{
+	  "area":"computacion",
+	  "bloque":7,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1111",
+	  "creditos":3,
+	  "grupo":1
+	}
+      ],
+      "dispersion_bloques":1,
+      "id":37,
+      "razon":"ninguna"
+    },
+    {
+      "bloque_max":7,
+      "bloque_min":5,
+      "creditos_totales":16,
+      "cumple":true,
+      "cursos": [
+	{
+	  "area":"computacion",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1108",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE4301",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"gestion",
+	  "bloque":5,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"PI5516",
+	  "creditos":3,
+	  "grupo":1
+	},
+	{
+	  "area":"humanidades",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CI3203",
+	  "creditos":2,
+	  "grupo":1
+	},
+	{
+	  "area":"computacion",
+	  "bloque":7,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1111",
+	  "creditos":3,
+	  "grupo":1
+	}
+      ],
+      "dispersion_bloques":2,
+      "id":38,
+      "razon":"ninguna"
+    },
+    {
+      "bloque_max":6,
+      "bloque_min":5,
+      "creditos_totales":13,
+      "cumple":true,
+      "cursos": [
+	{
+	  "area":"computacion",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1108",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE4301",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"gestion",
+	  "bloque":5,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"PI5516",
+	  "creditos":3,
+	  "grupo":1
+	},
+	{
+	  "area":"humanidades",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CI3203",
+	  "creditos":2,
+	  "grupo":1
+	}
+      ],
+      "dispersion_bloques":1,
+      "id":39,
+      "razon":"ninguna"
+    },
+    {
+      "bloque_max":7,
+      "bloque_min":5,
+      "creditos_totales":14,
+      "cumple":true,
+      "cursos": [
+	{
+	  "area":"computacion",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1108",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE4301",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"gestion",
+	  "bloque":5,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"PI5516",
+	  "creditos":3,
+	  "grupo":1
+	},
+	{
+	  "area":"computacion",
+	  "bloque":7,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1111",
+	  "creditos":3,
+	  "grupo":1
+	}
+      ],
+      "dispersion_bloques":2,
+      "id":40,
+      "razon":"ninguna"
+    },
+    {
+      "bloque_max":7,
+      "bloque_min":5,
+      "creditos_totales":16,
+      "cumple":true,
+      "cursos": [
+	{
+	  "area":"computacion",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1108",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE4301",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"gestion",
+	  "bloque":5,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"PI5516",
+	  "creditos":3,
+	  "grupo":2
+	},
+	{
+	  "area":"humanidades",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CI3203",
+	  "creditos":2,
+	  "grupo":1
+	},
+	{
+	  "area":"computacion",
+	  "bloque":7,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1111",
+	  "creditos":3,
+	  "grupo":1
+	}
+      ],
+      "dispersion_bloques":2,
+      "id":41,
+      "razon":"ninguna"
+    },
+    {
+      "bloque_max":6,
+      "bloque_min":5,
+      "creditos_totales":13,
+      "cumple":true,
+      "cursos": [
+	{
+	  "area":"computacion",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1108",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE4301",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"gestion",
+	  "bloque":5,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"PI5516",
+	  "creditos":3,
+	  "grupo":2
+	},
+	{
+	  "area":"humanidades",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CI3203",
+	  "creditos":2,
+	  "grupo":1
+	}
+      ],
+      "dispersion_bloques":1,
+      "id":42,
+      "razon":"ninguna"
+    },
+    {
+      "bloque_max":7,
+      "bloque_min":5,
+      "creditos_totales":14,
+      "cumple":true,
+      "cursos": [
+	{
+	  "area":"computacion",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1108",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE4301",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"gestion",
+	  "bloque":5,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"PI5516",
+	  "creditos":3,
+	  "grupo":2
+	},
+	{
+	  "area":"computacion",
+	  "bloque":7,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1111",
+	  "creditos":3,
+	  "grupo":1
+	}
+      ],
+      "dispersion_bloques":2,
+      "id":43,
+      "razon":"ninguna"
+    },
+    {
+      "bloque_max":7,
+      "bloque_min":6,
+      "creditos_totales":13,
+      "cumple":true,
+      "cursos": [
+	{
+	  "area":"computacion",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1108",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE4301",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"humanidades",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CI3203",
+	  "creditos":2,
+	  "grupo":1
+	},
+	{
+	  "area":"computacion",
+	  "bloque":7,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1111",
+	  "creditos":3,
+	  "grupo":1
+	}
+      ],
+      "dispersion_bloques":1,
+      "id":44,
+      "razon":"ninguna"
+    },
+    {
+      "bloque_max":7,
+      "bloque_min":5,
+      "creditos_totales":12,
+      "cumple":true,
+      "cursos": [
+	{
+	  "area":"computacion",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1108",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"gestion",
+	  "bloque":5,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"PI5516",
+	  "creditos":3,
+	  "grupo":1
+	},
+	{
+	  "area":"humanidades",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CI3203",
+	  "creditos":2,
+	  "grupo":1
+	},
+	{
+	  "area":"computacion",
+	  "bloque":7,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1111",
+	  "creditos":3,
+	  "grupo":1
+	}
+      ],
+      "dispersion_bloques":2,
+      "id":45,
+      "razon":"ninguna"
+    },
+    {
+      "bloque_max":7,
+      "bloque_min":5,
+      "creditos_totales":12,
+      "cumple":true,
+      "cursos": [
+	{
+	  "area":"computacion",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1108",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"gestion",
+	  "bloque":5,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"PI5516",
+	  "creditos":3,
+	  "grupo":2
+	},
+	{
+	  "area":"humanidades",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CI3203",
+	  "creditos":2,
+	  "grupo":1
+	},
+	{
+	  "area":"computacion",
+	  "bloque":7,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1111",
+	  "creditos":3,
+	  "grupo":1
+	}
+      ],
+      "dispersion_bloques":2,
+      "id":46,
+      "razon":"ninguna"
+    },
+    {
+      "bloque_max":6,
+      "bloque_min":5,
+      "creditos_totales":17,
+      "cumple":false,
+      "cursos": [
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1109",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1110",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE4301",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"gestion",
+	  "bloque":5,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"PI5516",
+	  "creditos":3,
+	  "grupo":2
+	},
+	{
+	  "area":"humanidades",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CI3203",
+	  "creditos":2,
+	  "grupo":1
+	}
+      ],
+      "dispersion_bloques":1,
+      "id":47,
+      "razon":"incompatibilidad"
+    },
+    {
+      "bloque_max":7,
+      "bloque_min":5,
+      "creditos_totales":18,
+      "cumple":false,
+      "cursos": [
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1109",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1110",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE4301",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"gestion",
+	  "bloque":5,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"PI5516",
+	  "creditos":3,
+	  "grupo":2
+	},
+	{
+	  "area":"computacion",
+	  "bloque":7,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1111",
+	  "creditos":3,
+	  "grupo":1
+	}
+      ],
+      "dispersion_bloques":2,
+      "id":48,
+      "razon":"incompatibilidad"
+    },
+    {
+      "bloque_max":6,
+      "bloque_min":5,
+      "creditos_totales":15,
+      "cumple":false,
+      "cursos": [
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1109",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1110",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE4301",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"gestion",
+	  "bloque":5,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"PI5516",
+	  "creditos":3,
+	  "grupo":2
+	}
+      ],
+      "dispersion_bloques":1,
+      "id":49,
+      "razon":"incompatibilidad"
+    },
+    {
+      "bloque_max":7,
+      "bloque_min":6,
+      "creditos_totales":17,
+      "cumple":false,
+      "cursos": [
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1109",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1110",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE4301",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"humanidades",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CI3203",
+	  "creditos":2,
+	  "grupo":1
+	},
+	{
+	  "area":"computacion",
+	  "bloque":7,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1111",
+	  "creditos":3,
+	  "grupo":1
+	}
+      ],
+      "dispersion_bloques":1,
+      "id":50,
+      "razon":"incompatibilidad"
+    },
+    {
+      "bloque_max":6,
+      "bloque_min":6,
+      "creditos_totales":14,
+      "cumple":false,
+      "cursos": [
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1109",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1110",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE4301",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"humanidades",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CI3203",
+	  "creditos":2,
+	  "grupo":1
+	}
+      ],
+      "dispersion_bloques":0,
+      "id":51,
+      "razon":"incompatibilidad"
+    },
+    {
+      "bloque_max":7,
+      "bloque_min":6,
+      "creditos_totales":15,
+      "cumple":false,
+      "cursos": [
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1109",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1110",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE4301",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"computacion",
+	  "bloque":7,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1111",
+	  "creditos":3,
+	  "grupo":1
+	}
+      ],
+      "dispersion_bloques":1,
+      "id":52,
+      "razon":"incompatibilidad"
+    },
+    {
+      "bloque_max":6,
+      "bloque_min":6,
+      "creditos_totales":12,
+      "cumple":false,
+      "cursos": [
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1109",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1110",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE4301",
+	  "creditos":4,
+	  "grupo":1
+	}
+      ],
+      "dispersion_bloques":0,
+      "id":53,
+      "razon":"incompatibilidad"
+    },
+    {
+      "bloque_max":7,
+      "bloque_min":5,
+      "creditos_totales":16,
+      "cumple":false,
+      "cursos": [
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1109",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1110",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"gestion",
+	  "bloque":5,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"PI5516",
+	  "creditos":3,
+	  "grupo":2
+	},
+	{
+	  "area":"humanidades",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CI3203",
+	  "creditos":2,
+	  "grupo":1
+	},
+	{
+	  "area":"computacion",
+	  "bloque":7,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1111",
+	  "creditos":3,
+	  "grupo":1
+	}
+      ],
+      "dispersion_bloques":2,
+      "id":54,
+      "razon":"incompatibilidad"
+    },
+    {
+      "bloque_max":6,
+      "bloque_min":5,
+      "creditos_totales":13,
+      "cumple":false,
+      "cursos": [
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1109",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1110",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"gestion",
+	  "bloque":5,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"PI5516",
+	  "creditos":3,
+	  "grupo":2
+	},
+	{
+	  "area":"humanidades",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CI3203",
+	  "creditos":2,
+	  "grupo":1
+	}
+      ],
+      "dispersion_bloques":1,
+      "id":55,
+      "razon":"incompatibilidad"
+    },
+    {
+      "bloque_max":7,
+      "bloque_min":5,
+      "creditos_totales":14,
+      "cumple":false,
+      "cursos": [
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1109",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1110",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"gestion",
+	  "bloque":5,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"PI5516",
+	  "creditos":3,
+	  "grupo":2
+	},
+	{
+	  "area":"computacion",
+	  "bloque":7,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1111",
+	  "creditos":3,
+	  "grupo":1
+	}
+      ],
+      "dispersion_bloques":2,
+      "id":56,
+      "razon":"incompatibilidad"
+    },
+    {
+      "bloque_max":7,
+      "bloque_min":6,
+      "creditos_totales":13,
+      "cumple":false,
+      "cursos": [
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1109",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1110",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"humanidades",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CI3203",
+	  "creditos":2,
+	  "grupo":1
+	},
+	{
+	  "area":"computacion",
+	  "bloque":7,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1111",
+	  "creditos":3,
+	  "grupo":1
+	}
+      ],
+      "dispersion_bloques":1,
+      "id":57,
+      "razon":"incompatibilidad"
+    },
+    {
+      "bloque_max":7,
+      "bloque_min":5,
+      "creditos_totales":16,
+      "cumple":true,
+      "cursos": [
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1109",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE4301",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"gestion",
+	  "bloque":5,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"PI5516",
+	  "creditos":3,
+	  "grupo":2
+	},
+	{
+	  "area":"humanidades",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CI3203",
+	  "creditos":2,
+	  "grupo":1
+	},
+	{
+	  "area":"computacion",
+	  "bloque":7,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1111",
+	  "creditos":3,
+	  "grupo":1
+	}
+      ],
+      "dispersion_bloques":2,
+      "id":58,
+      "razon":"ninguna"
+    },
+    {
+      "bloque_max":6,
+      "bloque_min":5,
+      "creditos_totales":13,
+      "cumple":true,
+      "cursos": [
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1109",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE4301",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"gestion",
+	  "bloque":5,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"PI5516",
+	  "creditos":3,
+	  "grupo":2
+	},
+	{
+	  "area":"humanidades",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CI3203",
+	  "creditos":2,
+	  "grupo":1
+	}
+      ],
+      "dispersion_bloques":1,
+      "id":59,
+      "razon":"ninguna"
+    },
+    {
+      "bloque_max":7,
+      "bloque_min":5,
+      "creditos_totales":14,
+      "cumple":true,
+      "cursos": [
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1109",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE4301",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"gestion",
+	  "bloque":5,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"PI5516",
+	  "creditos":3,
+	  "grupo":2
+	},
+	{
+	  "area":"computacion",
+	  "bloque":7,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1111",
+	  "creditos":3,
+	  "grupo":1
+	}
+      ],
+      "dispersion_bloques":2,
+      "id":60,
+      "razon":"ninguna"
+    },
+    {
+      "bloque_max":7,
+      "bloque_min":6,
+      "creditos_totales":13,
+      "cumple":true,
+      "cursos": [
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1109",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE4301",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"humanidades",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CI3203",
+	  "creditos":2,
+	  "grupo":1
+	},
+	{
+	  "area":"computacion",
+	  "bloque":7,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1111",
+	  "creditos":3,
+	  "grupo":1
+	}
+      ],
+      "dispersion_bloques":1,
+      "id":61,
+      "razon":"ninguna"
+    },
+    {
+      "bloque_max":7,
+      "bloque_min":5,
+      "creditos_totales":12,
+      "cumple":true,
+      "cursos": [
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1109",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"gestion",
+	  "bloque":5,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"PI5516",
+	  "creditos":3,
+	  "grupo":2
+	},
+	{
+	  "area":"humanidades",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CI3203",
+	  "creditos":2,
+	  "grupo":1
+	},
+	{
+	  "area":"computacion",
+	  "bloque":7,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1111",
+	  "creditos":3,
+	  "grupo":1
+	}
+      ],
+      "dispersion_bloques":2,
+      "id":62,
+      "razon":"ninguna"
+    },
+    {
+      "bloque_max":7,
+      "bloque_min":5,
+      "creditos_totales":16,
+      "cumple":true,
+      "cursos": [
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1110",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE4301",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"gestion",
+	  "bloque":5,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"PI5516",
+	  "creditos":3,
+	  "grupo":1
+	},
+	{
+	  "area":"humanidades",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CI3203",
+	  "creditos":2,
+	  "grupo":1
+	},
+	{
+	  "area":"computacion",
+	  "bloque":7,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1111",
+	  "creditos":3,
+	  "grupo":1
+	}
+      ],
+      "dispersion_bloques":2,
+      "id":63,
+      "razon":"ninguna"
+    },
+    {
+      "bloque_max":6,
+      "bloque_min":5,
+      "creditos_totales":13,
+      "cumple":true,
+      "cursos": [
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1110",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE4301",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"gestion",
+	  "bloque":5,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"PI5516",
+	  "creditos":3,
+	  "grupo":1
+	},
+	{
+	  "area":"humanidades",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CI3203",
+	  "creditos":2,
+	  "grupo":1
+	}
+      ],
+      "dispersion_bloques":1,
+      "id":64,
+      "razon":"ninguna"
+    },
+    {
+      "bloque_max":7,
+      "bloque_min":5,
+      "creditos_totales":14,
+      "cumple":true,
+      "cursos": [
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1110",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE4301",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"gestion",
+	  "bloque":5,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"PI5516",
+	  "creditos":3,
+	  "grupo":1
+	},
+	{
+	  "area":"computacion",
+	  "bloque":7,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1111",
+	  "creditos":3,
+	  "grupo":1
+	}
+      ],
+      "dispersion_bloques":2,
+      "id":65,
+      "razon":"ninguna"
+    },
+    {
+      "bloque_max":7,
+      "bloque_min":5,
+      "creditos_totales":16,
+      "cumple":true,
+      "cursos": [
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1110",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE4301",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"gestion",
+	  "bloque":5,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"PI5516",
+	  "creditos":3,
+	  "grupo":2
+	},
+	{
+	  "area":"humanidades",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CI3203",
+	  "creditos":2,
+	  "grupo":1
+	},
+	{
+	  "area":"computacion",
+	  "bloque":7,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1111",
+	  "creditos":3,
+	  "grupo":1
+	}
+      ],
+      "dispersion_bloques":2,
+      "id":66,
+      "razon":"ninguna"
+    },
+    {
+      "bloque_max":6,
+      "bloque_min":5,
+      "creditos_totales":13,
+      "cumple":true,
+      "cursos": [
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1110",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE4301",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"gestion",
+	  "bloque":5,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"PI5516",
+	  "creditos":3,
+	  "grupo":2
+	},
+	{
+	  "area":"humanidades",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CI3203",
+	  "creditos":2,
+	  "grupo":1
+	}
+      ],
+      "dispersion_bloques":1,
+      "id":67,
+      "razon":"ninguna"
+    },
+    {
+      "bloque_max":7,
+      "bloque_min":5,
+      "creditos_totales":14,
+      "cumple":true,
+      "cursos": [
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1110",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE4301",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"gestion",
+	  "bloque":5,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"PI5516",
+	  "creditos":3,
+	  "grupo":2
+	},
+	{
+	  "area":"computacion",
+	  "bloque":7,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1111",
+	  "creditos":3,
+	  "grupo":1
+	}
+      ],
+      "dispersion_bloques":2,
+      "id":68,
+      "razon":"ninguna"
+    },
+    {
+      "bloque_max":7,
+      "bloque_min":6,
+      "creditos_totales":13,
+      "cumple":true,
+      "cursos": [
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1110",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE4301",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"humanidades",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CI3203",
+	  "creditos":2,
+	  "grupo":1
+	},
+	{
+	  "area":"computacion",
+	  "bloque":7,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1111",
+	  "creditos":3,
+	  "grupo":1
+	}
+      ],
+      "dispersion_bloques":1,
+      "id":69,
+      "razon":"ninguna"
+    },
+    {
+      "bloque_max":7,
+      "bloque_min":5,
+      "creditos_totales":12,
+      "cumple":true,
+      "cursos": [
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1110",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"gestion",
+	  "bloque":5,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"PI5516",
+	  "creditos":3,
+	  "grupo":1
+	},
+	{
+	  "area":"humanidades",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CI3203",
+	  "creditos":2,
+	  "grupo":1
+	},
+	{
+	  "area":"computacion",
+	  "bloque":7,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1111",
+	  "creditos":3,
+	  "grupo":1
+	}
+      ],
+      "dispersion_bloques":2,
+      "id":70,
+      "razon":"ninguna"
+    },
+    {
+      "bloque_max":7,
+      "bloque_min":5,
+      "creditos_totales":12,
+      "cumple":true,
+      "cursos": [
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1110",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"gestion",
+	  "bloque":5,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"PI5516",
+	  "creditos":3,
+	  "grupo":2
+	},
+	{
+	  "area":"humanidades",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CI3203",
+	  "creditos":2,
+	  "grupo":1
+	},
+	{
+	  "area":"computacion",
+	  "bloque":7,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1111",
+	  "creditos":3,
+	  "grupo":1
+	}
+      ],
+      "dispersion_bloques":2,
+      "id":71,
+      "razon":"ninguna"
+    },
+    {
+      "bloque_max":7,
+      "bloque_min":5,
+      "creditos_totales":12,
+      "cumple":true,
+      "cursos": [
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE4301",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"gestion",
+	  "bloque":5,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"PI5516",
+	  "creditos":3,
+	  "grupo":1
+	},
+	{
+	  "area":"humanidades",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CI3203",
+	  "creditos":2,
+	  "grupo":1
+	},
+	{
+	  "area":"computacion",
+	  "bloque":7,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1111",
+	  "creditos":3,
+	  "grupo":1
+	}
+      ],
+      "dispersion_bloques":2,
+      "id":72,
+      "razon":"ninguna"
+    },
+    {
+      "bloque_max":7,
+      "bloque_min":5,
+      "creditos_totales":12,
+      "cumple":true,
+      "cursos": [
+	{
+	  "area":"electronica",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE4301",
+	  "creditos":4,
+	  "grupo":1
+	},
+	{
+	  "area":"gestion",
+	  "bloque":5,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"PI5516",
+	  "creditos":3,
+	  "grupo":2
+	},
+	{
+	  "area":"humanidades",
+	  "bloque":6,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CI3203",
+	  "creditos":2,
+	  "grupo":1
+	},
+	{
+	  "area":"computacion",
+	  "bloque":7,
+	  "carrera":"Ingeniería en Computadores",
+	  "codigo":"CE1111",
+	  "creditos":3,
+	  "grupo":1
+	}
+      ],
+      "dispersion_bloques":2,
+      "id":73,
+      "razon":"ninguna"
+    }
+  ],
+  "resumen": {"rechazadas":20,"total_evaluadas":73,"validas":53}
+}
