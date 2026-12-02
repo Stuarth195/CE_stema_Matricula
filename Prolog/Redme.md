@@ -2,27 +2,30 @@
 
 ## 1. Arquitectura del proyecto
 
-La etapa 3 evalúa las combinaciones de horarios generadas por Racket mediante tres reglas de política académica: balance entre carreras, límite de cursos por área e incompatibilidad entre cursos. Para cada combinación se determina si cumple las reglas y, en caso contrario, se identifica la primera regla incumplida. No se generan nuevas combinaciones ni se recalculan las validaciones de las etapas anteriores.
+La etapa 3 evalúa las combinaciones de horarios generadas por Racket mediante **cuatro reglas de política académica**: balance entre carreras, límite de cursos por área, incompatibilidad entre cursos y dispersión máxima entre bloques (semestres). Para cada combinación se determina si cumple todas las reglas y, en caso contrario, se identifica la primera regla incumplida. No se generan nuevas combinaciones ni se recalculan las validaciones de las etapas anteriores (requisitos, correquisitos ni choques de horario).
 
 ```mermaid
 flowchart TD
-    A[Combinaciones de Racket] --> C[Importación y modelado]
-    B[Hechos de política académica] --> C
+    A[outputs/catalogo_de_salida_racket.json] --> C[Entrada.pl]
+    B[Politica.pl] --> C
     C --> D[Main.pl]
     D --> E[Evaluador.pl]
     E --> F{Balance entre carreras}
     F -->|Cumple| G{Límite por área}
     G -->|Cumple| H{Sin incompatibilidades}
-    H -->|Cumple| I[true: ninguna]
+    H -->|Cumple| K{Dispersión de bloques}
+    K -->|Cumple| I[true: ninguna]
     F -->|Incumple| J[false: balance_carreras]
-    G -->|Incumple| K[false: limite_area]
-    H -->|Incumple| L[false: incompatibilidad]
-    I --> M[Resultados: pares curso-grupo, veredicto y razón]
-    J --> M
-    K --> M
-    L --> M
-    M --> N[Exportación JSON]
-    N --> O[Java: etapa 4]
+    G -->|Incumple| L[false: limite_area]
+    H -->|Incumple| M[false: incompatibilidad]
+    K -->|Incumple| N[false: dispersion_bloques]
+    I --> O[Construcción de reporte y métricas]
+    J --> O
+    L --> O
+    M --> O
+    N --> O
+    O --> P[Exportador_JSON.pl]
+    P --> Q[outputs/catalogo_de_salida_prolog.json]
 ```
 
 ### Estructura de los módulos implementados
@@ -33,94 +36,128 @@ Prolog/
 │   ├── balance_Carrera.pl
 │   ├── Limite_Area.pl
 │   ├── Incompatibilidades.pl
+│   ├── Dispersion_Bloques.pl
 │   ├── Evaluador.pl
 │   └── Pruebas.pl
-├── Entrada_Simulada.pl
+├── Entrada.pl
+├── Politica.pl
+├── Exportador_JSON.pl
 ├── Main.pl
 └── README.md
 ```
 
 | Archivo | Función |
 | --- | --- |
-| `balance_Carrera.pl` | Comprueba la proporción de créditos por carrera. |
-| `Limite_Area.pl` | Comprueba la cantidad de cursos por área. |
-| `Incompatibilidades.pl` | Detecta pares incompatibles de forma simétrica. |
-| `Evaluador.pl` | Coordina las tres reglas y determina la primera razón de rechazo. |
-| `Pruebas.pl` | Contiene pruebas unitarias, de integración del motor y ejemplos de serialización JSON. |
-| `Entrada_Simulada.pl` | Proporciona datos ficticios mediante la misma interfaz prevista para la entrada real. |
-| `Main.pl` | Obtiene los datos, recorre las combinaciones, evalúa las reglas y construye los resultados exportables. |
+| `balance_Carrera.pl` | Comprueba la proporción máxima de créditos permitida por carrera. |
+| `Limite_Area.pl` | Comprueba la cantidad máxima de cursos permitida por área académica. |
+| `Incompatibilidades.pl` | Detecta pares de cursos incompatibles de forma simétrica. |
+| `Dispersion_Bloques.pl` | Verifica que la diferencia entre el bloque más alto y el más bajo de la combinación no supere el máximo permitido. |
+| `Evaluador.pl` | Coordina las cuatro reglas en orden de prioridad y determina la primera razón de rechazo. |
+| `Pruebas.pl` | Contiene pruebas unitarias (PLUnit), de integración del motor y ejemplos de serialización JSON. |
+| `Entrada.pl` | Carga el archivo JSON generado por Racket y los hechos de `Politica.pl` hacia el formato interno del motor. |
+| `Politica.pl` | Define los hechos parametrizables de política académica para CE e IC. |
+| `Exportador_JSON.pl` | Serializa el reporte final (resumen y combinaciones evaluadas) en formato JSON UTF-8 legible. |
+| `Main.pl` | Punto de entrada CLI: carga datos, ejecuta la evaluación, calcula métricas y exporta el resultado a `outputs/`. |
+
+---
 
 ## 2. Representación de datos
 
 ### 2.1. Combinaciones y cursos
 
-Cada combinación se representa mediante un hecho `combinacion/2`, cuyo segundo argumento es una lista de términos compuestos `curso/5`:
+Cada combinación se almacena mediante el hecho dinámico `combinacion/2`, cuyo segundo argumento es una lista de términos compuestos `curso/6`:
 
 ```prolog
 combinacion(Id, Cursos).
 % Cada elemento de Cursos:
-% curso(Codigo, Grupo, Creditos, Carrera, Area)
+% curso(Codigo, Grupo, Creditos, Carrera, Area, Bloque)
 ```
 
-Ejemplo ficticio de `Entrada_Simulada.pl`:
+Ejemplo real cargado desde el JSON de Racket:
 
 ```prolog
 combinacion(1, [
-    curso(ce_sim01, 1, 4, computadores, programacion),
-    curso(ce_sim02, 2, 3, computadores, matematica),
-    curso(el_sim01, 1, 3, electronica, circuitos)
+    curso('CE1108', 1, 4, 'Ingeniería en Computadores', computacion, 6),
+    curso('CE1109', 1, 4, 'Ingeniería en Computadores', electronica, 6),
+    curso('CE4301', 1, 4, 'Ingeniería en Computadores', electronica, 6),
+    curso('PI5516', 2, 3, 'Ingeniería en Computadores', gestion, 5)
 ]).
 ```
 
-Se eligieron listas de términos compuestos porque mantienen juntos los atributos de cada curso y permiten recorrerlos mediante unificación, recursividad y backtracking, sin almacenar resultados intermedios en estado global. Los identificadores de combinación deben ser únicos; los códigos, carreras y áreas se representan mediante átomos; los grupos y créditos mediante enteros, con créditos no negativos. Los datos deben estar completamente instanciados y conservar la información procedente de las etapas anteriores.
+Se eligieron listas de términos compuestos porque mantienen agrupados los atributos de cada curso y permiten recorrerlos mediante unificación, recursividad y backtracking sin estado mutable intermedio. Los códigos, carreras y áreas se representan como átomos; los grupos, créditos y bloques como enteros no negativos.
 
-### 2.2. Políticas académicas
+### 2.2. Políticas académicas (`Politica.pl`)
 
-Las políticas se representan mediante hechos parametrizables. Ejemplo ficticio:
+Las políticas se declaran como hechos independientes del motor lógico en `Prolog/Politica.pl`:
 
 ```prolog
-max_porcentaje(computadores, 80).
-max_porcentaje(electronica, 80).
+max_porcentaje('Ingeniería en Computadores', 100).
+max_porcentaje('Ingeniería en Computación', 100).
 max_cursos_area(2).
-incompatibles(ce_sim04, el_sim03).
-incompatibles(ce_sim06, ce_sim07).
+
+% Incompatibilidades CE
+incompatibles('CE1109', 'CE1110').
+incompatibles('CE4303', 'CE1112').
+incompatibles('CE1113', 'CE5301').
+
+% Incompatibilidades IC
+incompatibles('IC3002', 'IC5821').
+incompatibles('IC6600', 'IC8071').
+incompatibles('IC7602', 'IC7841').
+
+% Dispersión máxima entre bloques (semestres)
+max_dispersion_bloques(4).
 ```
 
-`obtener_politicas/1` recopila los hechos en una lista mediante `findall/3`. El motor recibe esta lista como argumento, por lo que los parámetros pueden modificarse sin cambiar las reglas. El contrato requiere un porcentaje entre 0 y 100 por cada carrera presente y un único límite de área entero no negativo. Los pares incompatibles se declaran una sola vez; el motor contempla ambas direcciones.
+`obtener_politicas/1` recopila los hechos cargados en el módulo auxiliar `politica_datos` mediante `findall/3` y los entrega como una lista a `Evaluador.pl`. Esto permite modificar cualquier umbral o par incompatible sin alterar el código de las reglas.
 
-### 2.3. Importación de los datos de Racket
+### 2.3. Importación de los datos de Racket (`Entrada.pl`)
 
-El proveedor de entrada debe exponer `combinacion/2` y `obtener_politicas/1`, que son los predicados importados por `Main.pl`. El módulo de simulación puede sustituirse por el proveedor real conservando esta interfaz. La importación debe mantener código, grupo, créditos, carrera y área de cada curso.
+`Entrada.pl` expone `cargar_datos/2`, `cargar_combinaciones/1`, `cargar_politicas/1`, `combinacion/2` y `obtener_politicas/1`:
 
-> [Describir el formato real de entrada, los archivos utilizados y el procedimiento de carga de las combinaciones y de los hechos de política.]
+1. **Lectura del JSON de Racket:** `cargar_combinaciones/1` lee `../outputs/catalogo_de_salida_racket.json` usando `library(http/json)` (`json_read_dict/3` con `[value_string_as(atom)]`). Cada objeto de la lista raíz contiene la clave `pares`, cuyos elementos `{curso: {...}, grupo: {...}}` se transforman mediante `maplist/3` (`library(apply)`) en términos `curso(Codigo, Grupo, Creditos, Carrera, Area, Bloque)` y se registran con un identificador secuencial (`1, 2, ...`).
+2. **Carga de políticas:** `cargar_politicas/1` limpia definiciones previas en `politica_datos` con `abolish/1` y consulta el archivo de políticas indicado (`Politica.pl`), exponiendo todos los hechos mediante `obtener_politicas/1`.
+
+---
 
 ## 3. Reglas y decisiones de diseño
 
-### 3.1. Balance entre carreras
+### 3.1. Balance entre carreras (`balance_Carrera.pl`)
 
-`creditos_totales/2` suma los créditos de la combinación. `carreras_presentes/2` obtiene las carreras sin duplicados mediante `findall/3` y `sort/2`. `creditos_carrera/3` enumera las carreras y suma los créditos correspondientes a cada una.
+`creditos_totales/2` suma los créditos de la combinación. `carreras_presentes/2` obtiene las carreras sin duplicados mediante `findall/3` y `sort/2`. `creditos_carrera/3` enumera las carreras y suma sus créditos correspondientes.
 
 `cumple_balance/2` utiliza `forall/2` para verificar que todas las carreras presentes tengan una política y satisfagan:
 
-```text
-CreditosCarrera × 100 <= CreditosTotales × PorcentajeMaximo
-```
+$$\text{CreditosCarrera} \times 100 \le \text{CreditosTotales} \times \text{PorcentajeMaximo}$$
 
-La multiplicación cruzada evita la división y el redondeo para créditos y porcentajes enteros. El límite es inclusivo: una carrera que alcance exactamente su máximo cumple la regla. Una combinación de una sola carrera con créditos positivos representa el 100 % de los créditos y cumple únicamente si su máximo es 100 %.
+La multiplicación cruzada evita la división y errores de redondeo. El límite es inclusivo. En `Politica.pl` se configura en `100` para permitir horarios de una sola carrera, pero puede reducirse (por ejemplo, a `75` u `80`) para exigir balance en escenarios interdisciplinarios.
 
-### 3.2. Límite de cursos por área
+### 3.2. Límite de cursos por área (`Limite_Area.pl`)
 
-`areas_presentes/2` identifica las áreas sin duplicados. `cursos_por_area/3` reúne los cursos de un área y utiliza `length/2` para contarlos. `cumple_limite_area/2` verifica con `forall/2` que ninguna cantidad supere `max_cursos_area/1`. Se cuentan cursos, no créditos, y se incluyen los cursos de todas las carreras que pertenezcan a la misma área.
+`areas_presentes/2` identifica las áreas sin duplicados. `cursos_por_area/3` reúne los cursos de cada área y utiliza `length/2` para contarlos. `cumple_limite_area/2` verifica con `forall/2` que ninguna cantidad supere `max_cursos_area/1` (configurado en `2`). Se cuentan cursos, no créditos.
 
-### 3.3. Incompatibilidades entre cursos
+### 3.3. Incompatibilidades entre cursos (`Incompatibilidades.pl`)
 
-`cursos_incompatibles/3` tiene dos cláusulas que consultan el par en ambos sentidos. `existe_incompatibilidad/2` recorre recursivamente la lista y compara cada curso con los cursos restantes, utilizando `member/2` y backtracking. No necesita comprobar dos veces cada par de posiciones. `cumple_incompatibilidades/2` emplea negación por falla (`\+`): la regla se cumple cuando no se puede demostrar la existencia de ningún par incompatible.
+`cursos_incompatibles/3` consulta el par en ambos sentidos, por lo que basta declarar cada par una sola vez en `Politica.pl`. `existe_incompatibilidad/2` recorre recursivamente la lista de cursos `curso/6` comparando cada elemento únicamente con los restantes. `cumple_incompatibilidades/2` utiliza negación por falla (`\+`) para confirmar la ausencia de pares conflictivos.
 
-### 3.4. Primera razón de rechazo
+### 3.4. Dispersión máxima entre bloques (`Dispersion_Bloques.pl`)
 
-El orden seleccionado es balance entre carreras, límite por área e incompatibilidades. Se sigue el orden del enunciado como criterio de prioridad uniforme y reproducible. Cada cláusula de `resultado/4` comprueba mediante negación por falla si una regla no se cumple; al detectar el primer incumplimiento, utiliza el corte (`!`) para impedir que el backtracking examine las cláusulas posteriores. La última cláusula representa la combinación válida.
+Como regla adicional de progresión académica flexible ($n - 4$), `cumple_dispersion_bloques/2` extrae la lista de bloques de la combinación mediante `bloques_presentes/2`, obtiene el mínimo y el máximo con `min_list/2` y `max_list/2`, y verifica:
 
-`evaluar_combinacion/4` calcula primero el resultado con variables internas y luego lo unifica con los argumentos de salida, evitando que un veredicto o una razón previamente instanciados puedan saltarse una regla. El corte queda limitado a la evaluación de una combinación y no impide enumerar las demás.
+$$\text{MaxBloque} - \text{MinBloque} \le \text{MaxDispersion}$$
+
+Con `max_dispersion_bloques(4)` en `Politica.pl`, se permite combinar cursos con hasta cuatro semestres de diferencia (por ejemplo, llevar un curso rezagado de bloque 2 junto con cursos de bloque 6), rechazando combinaciones con rezago excesivo (como mezclar bloque 2 con bloque 7 u 8). Además, al depender únicamente de los bloques presentes en la combinación, la política se mantiene completamente independiente del historial individual de cada estudiante.
+
+### 3.5. Primera razón de rechazo (`Evaluador.pl`)
+
+El orden de evaluación sigue una prioridad fija y reproducible:
+
+1. `balance_carreras`
+2. `limite_area`
+3. `incompatibilidad`
+4. `dispersion_bloques`
+
+Cada cláusula de `resultado/4` comprueba por negación por falla si una regla incumple y utiliza el corte (`!`) para detener el backtracking en la primera causa detectada. `evaluar_combinacion/4` calcula primero el veredicto en variables internas y luego unifica con los argumentos de salida para evitar que argumentos preinstanciados salten reglas.
 
 | Veredicto | Razón |
 | --- | --- |
@@ -128,91 +165,126 @@ El orden seleccionado es balance entre carreras, límite por área e incompatibi
 | `false` | `balance_carreras` |
 | `false` | `limite_area` |
 | `false` | `incompatibilidad` |
+| `false` | `dispersion_bloques` |
 
-**Ejemplo donde cambiar el orden modifica la razón:** la combinación 5 de `Entrada_Simulada.pl` contiene 15 de sus 18 créditos en computadores (83,33 %), tres cursos de programación y el par incompatible `ce_sim04`/`el_sim03`. Con un porcentaje máximo de 80 % y un límite de dos cursos por área, incumple las tres reglas. El orden actual devuelve `false, balance_carreras`. Si se evaluara primero el área, devolvería `false, limite_area`; si se evaluara primero la incompatibilidad, devolvería `false, incompatibilidad`. El veredicto no cambia, pero sí la razón reportada.
+### 3.6. Asignación de áreas y extensión a ocho semestres
 
-### 3.5. Asignación de áreas y extensión de los planes de estudio
+Ambos planes de estudio —**Ingeniería en Computadores (CE)** e **Ingeniería en Computación (IC)**— fueron extendidos a los **8 semestres** en los archivos CSV de entrada (`Data/horarios_estudiante_CE_1_8_areas.csv` y `Data/horarios_estudiante_IC_1_8_areas.csv`), incorporando la columna `area` y propagándola desde C (`Exportar.c`) hacia Racket (`Estructuras.rkt`, `Importar.rkt`, `Output.rkt`) hasta Prolog (`Entrada.pl`).
 
-El área se incorpora en la etapa de C y se propaga por Racket hasta el término `curso/5` en Prolog. El enunciado requiere extender ambos planes a los primeros ocho semestres sin modificar la lógica previa.
+Criterio de clasificación por área académica:
+* **`computacion`**: programación, algoritmos, bases de datos, sistemas operativos, compiladores, redes y proyectos de software (ej. `CE1108`, `CE4303`, `IC3002`, `IC6600`, `IC7841`).
+* **`electronica`**: circuitos, señales mixtas, arquitectura y sistemas empotrados (ej. `EL2113`, `CE1109`, `CE1110`, `CE4301`, `CE1112`, `CE1113`).
+* **`matematica`**: cálculo, álgebra lineal, matemática discreta y probabilidad (ej. `MA1102`, `MA1403`, `MA2104`, `MA2404`, `MA3405`).
+* **`ciencias`**: física y química general (ej. `FI1101`, `FI1102`, `QU1106`).
+* **`humanidades`**: comunicación técnica, inglés, ética y estudios generales (ej. `CI1407`, `CI3203`, `CS2101`, `CI1106`, `CI1230`).
+* **`gestion`**: formulación de proyectos, administración y economía (ej. `PI5516`, `AE4208`).
 
-> [Documentar el criterio de asignación de áreas con ejemplos concretos de ambos planes de estudio, así como la extensión a ocho semestres y los ajustes de datos realizados en C y Racket.]
+### 3.7. Pares incompatibles de los planes de estudio
 
-### 3.6. Pares incompatibles de los planes de estudio
+Se seleccionaron pares reales sin dependencia directa de requisito ni correquisito, pero con alta carga práctica simultánea en el mismo semestre:
 
-> [Identificar y justificar al menos dos pares reales de cursos de los dos planes elegidos. Los pares ficticios de la simulación no sustituyen esta justificación.]
+* **Ingeniería en Computadores (CE):**
+  * **`CE1109` (Circuitos Analógicos) — `CE1110` (Análisis de Señales Mixtas)** *(Bloque 6)*: ambos pertenecen al núcleo de electrónica analógica/mixta con alta carga de laboratorio y resolución matemática.
+  * **`CE4303` (Principios de Sistemas Operativos) — `CE1112` (Taller de Señales Mixtas)** *(Bloque 7)*: combina proyectos de programación de bajo nivel en SO con trabajo intensivo de laboratorio en taller.
+  * **`CE1113` (Sistemas Empotrados) — `CE5301` (Redes de Computadores)** *(Bloque 8)*: dos cursos terminales de alta exigencia en hardware/software y prácticas de laboratorio.
+* **Ingeniería en Computación (IC):**
+  * **`IC3002` (Análisis de Algoritmos) — `IC5821` (Requerimientos de Software)** *(Bloque 3)*: dos cursos de 4 créditos / 12 horas semanales que combinan alta carga algorítmica con levantamiento y documentación de software.
+  * **`IC6600` (Principios de Sistemas Operativos) — `IC8071` (Seguridad del Software)** *(Bloque 6)*: alta exigencia técnica y práctica simultánea en sistemas de bajo nivel y auditoría/seguridad.
+  * **`IC7602` (Redes) — `IC7841` (Proyecto de Ingeniería de Software)** *(Bloque 7)*: ambos son requisitos independientes de la Práctica Profesional y suman 21 horas semanales de proyectos y laboratorio.
+
+---
 
 ## 4. Integración y formato de salida
 
-`Main.pl` recopila las combinaciones y políticas. `procesar_combinaciones/3` utiliza `member/2` para enumerar las combinaciones por backtracking y `findall/3` para reunir todos los resultados. `resultado_combinacion/3` conserva el identificador y los pares código-grupo y agrega el veredicto y la razón. El procesamiento utiliza argumentos y unificación, sin `assert/retract` ni variables globales para almacenar resultados intermedios.
+`Main.pl` centraliza las salidas en la carpeta `outputs/` (creándola automáticamente con `library(filesex)`). `Exportador_JSON.pl` escribe el archivo definitivo en `../outputs/catalogo_de_salida_prolog.json` utilizando `json_write_dict/2` con codificación UTF-8 e indentación legible.
 
-`resultados/1` entrega una lista de diccionarios Prolog con esta estructura:
-
-```prolog
-resultado{id:Id, cursos:Pares, cumple:Cumple, razon:Razon}
-% Cada elemento de Pares: par{codigo:Codigo, grupo:Grupo}
-```
-
-Se eligió JSON como formato de exportación porque admite objetos, listas y booleanos de forma directa, facilita la lectura desde Java y evita diseñar un analizador de texto propio. El identificador adicional permite referenciar una combinación sin alterar los pares curso-grupo. Se conservan todas las combinaciones, válidas y rechazadas. Ejemplo del contrato JSON con datos ficticios:
+Para facilitar el análisis y consumo en etapas posteriores, el JSON final incluye un objeto `resumen` con las estadísticas globales y el arreglo `combinaciones` con el veredicto, la razón, las métricas calculadas (`creditos_totales`, `bloque_min`, `bloque_max`, `dispersion_bloques`) y el detalle completo de cada curso:
 
 ```json
-[
-  {
-    "id": 1,
-    "cursos": [
-      {"codigo": "ce_sim01", "grupo": 1},
-      {"codigo": "ce_sim02", "grupo": 2},
-      {"codigo": "el_sim01", "grupo": 1}
-    ],
-    "cumple": true,
-    "razon": "ninguna"
+{
+  "combinaciones": [
+    {
+      "bloque_max": 6,
+      "bloque_min": 5,
+      "creditos_totales": 17,
+      "cumple": true,
+      "cursos": [
+        {
+          "area": "computacion",
+          "bloque": 6,
+          "carrera": "Ingeniería en Computadores",
+          "codigo": "CE1108",
+          "creditos": 4,
+          "grupo": 1
+        },
+        {
+          "area": "electronica",
+          "bloque": 6,
+          "carrera": "Ingeniería en Computadores",
+          "codigo": "CE1109",
+          "creditos": 4,
+          "grupo": 1
+        }
+      ],
+      "dispersion_bloques": 1,
+      "id": 10,
+      "razon": "ninguna"
+    }
+  ],
+  "resumen": {
+    "rechazadas": 20,
+    "total_evaluadas": 73,
+    "validas": 53
   }
-]
+}
 ```
 
-Los valores de `cumple` deben serializarse como booleanos JSON, no como cadenas. `Pruebas.pl` contiene un ejemplo de serialización con `json_write_dict/3` de `library(http/json)`. El Main de demostración imprime los diccionarios Prolog; no escribe todavía el archivo JSON definitivo.
+Los valores de `cumple` se serializan como booleanos JSON (`true`/`false`). Se conservan tanto las combinaciones válidas como las rechazadas.
 
-> [Documentar el módulo de exportación definitivo, el predicado de escritura y la ruta del archivo JSON generado.]
+---
 
 ## 5. Predicados principales y modos de consulta
 
 | Predicado | Función |
 | --- | --- |
-| `combinacion/2` | Relaciona un identificador con su lista de cursos. |
-| `obtener_politicas/1` | Recopila las políticas académicas. |
-| `creditos_carrera/3` | Relaciona cursos, carrera y total de créditos. |
-| `cumple_balance/2` | Comprueba la regla de balance. |
-| `cumple_limite_area/2` | Comprueba la regla de área. |
+| `cargar_datos/2` | Carga el archivo JSON de combinaciones y el archivo de políticas académicas. |
+| `combinacion/2` | Relaciona un identificador con su lista de cursos `curso/6`. |
+| `obtener_politicas/1` | Recopila las políticas académicas vigentes en una lista. |
+| `creditos_carrera/3` | Relaciona cursos, carrera y total de créditos (multimodo). |
+| `cumple_balance/2` | Comprueba la regla de balance entre carreras. |
+| `cumple_limite_area/2` | Comprueba la regla de máximo de cursos por área. |
 | `cursos_incompatibles/3` | Comprueba la relación simétrica de incompatibilidad. |
 | `cumple_incompatibilidades/2` | Comprueba la ausencia de pares incompatibles. |
-| `evaluar_combinacion/4` | Recibe cursos y políticas; produce veredicto y razón. |
-| `evaluar_combinacion/3` | Consulta o enumera combinaciones por ID desde Main. |
-| `procesar_combinaciones/3` | Recibe combinaciones y políticas; reúne los resultados. |
-| `resultado_exportable/2` | Relaciona el ID con su diccionario exportable. |
-| `resultados/1` | Obtiene la lista completa de resultados. |
-| `main/0` | Ejecuta la demostración de entrada, evaluación y salida. |
+| `cumple_dispersion_bloques/2` | Comprueba que `MaxBloque - MinBloque =< MaxDispersion`. |
+| `evaluar_combinacion/4` | Recibe cursos y políticas; produce veredicto y primera razón de rechazo. |
+| `evaluar_combinacion/3` | Consulta o enumera combinaciones por ID desde `Main.pl`. |
+| `procesar_combinaciones/3` | Recibe combinaciones y políticas; reúne los resultados enriquecidos. |
+| `construir_reporte/2` | Genera el diccionario final con `resumen` y `combinaciones`. |
+| `exportar_archivo/2` | Serializa el reporte en JSON UTF-8 en la ruta indicada. |
+| `main/0` | Ejecuta el flujo CLI completo con rutas por defecto o argumentos personalizados. |
 
 ### Predicado multimodo: `creditos_carrera/3`
 
-Los modos `+` y `-` identifican argumentos de entrada y salida, respectivamente. Para probar ambos modos, desde `Prolog/` ejecutar `swipl -q -s Motor_Logico/balance_Carrera.pl`.
+Para probar ambos modos desde `Prolog/`, ejecutar `swipl -q -s Motor_Logico/balance_Carrera.pl`:
 
 **Modo 1 — `creditos_carrera(+Cursos, +Carrera, -Total)`:** calcula los créditos de una carrera conocida.
 
 ```prolog
 ?- creditos_carrera([
-       curso(a, 1, 4, computadores, programacion),
-       curso(b, 1, 3, computadores, matematica),
-       curso(c, 1, 3, electronica, circuitos)
+       curso(a, 1, 4, computadores, computacion, 6),
+       curso(b, 1, 3, computadores, matematica, 5),
+       curso(c, 1, 3, electronica, electronica, 6)
    ], computadores, Total).
 Total = 7.
 ```
 
-**Modo 2 — `creditos_carrera(+Cursos, -Carrera, -Total)`:** enumera las carreras presentes y sus créditos mediante backtracking (pulsar `;` para la siguiente solución).
+**Modo 2 — `creditos_carrera(+Cursos, -Carrera, -Total)`:** enumera las carreras presentes y sus créditos mediante backtracking.
 
 ```prolog
 ?- creditos_carrera([
-       curso(a, 1, 4, computadores, programacion),
-       curso(b, 1, 3, computadores, matematica),
-       curso(c, 1, 3, electronica, circuitos)
+       curso(a, 1, 4, computadores, computacion, 6),
+       curso(b, 1, 3, computadores, matematica, 5),
+       curso(c, 1, 3, electronica, electronica, 6)
    ], Carrera, Total).
 Carrera = computadores,
 Total = 7 ;
@@ -220,63 +292,59 @@ Carrera = electronica,
 Total = 3.
 ```
 
-Ambos modos utilizan la misma definición del predicado. `member/2` permite seleccionar una carrera conocida o enumerar las carreras presentes sin duplicados. Una carrera ausente no produce una solución.
+---
 
 ## 6. Casos límite y pruebas
 
 | Caso límite | Tratamiento implementado |
 | --- | --- |
-| 8 de 10 créditos en una carrera con máximo de 80 % | Cumple: se utiliza comparación inclusiva sin división. |
-| Una sola carrera con créditos positivos | Cumple con máximo de 100 %; no cumple con un máximo inferior. |
-| Dos cursos de la misma área con límite de dos | Cumple; un tercer curso provoca el rechazo. |
-| Par incompatible en orden inverso | Se detecta por la relación simétrica. |
-| Combinación vacía con política de área válida | Cumple las tres reglas por ausencia de incumplimientos. |
-| Total de créditos igual a cero | El balance cumple si existen las políticas requeridas, pues la comparación se reduce a `0 =< 0`. No se calcula un porcentaje indefinido. |
+| 8 de 10 créditos en una carrera con máximo de 80 % | Cumple: comparación inclusiva mediante multiplicación cruzada. |
+| Una sola carrera con créditos positivos | Cumple con máximo de 100 %; falla con un máximo inferior. |
+| Dos cursos de la misma área con límite de 2 | Cumple; un tercer curso provoca el rechazo `limite_area`. |
+| Par incompatible en orden inverso | Se detecta mediante las dos cláusulas simétricas de `cursos_incompatibles/3`. |
+| Diferencia de bloques exactamente igual a 4 | Cumple (`MaxBloque - MinBloque =< 4`); una diferencia de 5 o más provoca `dispersion_bloques`. |
+| Combinación vacía con políticas válidas | Cumple las cuatro reglas por vacuidad. |
+| Total de créditos igual a cero | El balance cumple si existen las políticas requeridas (`0 =< 0`), evitando división por cero. |
 
-Los casos anteriores se prueban con datos ficticios. El tratamiento de combinaciones vacías y de cero créditos describe el comportamiento del motor, no una política oficial del TEC.
+### Casos reales verificados en el pipeline completo
 
-**Caso límite real:**
+* **Caso real 1 (`Estudiante_CE_2.json`, Bloque 6):** Racket genera **73** combinaciones válidas en horario y créditos (12–18 créditos). Al evaluarlas en Prolog con `Politica.pl`, se obtienen **53 combinaciones válidas** (`ninguna`) y **20 rechazadas** por `incompatibilidad` (debido a la presencia simultánea de `CE1109` y `CE1110`, donde además en las combinaciones que incluyen `CE4301` se evidencia la interacción con el área `electronica`).
+* **Caso real 2 (`Estudiante_CE_3.json`, Bloque 7–8 con rezago en Bloque 2):** incluye `CI1407` (Bloque 2) junto con cursos de Bloque 7 y 8 (`CE4303`, `CE1112`, `CE4302`, `CE1111`, `CE1116`, `AE4208`). Cuando la combinación contiene `CI1407` junto con cursos de Bloque 7 u 8, la dispersión alcanza `5` o `6`, superando `max_dispersion_bloques(4)` y generando el rechazo `dispersion_bloques`, mientras que las combinaciones con `CE4303` y `CE1112` se rechazan primero por `incompatibilidad` debido al orden de prioridad de `Evaluador.pl`.
 
-> [Identificar una combinación o situación real de los planes utilizados, explicar el caso límite, los parámetros aplicables y cómo se resolvió, incluyendo el resultado de la evaluación.]
+---
 
-`Pruebas.pl` define 44 pruebas PLUnit distribuidas en balance (10), área (6), incompatibilidades (7), evaluador (15) e integración (6). Incluye pruebas de cambios de política, prioridad de reglas, consultas multimodo y serialización de booleanos JSON.
+## 7. Ejecución del pipeline completo y pruebas
 
-La ejecución directa del Main de demostración y su ejecutable de Windows se verificaron con seis combinaciones ficticias:
+Requisito: `gcc`, `racket` y `swipl` (SWI-Prolog) disponibles en el `PATH`.
 
-| ID | Cumple | Razón obtenida |
-| --- | --- | --- |
-| 1 | `true` | `ninguna` |
-| 2 | `false` | `balance_carreras` |
-| 3 | `false` | `limite_area` |
-| 4 | `false` | `incompatibilidad` |
-| 5 | `false` | `balance_carreras` |
-| 6 | `false` | `limite_area` |
+### Pipeline completo (C → Racket → Prolog)
 
-## 7. Ejecución y compilación
+Desde la raíz del proyecto (`CE_stema_Matricula/`), todas las salidas se centralizan en `outputs/`:
 
-Requisito: SWI-Prolog disponible desde la línea de comandos. En Windows, verificar con `swipl --version`. Ejecutar los siguientes comandos desde el directorio `Prolog/`.
+```powershell
+# 1. Compilar y ejecutar C -> outputs/catalogo_de_salida_C.json
+gcc -Wall -Wextra -o main.exe main.c consultant.c Filter.c Horario.c Exportar.c
+.\main.exe "Data/horarios_estudiante_CE_1_8_areas.csv" "Data/Estudiantes/Estudiante_CE_2.json"
 
-**Ejecutar las pruebas automatizadas:**
+# 2. Ejecutar Racket -> outputs/catalogo_de_salida_racket.json
+cd Racket
+racket main.rkt "../Data/Estudiantes/Estudiante_CE_2.json" "../outputs/catalogo_de_salida_C.json"
+
+# 3. Ejecutar Prolog -> outputs/catalogo_de_salida_prolog.json
+cd ..\Prolog
+swipl -q -s Main.pl -g main -t halt
+```
+
+También se pueden pasar rutas personalizadas a `Main.pl` mediante argumentos CLI:
+
+```powershell
+swipl -q -s Main.pl -g main -t halt -- "../outputs/catalogo_de_salida_racket.json" "Politica.pl" "../outputs/catalogo_de_salida_prolog.json"
+```
+
+### Ejecutar las pruebas unitarias (PLUnit)
+
+Desde `Prolog/`:
 
 ```powershell
 swipl -q -s Motor_Logico/Pruebas.pl -g run_tests -t halt
 ```
-
-Resultado esperado: 44 pruebas exitosas.
-
-**Ejecutar el Main directamente:**
-
-```powershell
-swipl -q -s Main.pl -g main -t halt
-```
-
-Con `Entrada_Simulada.pl`, imprime las políticas y las seis combinaciones recibidas, seguidas de los seis diccionarios de salida. La integración definitiva debe utilizar la entrada real y escribir el archivo JSON.
-
-**Compilar y empaquetar como ejecutable de Windows (opcional):**
-
-```powershell
-swipl --goal=main --stand_alone=true -o Main.exe -c Main.pl
-.\Main.exe
-```
-
-El ejecutable incorpora los módulos importados y debe recompilarse cuando cambien los archivos fuente. La ejecución con SWI-Prolog sigue siendo el procedimiento exigido por el enunciado.
