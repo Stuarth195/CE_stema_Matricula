@@ -8,6 +8,7 @@
 
 :- use_module('Motor_Logico/Evaluador.pl', [evaluar_combinacion/4]).
 :- use_module(library(lists), [member/2]).
+:- use_module('Exportador_JSON.pl', [exportar_archivo/2]).
 
 
 
@@ -79,6 +80,7 @@ main :-
     forall(member(Combinacion, Combinaciones),
         format('~q.~n', [Combinacion])),
     procesar_combinaciones(Combinaciones, Politicas, Resultados),
+    exportar_archivo(Resultados, '../catalogo_resultados.json'),
     format('~n=== OUTPUT: DATOS PARA DAVID (ANTES DE JSON) ===~n', []),
     forall(member(Resultado, Resultados),
         format('~q.~n', [Resultado])),
