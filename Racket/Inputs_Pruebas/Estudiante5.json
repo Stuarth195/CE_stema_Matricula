@@ -1,0 +1,36 @@
+{
+  "carnet": "2026044556",
+  "cursos_interes": [
+    {
+      "codigo": "CS3401",
+      "grupos": [
+        1,
+        4
+      ]
+    },
+    {
+      "codigo": "CE3201",
+      "grupos": [
+        1,
+        5
+      ]
+    },
+    {
+      "codigo": "SO4604",
+      "grupos": [
+        3,
+        5,
+        6
+      ]
+    },
+    {
+      "codigo": "IC4810",
+      "grupos": [
+        1,
+        6
+      ]
+    }
+  ],
+  "creditos_min": 12,
+  "creditos_max": 16
+}

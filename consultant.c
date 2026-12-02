@@ -4,7 +4,7 @@
 #include "constants.h"
 #include "consultant.h"
 
-// Función auxiliar para extraer el nombre de la carrera a partir de la ruta del archivo
+// Respaldo: extrae el nombre de la carrera a partir de la ruta del CSV si el JSON no lo trae
 static void extraer_carrera_de_ruta(const char *ruta, char *carrera_out, size_t tam_out) {
     const char *ultimo_slash = strrchr(ruta, '\\');
     const char *ultimo_slash2 = strrchr(ruta, '/');
@@ -18,13 +18,12 @@ static void extraer_carrera_de_ruta(const char *ruta, char *carrera_out, size_t 
     strncpy(temp, nombre_archivo, sizeof(temp) - 1);
     temp[sizeof(temp) - 1] = '\0';
 
-    // Quitar la extensión (.csv)
+    // Quitar la extension (.csv)
     char *punto = strrchr(temp, '.');
     if (punto != NULL) {
         *punto = '\0';
     }
 
-    // Formatear el string final como "Ingeniería <Nombre>"
     snprintf(carrera_out, tam_out, "Ingeniería %s", temp);
 }
 
@@ -44,26 +43,30 @@ static int parse_csv_line(char *line, char fields[CSV_FIELD_COUNT][CSV_FIELD_SIZ
 
     while (*cursor != '\0' && *cursor != '\n' && *cursor != '\r') {
         if (*cursor == ',') {
-            size_t length = (size_t)(cursor - start);
-            if (length >= CSV_FIELD_SIZE) {
-                length = CSV_FIELD_SIZE - 1;
-            }
+            if (field_index < CSV_FIELD_COUNT) {
+                size_t length = (size_t)(cursor - start);
+                if (length >= CSV_FIELD_SIZE) {
+                    length = CSV_FIELD_SIZE - 1;
+                }
 
-            memcpy(fields[field_index], start, length);
-            fields[field_index][length] = '\0';
+                memcpy(fields[field_index], start, length);
+                fields[field_index][length] = '\0';
+            }
             field_index++;
             start = cursor + 1;
         }
         cursor++;
     }
 
-    size_t length = (size_t)(cursor - start);
-    if (length >= CSV_FIELD_SIZE) {
-        length = CSV_FIELD_SIZE - 1;
-    }
+    if (field_index < CSV_FIELD_COUNT) {
+        size_t length = (size_t)(cursor - start);
+        if (length >= CSV_FIELD_SIZE) {
+            length = CSV_FIELD_SIZE - 1;
+        }
 
-    memcpy(fields[field_index], start, length);
-    fields[field_index][length] = '\0';
+        memcpy(fields[field_index], start, length);
+        fields[field_index][length] = '\0';
+    }
     field_index++;
 
     return field_index;
@@ -151,21 +154,36 @@ static void update_course_metadata(Curso *curso, const char fields[CSV_FIELD_COU
         copy_field(curso->correquisito, sizeof(curso->correquisito), fields[13]);
     }
 
+    if (curso->bloque == 0) {
+        curso->bloque = atoi(fields[14]);
+    }
+
+    if (curso->area[0] == '\0') {
+        copy_field(curso->area, sizeof(curso->area), fields[15]);
+    }
+
     curso->nrequisitos = 0;
     for (int i = 0; i < 3; i++) {
-        if (curso->requisito[i][0] != '\0' && strcmp(curso->requisito[i], "0") != 0 && strcmp(curso->requisito[i], "Null") != 0) {
+        if (curso->requisito[i][0] != '\0' &&
+            strcmp(curso->requisito[i], "0") != 0 &&
+            strcmp(curso->requisito[i], "Null") != 0) {
             curso->nrequisitos++;
         }
     }
 }
 
-void load_courses_from_csv(const char *path, Curso *cursos, size_t *count) {
-
+void load_courses_from_csv(const char *path, Curso *cursos, size_t *count,
+                           const char *carrera_estudiante) {
     FILE *file = fopen(path, "r");
     char line[MAX_LINE_LENGTH];
     char fields[CSV_FIELD_COUNT][CSV_FIELD_SIZE];
-    char nombre_carrera[50]; // Requerimiento parte 2 
-    extraer_carrera_de_ruta(path, nombre_carrera, sizeof(nombre_carrera));// funcion auxiliar 
+    char nombre_carrera[64];
+
+    if (carrera_estudiante != NULL && carrera_estudiante[0] != '\0') {
+        copy_field(nombre_carrera, sizeof(nombre_carrera), carrera_estudiante);
+    } else {
+        extraer_carrera_de_ruta(path, nombre_carrera, sizeof(nombre_carrera));
+    }
 
     if (file == NULL) {
         perror("No se pudo abrir el archivo CSV");
@@ -234,4 +252,3 @@ void load_courses_from_csv(const char *path, Curso *cursos, size_t *count) {
 
     fclose(file);
 }
-

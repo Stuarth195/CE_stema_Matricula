@@ -1,0 +1,34 @@
+{
+  "carnet": "2025098765",
+  "cursos_interes": [
+    {
+      "codigo": "CE1108",
+      "grupos": [
+        1
+      ]
+    },
+    {
+      "codigo": "CE3101",
+      "grupos": [
+        1,
+        2
+      ]
+    },
+    {
+      "codigo": "PI5516",
+      "grupos": [
+        1,
+        2
+      ]
+    },
+    {
+      "codigo": "CE3201",
+      "grupos": [
+        1,
+        2
+      ]
+    }    
+  ],
+  "creditos_min": 5,
+  "creditos_max": 18
+}

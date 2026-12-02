@@ -17,7 +17,8 @@ void marcar_matriculables(Curso *catalogo, int total_cursos,
 
 /*
  * Exporta el catalogo completo a un archivo JSON en 'path'.
- * Estructura por curso: codigo, nombre, creditos, grupos[ {numero, bloques[ {dia,inicio,fin} ]} ],
+ * Estructura por curso: carrera, codigo, nombre, creditos, bloque, area,
+ * grupos[ {numero, bloques[ {dia,inicio,fin} ]} ],
  * requisitos[], correquisito, choca_con_alguno, puede_matricular.
  */
 void exportar_catalogo_json(const char *path, const Curso *catalogo, int total_cursos);

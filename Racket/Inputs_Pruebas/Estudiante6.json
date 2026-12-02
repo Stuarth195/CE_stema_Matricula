@@ -1,0 +1,29 @@
+{
+  "carnet": "2021077889",
+  "cursos_interes": [
+    {
+      "codigo": "SO4604",
+      "grupos": [
+        1,
+        2
+      ]
+    },
+    {
+      "codigo": "CE1105",
+      "grupos": [
+        1,
+        4
+      ]
+    },
+    {
+      "codigo": "CE1107",
+      "grupos": [
+        2,
+        3,
+        4
+      ]
+    }
+  ],
+  "creditos_min": 6,
+  "creditos_max": 12
+}
