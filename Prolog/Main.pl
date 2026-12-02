@@ -8,28 +8,13 @@
 
 :- use_module('Motor_Logico/Evaluador.pl', [evaluar_combinacion/4]).
 :- use_module(library(lists), [member/2]).
+:- use_module(library(filesex), [make_directory_path/1]).
 :- use_module('Exportador_JSON.pl', [exportar_archivo/2]).
-
-
-
-
-
-
-
-% UNICA DEPENDENCIA TEMPORAL: sustituir por el modulo real de Claudio.
-% El proveedor debe exportar combinacion/2 y obtener_politicas/1.
-:- use_module('Entrada_Simulada.pl', [combinacion/2, obtener_politicas/1]).
-
-
-
-
-
-
-
-
-
-
-
+:- use_module('Entrada.pl', [
+    combinacion/2,
+    obtener_politicas/1,
+    cargar_datos/2
+]).
 
 % Obtiene una instantanea de la entrada. No modifica hechos.
 datos_entrada(Combinaciones, Politicas) :-
@@ -42,13 +27,12 @@ evaluar_combinacion(Id, Cumple, Razon) :-
     combinacion(Id, Cursos),
     evaluar_combinacion(Cursos, Politicas, Cumple, Razon).
 
-% Construye el resultado de una combinacion usando el motor existente.
-% Se conservan el ID y los pares curso-grupo.
-% Los diccionarios son datos Prolog, no texto JSON ni archivos.
+% Construye el resultado de una combinacion usando el motor logico.
+% Contrato de curso: curso(Codigo, Grupo, Creditos, Carrera, Area, Bloque).
 resultado_combinacion(combinacion(Id, Cursos), Politicas, Resultado) :-
     evaluar_combinacion(Cursos, Politicas, Cumple, Razon),
     findall(par{codigo:Codigo, grupo:Grupo},
-        member(curso(Codigo, Grupo, _, _, _), Cursos), Pares),
+        member(curso(Codigo, Grupo, _, _, _, _), Cursos), Pares),
     Resultado = resultado{id:Id, cursos:Pares, cumple:Cumple, razon:Razon}.
 
 % Interfaz por ID para consultar un resultado o enumerarlos.
@@ -65,26 +49,30 @@ procesar_combinaciones(Combinaciones, Politicas, Resultados) :-
          resultado_combinacion(Combinacion, Politicas, Resultado)),
         Resultados).
 
-% INTERFAZ PARA DAVID: recibe una lista de diccionarios lista para serializar.
+% Devuelve la lista de diccionarios lista para serializar.
 resultados(Resultados) :-
     datos_entrada(Combinaciones, Politicas),
     procesar_combinaciones(Combinaciones, Politicas, Resultados).
 
-% Ejecucion de demostracion: muestra exactamente los datos que procesa.
-% Cuando la integracion este lista, se puede quitar este debug sin alterar
-% resultados/1 ni procesar_combinaciones/3.
+% Punto de entrada CLI para swipl.
+% Uso: swipl -q -s Main.pl -g main -t halt -- [combinaciones.json] [Politica.pl] [salida.json]
 main :-
+    current_prolog_flag(argv, Argv),
+    ( Argv = [RutaJSON, RutaPolitica, RutaSalida]
+    -> true
+    ;  Argv = [RutaJSON, RutaPolitica]
+    -> RutaSalida = '../outputs/catalogo_de_salida_prolog.json'
+    ;  RutaJSON = '../outputs/catalogo_de_salida_racket.json',
+       RutaPolitica = 'Politica.pl',
+       RutaSalida = '../outputs/catalogo_de_salida_prolog.json'
+    ),
+    file_directory_name(RutaSalida, DirSalida),
+    make_directory_path(DirSalida),
+    cargar_datos(RutaJSON, RutaPolitica),
     datos_entrada(Combinaciones, Politicas),
-    format('~n=== INPUT: DATOS RECIBIDOS DE CLAUDIO ===~n', []),
-    format('Politicas: ~q~n~n', [Politicas]),
-    forall(member(Combinacion, Combinaciones),
-        format('~q.~n', [Combinacion])),
     procesar_combinaciones(Combinaciones, Politicas, Resultados),
-    exportar_archivo(Resultados, '../catalogo_resultados.json'),
-    format('~n=== OUTPUT: DATOS PARA DAVID (ANTES DE JSON) ===~n', []),
-    forall(member(Resultado, Resultados),
-        format('~q.~n', [Resultado])),
+    exportar_archivo(Resultados, RutaSalida),
     length(Combinaciones, CantidadEntrada),
     length(Resultados, CantidadSalida),
-    format('~nCombinaciones recibidas: ~d~nResultados entregados: ~d~n',
-        [CantidadEntrada, CantidadSalida]).
+    format('Combinaciones evaluadas: ~d~nResultados exportados a ~w: ~d~n',
+        [CantidadEntrada, RutaSalida, CantidadSalida]).

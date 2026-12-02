@@ -6,6 +6,7 @@
 :- use_module('balance_Carrera.pl').
 :- use_module('Limite_Area.pl').
 :- use_module('Incompatibilidades.pl').
+:- use_module('Dispersion_Bloques.pl').
 
 
 % Predicado principal del motor logico.
@@ -35,6 +36,12 @@ resultado(Cursos, Politicas, false, limite_area) :-
 
 resultado(Cursos, Politicas, false, incompatibilidad) :-
     \+ cumple_incompatibilidades(Cursos, Politicas),
+    !.
+
+
+% Regla 4: Dispersion maxima entre bloques (semestres).
+resultado(Cursos, Politicas, false, dispersion_bloques) :-
+    \+ cumple_dispersion_bloques(Cursos, Politicas),
     !.
 
 

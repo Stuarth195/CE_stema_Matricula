@@ -10,48 +10,14 @@
 ;; MAIN - CEmestre
 ;; ============================================================
 
-(: quitar-tilde (-> Char Char))
-(define (quitar-tilde ch)
-  (case ch
-    [(#\á) #\a] [(#\Á) #\A]
-    [(#\é) #\e] [(#\É) #\E]
-    [(#\í) #\i] [(#\Í) #\I]
-    [(#\ó) #\o] [(#\Ó) #\O]
-    [(#\ú) #\u] [(#\Ú) #\U]
-    [(#\ñ) #\n] [(#\Ñ) #\N]
-    [else ch]))
-
-;; Normaliza la carrera para formar un nombre de archivo seguro (igual que C)
-(: sanitizar-para-archivo (-> String String))
-(define (sanitizar-para-archivo texto)
-  (let loop ([chars : (Listof Char) (string->list texto)]
-             [acum : (Listof Char) '()])
-    (cond
-      [(null? chars)
-       (let ([limpios (if (and (pair? acum) (char=? (car acum) #\_))
-                          (cdr acum)
-                          acum)])
-         (list->string (reverse limpios)))]
-      [else
-       (let ([c (quitar-tilde (car chars))])
-         (cond
-           [(or (char-alphabetic? c) (char-numeric? c) (char=? c #\_) (char=? c #\-))
-            (loop (cdr chars) (cons c acum))]
-           [(char-whitespace? c)
-            (if (and (pair? acum) (not (char=? (car acum) #\_)))
-                (loop (cdr chars) (cons #\_ acum))
-                (loop (cdr chars) acum))]
-           [else
-            (loop (cdr chars) acum)]))])))
-
-(: resolver-ruta-salida (-> (U String #f) Preferencia String))
-(define (resolver-ruta-salida ruta-explicita preferencias)
+(: resolver-ruta-salida (-> (U String #f) String))
+(define (resolver-ruta-salida ruta-explicita)
   (if (string? ruta-explicita)
       ruta-explicita
-      (let ([carrera-limpia (sanitizar-para-archivo (Preferencia-carrera preferencias))])
-        (if (string=? carrera-limpia "")
-            "combinaciones_salida.json"
-            (string-append "combinaciones_salida_" carrera-limpia ".json")))))
+      (begin
+        (unless (directory-exists? "../outputs")
+          (make-directory "../outputs"))
+        "../outputs/catalogo_de_salida_racket.json")))
 
 (: cargar-lista-cursos (-> String (Listof Curso)))
 (define (cargar-lista-cursos ruta-catalogo)
@@ -97,7 +63,7 @@
          [lista-cursos : (Listof Curso)
                        (cargar-lista-cursos ruta-catalogo)]
          [ruta-salida : String
-                      (resolver-ruta-salida ruta-salida-opcional preferencias)])
+                      (resolver-ruta-salida ruta-salida-opcional)])
 
     (imprimir-preferencias preferencias)
     (imprimir-lista-cursos lista-cursos)
@@ -130,5 +96,5 @@
                          (if (= n-args 3) (vector-ref argumentos 2) #f)))
         (begin
           (eprintf "Uso: generador.exe <estudiante.json> <catalogo.json> [salida.json]\n")
-          (eprintf "Ejemplo: racket main.rkt \"../Data/Estudiantes/Estudiante_CE_1.json\" \"../catalogo_salida_Ingenieria_en_Computadores.json\"\n")
+          (eprintf "Ejemplo: racket main.rkt \"../Data/Estudiantes/Estudiante_CE_1.json\" \"../outputs/catalogo_de_salida_C.json\"\n")
           (exit 1)))))
