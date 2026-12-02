@@ -20,8 +20,8 @@ cursos_incompatibles(Codigo1, Codigo2, Politicas) :-
 % Detecta un par incompatible dentro de la combinacion.
 % Cada curso se compara solamente con los que le siguen.
 
-existe_incompatibilidad([curso(Codigo1, _, _, _, _) | Resto], Politicas) :-
-    member(curso(Codigo2, _, _, _, _), Resto),
+existe_incompatibilidad([curso(Codigo1, _, _, _, _, _) | Resto], Politicas) :-
+    member(curso(Codigo2, _, _, _, _, _), Resto),
     cursos_incompatibles(Codigo1, Codigo2, Politicas).
 
 existe_incompatibilidad([_ | Resto], Politicas) :-

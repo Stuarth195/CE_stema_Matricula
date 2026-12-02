@@ -1,17 +1,69 @@
 {
-  "carnet": "2024123456",
-  "nombre": "Estudiante CE 1",
+  "carnet": "2023104512",
+  "nombre": "Estudiante CE 2",
   "carrera": "Ingeniería en Computadores",
   "cursos_aprobados": [
-    "CE1101", "CE1104", "MA1102", "MA1403", "QU1106", "QU1102",
-    "CE1103", "CE1105", "FI1101", "FI1201", "MA1103"
+    "MA0101",
+    "CE1101",
+    "CE1104",
+    "MA1102",
+    "MA1403",
+    "QU1106",
+    "QU1102",
+    "CE1103",
+    "CE1105",
+    "CI1407",
+    "CS1502",
+    "FI1101",
+    "FI1201",
+    "MA1103",
+    "CE2103",
+    "CS2101",
+    "EL2113",
+    "FI1102",
+    "FI1202",
+    "MA2104",
+    "CE1106",
+    "CE2201",
+    "EL2114",
+    "EL2207",
+    "PI2609",
+    "SO4604",
+    "CE1107",
+    "CE3101",
+    "CE3201",
+    "MA2105",
+    "CI0205"
   ],
   "cursos_interes": [
-    { "codigo": "CE2103", "grupos": [1] },
-    { "codigo": "EL2113", "grupos": [1, 2, 3] },
-    { "codigo": "FI1102", "grupos": [1, 2, 3] },
-    { "codigo": "MA2104", "grupos": [1, 2, 4] },
-    { "codigo": "CS2101", "grupos": [1, 2, 3] }
+    {
+      "codigo": "CE1108",
+      "grupos": [1]
+    },
+    {
+      "codigo": "CE1109",
+      "grupos": [1]
+    },
+    {
+      "codigo": "CE1110",
+      "grupos": [1]
+    },
+    {
+      "codigo": "CE4301",
+      "grupos": [1]
+    },
+    {
+      "codigo": "PI5516",
+      "grupos": [1, 2]
+    },
+    {
+      "codigo": "CI3203",
+      "grupos": [1]
+    },
+    {
+      "codigo": "CE1111",
+      "grupos": [1]
+    }
   ],
   "creditos_min": 12,
   "creditos_max": 18

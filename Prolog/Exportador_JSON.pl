@@ -6,13 +6,11 @@
 
 :- use_module(library(http/json)).
 
-% Serializa los resultados ya evaluados por Main.pl.
 exportar_resultados(Stream) :-
     main_prolog:resultados(Resultados),
-    json_write_dict(Stream, Resultados, [width(0)]),
+    json_write_dict(Stream, Resultados),
     nl(Stream).
 
-% Abre el archivo con UTF-8 y garantiza que el stream se cierre.
 exportar_archivo(Path) :-
     setup_call_cleanup(
         open(Path, write, Stream, [encoding(utf8)]),
@@ -20,10 +18,9 @@ exportar_archivo(Path) :-
         close(Stream)
     ).
 
-% Variante con una ruta alternativa usando una lista de resultados ya procesada.
-exportar_archivo(Resultados, Path) :-
+exportar_archivo(Datos, Path) :-
     setup_call_cleanup(
         open(Path, write, Stream, [encoding(utf8)]),
-        (json_write_dict(Stream, Resultados, [width(0)]), nl(Stream)),
+        (json_write_dict(Stream, Datos), nl(Stream)),
         close(Stream)
     ).

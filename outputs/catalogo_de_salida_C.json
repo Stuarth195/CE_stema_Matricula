@@ -54,7 +54,7 @@
       "requisitos": ["CS2101"],
       "correquisito": null,
       "choca_con_alguno": true,
-      "puede_matricular": false
+      "puede_matricular": true
     },
     {
       "carrera": "Ingeniería en Computadores",
@@ -243,7 +243,7 @@
       "requisitos": ["CE1107"],
       "correquisito": null,
       "choca_con_alguno": true,
-      "puede_matricular": false
+      "puede_matricular": true
     },
     {
       "carrera": "Ingeniería en Computadores",
@@ -264,7 +264,7 @@
       "requisitos": ["EL2207", "SO4604", "SO4604"],
       "correquisito": null,
       "choca_con_alguno": true,
-      "puede_matricular": false
+      "puede_matricular": true
     },
     {
       "carrera": "Ingeniería en Computadores",
@@ -285,7 +285,7 @@
       "requisitos": ["EL2114", "MA2105", "MA2105"],
       "correquisito": null,
       "choca_con_alguno": true,
-      "puede_matricular": false
+      "puede_matricular": true
     },
     {
       "carrera": "Ingeniería en Computadores",
@@ -306,7 +306,7 @@
       "requisitos": ["MA2105"],
       "correquisito": null,
       "choca_con_alguno": true,
-      "puede_matricular": false
+      "puede_matricular": true
     },
     {
       "carrera": "Ingeniería en Computadores",
@@ -390,7 +390,7 @@
       "requisitos": ["CE1103", "CE1105", "CE1105"],
       "correquisito": null,
       "choca_con_alguno": true,
-      "puede_matricular": true
+      "puede_matricular": false
     },
     {
       "carrera": "Ingeniería en Computadores",
@@ -507,7 +507,7 @@
       "requisitos": ["CE1107", "CE3201", "CE3201"],
       "correquisito": null,
       "choca_con_alguno": true,
-      "puede_matricular": false
+      "puede_matricular": true
     },
     {
       "carrera": "Ingeniería en Computadores",
@@ -615,7 +615,7 @@
       "requisitos": [],
       "correquisito": null,
       "choca_con_alguno": true,
-      "puede_matricular": true
+      "puede_matricular": false
     },
     {
       "carrera": "Ingeniería en Computadores",
@@ -635,7 +635,7 @@
       "requisitos": ["CI0205"],
       "correquisito": null,
       "choca_con_alguno": true,
-      "puede_matricular": false
+      "puede_matricular": true
     },
     {
       "carrera": "Ingeniería en Computadores",
@@ -679,7 +679,7 @@
       "requisitos": [],
       "correquisito": null,
       "choca_con_alguno": true,
-      "puede_matricular": true
+      "puede_matricular": false
     },
     {
       "carrera": "Ingeniería en Computadores",
@@ -741,7 +741,7 @@
       "requisitos": [],
       "correquisito": null,
       "choca_con_alguno": true,
-      "puede_matricular": true
+      "puede_matricular": false
     },
     {
       "carrera": "Ingeniería en Computadores",
@@ -821,7 +821,7 @@
       "requisitos": ["CS2101"],
       "correquisito": null,
       "choca_con_alguno": true,
-      "puede_matricular": false
+      "puede_matricular": true
     },
     {
       "carrera": "Ingeniería en Computadores",
@@ -862,7 +862,7 @@
       "requisitos": ["FI1101", "MA1102", "MA1102"],
       "correquisito": null,
       "choca_con_alguno": true,
-      "puede_matricular": true
+      "puede_matricular": false
     },
     {
       "carrera": "Ingeniería en Computadores",
@@ -1170,7 +1170,7 @@
       "requisitos": ["FI1101"],
       "correquisito": null,
       "choca_con_alguno": true,
-      "puede_matricular": true
+      "puede_matricular": false
     },
     {
       "carrera": "Ingeniería en Computadores",
@@ -1402,7 +1402,7 @@
       "requisitos": ["FI1201"],
       "correquisito": null,
       "choca_con_alguno": true,
-      "puede_matricular": true
+      "puede_matricular": false
     },
     {
       "carrera": "Ingeniería en Computadores",
@@ -1832,7 +1832,7 @@
       "requisitos": ["MA1103"],
       "correquisito": null,
       "choca_con_alguno": true,
-      "puede_matricular": true
+      "puede_matricular": false
     },
     {
       "carrera": "Ingeniería en Computadores",
@@ -1914,7 +1914,7 @@
       "requisitos": ["MA1103"],
       "correquisito": null,
       "choca_con_alguno": true,
-      "puede_matricular": true
+      "puede_matricular": false
     },
     {
       "carrera": "Ingeniería en Computadores",
@@ -1972,7 +1972,7 @@
       "requisitos": ["PI2609"],
       "correquisito": null,
       "choca_con_alguno": true,
-      "puede_matricular": false
+      "puede_matricular": true
     },
     {
       "carrera": "Ingeniería en Computadores",

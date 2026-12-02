@@ -3,8 +3,6 @@
 % ============================================================
 
 % 1. Porcentaje maximo de creditos totales permitidos por carrera.
-%    Se configura en 100 para permitir horarios de una sola carrera;
-%    puede reducirse (ej. 75 u 80) para exigir balance entre carreras.
 max_porcentaje('Ingeniería en Computadores', 100).
 max_porcentaje('Ingeniería en Computación', 100).
 
@@ -21,6 +19,5 @@ incompatibles('IC3002', 'IC5821').  % Análisis de Algoritmos vs Requerimientos 
 incompatibles('IC6600', 'IC8071').  % Principios de Sistemas Operativos vs Seguridad del Software (B6)
 incompatibles('IC7602', 'IC7841').  % Redes vs Proyecto de Ingeniería de Software (B7)
 
-
-% 4. Maximo de semestres de diferencia entre el curso mas bajo y mas alto de la combinacion
-max_dispersion_bloques(2).
+% 4. Maximo de semestres de diferencia entre el curso mas bajo y mas alto de la combinacion.
+max_dispersion_bloques(4).
