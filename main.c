@@ -1,4 +1,3 @@
-#include <ctype.h>
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
@@ -8,43 +7,13 @@
 #include "Filter.h"
 #include "Exportar.h"
 
-// Normaliza un texto UTF-8 (tildes/espacios) para construir un nombre de archivo seguro
-static void sanitizar_para_archivo(const char *src, char *dest, size_t dest_size) {
-    size_t j = 0;
-    const unsigned char *p = (const unsigned char *)src;
-
-    while (*p != '\0' && j < dest_size - 1) {
-        if (*p == 0xC3 && p[1] != '\0') {
-            unsigned char next = p[1];
-            char rep = 0;
-            if (next == 0xA1 || next == 0x81) rep = (next == 0x81) ? 'A' : 'a';
-            else if (next == 0xA9 || next == 0x89) rep = (next == 0x89) ? 'E' : 'e';
-            else if (next == 0xAD || next == 0x8D) rep = (next == 0x8D) ? 'I' : 'i';
-            else if (next == 0xB3 || next == 0x93) rep = (next == 0x93) ? 'O' : 'o';
-            else if (next == 0xBA || next == 0x9A) rep = (next == 0x9A) ? 'U' : 'u';
-            else if (next == 0xB1 || next == 0x91) rep = (next == 0x91) ? 'N' : 'n';
-            if (rep != 0) {
-                dest[j++] = rep;
-            }
-            p += 2;
-        } else if (isalnum(*p) || *p == '_' || *p == '-') {
-            dest[j++] = (char)*p;
-            p++;
-        } else if (isspace(*p)) {
-            if (j > 0 && dest[j - 1] != '_') {
-                dest[j++] = '_';
-            }
-            p++;
-        } else {
-            p++;
-        }
-    }
-
-    while (j > 0 && dest[j - 1] == '_') {
-        j--;
-    }
-    dest[j] = '\0';
-}
+#ifdef _WIN32
+#include <direct.h>
+#define CREAR_DIR(d) _mkdir(d)
+#else
+#include <sys/stat.h>
+#define CREAR_DIR(d) mkdir(d, 0755)
+#endif
 
 int main(int argc, char *argv[]) {
     if (argc < 3) {
@@ -60,20 +29,13 @@ int main(int argc, char *argv[]) {
            (mi_estudiante.carrera[0] != '\0') ? mi_estudiante.carrera : "(respaldo desde CSV)",
            mi_estudiante.nmaterias);
 
-    // 2. Determinar el nombre del archivo JSON de salida basado en la carrera (o argumento 3)
+    // 2. Determinar el nombre del archivo JSON de salida
     char ruta_salida[160];
     if (argc >= 4) {
         snprintf(ruta_salida, sizeof(ruta_salida), "%s", argv[3]);
-    } else if (mi_estudiante.carrera[0] != '\0') {
-        char carrera_limpia[64];
-        sanitizar_para_archivo(mi_estudiante.carrera, carrera_limpia, sizeof(carrera_limpia));
-        if (carrera_limpia[0] != '\0') {
-            snprintf(ruta_salida, sizeof(ruta_salida), "catalogo_salida_%s.json", carrera_limpia);
-        } else {
-            snprintf(ruta_salida, sizeof(ruta_salida), "catalogo_salida.json");
-        }
     } else {
-        snprintf(ruta_salida, sizeof(ruta_salida), "catalogo_salida.json");
+        CREAR_DIR("outputs");
+        snprintf(ruta_salida, sizeof(ruta_salida), "outputs/catalogo_de_salida_C.json");
     }
 
     // Reservar los arreglos en el heap para evitar Stack Overflow en Windows (~3.5 MB)

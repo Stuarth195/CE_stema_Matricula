@@ -1,0 +1,5908 @@
+[
+  {
+    "pares": [
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "09:20",
+              "inicio": "07:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "09:20",
+              "inicio": "07:30"
+            }
+          ],
+          "numero": 1
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Algoritmos y estructuras de datos II",
+          "choca_con_alguno": 1,
+          "area": "computacion",
+          "creditos": 4,
+          "requisitos": [
+            "CE1103",
+            "CE1105",
+            "CE1105"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "CE2103"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "11:20",
+              "inicio": "09:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "11:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 2
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Circuitos eléctricos en corriente continua",
+          "choca_con_alguno": 1,
+          "area": "electronica",
+          "creditos": 4,
+          "requisitos": [
+            "FI1101",
+            "MA1102",
+            "MA1102"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "EL2113"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "19:50",
+              "inicio": "18:00"
+            },
+            {
+              "dia": "MAR",
+              "fin": "19:50",
+              "inicio": "18:00"
+            }
+          ],
+          "numero": 2
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Cálculo superior",
+          "choca_con_alguno": 1,
+          "area": "matematica",
+          "creditos": 4,
+          "requisitos": [
+            "MA1103"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "MA2104"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "VIE",
+              "fin": "12:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 1
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Ambiente humano",
+          "choca_con_alguno": 1,
+          "area": "humanidades",
+          "creditos": 2,
+          "requisitos": [
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "CS2101"
+        }
+      }
+    ],
+    "creditos_totales": 14,
+    "carreras_origen": [
+      "Ingeniería en Computadores"
+    ]
+  },
+  {
+    "pares": [
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "09:20",
+              "inicio": "07:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "09:20",
+              "inicio": "07:30"
+            }
+          ],
+          "numero": 1
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Algoritmos y estructuras de datos II",
+          "choca_con_alguno": 1,
+          "area": "computacion",
+          "creditos": 4,
+          "requisitos": [
+            "CE1103",
+            "CE1105",
+            "CE1105"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "CE2103"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "11:20",
+              "inicio": "09:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "11:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 2
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Circuitos eléctricos en corriente continua",
+          "choca_con_alguno": 1,
+          "area": "electronica",
+          "creditos": 4,
+          "requisitos": [
+            "FI1101",
+            "MA1102",
+            "MA1102"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "EL2113"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "19:50",
+              "inicio": "18:00"
+            },
+            {
+              "dia": "MAR",
+              "fin": "19:50",
+              "inicio": "18:00"
+            }
+          ],
+          "numero": 2
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Cálculo superior",
+          "choca_con_alguno": 1,
+          "area": "matematica",
+          "creditos": 4,
+          "requisitos": [
+            "MA1103"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "MA2104"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "MIE",
+              "fin": "12:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 3
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Ambiente humano",
+          "choca_con_alguno": 1,
+          "area": "humanidades",
+          "creditos": 2,
+          "requisitos": [
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "CS2101"
+        }
+      }
+    ],
+    "creditos_totales": 14,
+    "carreras_origen": [
+      "Ingeniería en Computadores"
+    ]
+  },
+  {
+    "pares": [
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "09:20",
+              "inicio": "07:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "09:20",
+              "inicio": "07:30"
+            }
+          ],
+          "numero": 1
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Algoritmos y estructuras de datos II",
+          "choca_con_alguno": 1,
+          "area": "computacion",
+          "creditos": 4,
+          "requisitos": [
+            "CE1103",
+            "CE1105",
+            "CE1105"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "CE2103"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "11:20",
+              "inicio": "09:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "11:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 2
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Circuitos eléctricos en corriente continua",
+          "choca_con_alguno": 1,
+          "area": "electronica",
+          "creditos": 4,
+          "requisitos": [
+            "FI1101",
+            "MA1102",
+            "MA1102"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "EL2113"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "19:50",
+              "inicio": "18:00"
+            },
+            {
+              "dia": "MAR",
+              "fin": "19:50",
+              "inicio": "18:00"
+            }
+          ],
+          "numero": 2
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Cálculo superior",
+          "choca_con_alguno": 1,
+          "area": "matematica",
+          "creditos": 4,
+          "requisitos": [
+            "MA1103"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "MA2104"
+        }
+      }
+    ],
+    "creditos_totales": 12,
+    "carreras_origen": [
+      "Ingeniería en Computadores"
+    ]
+  },
+  {
+    "pares": [
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "09:20",
+              "inicio": "07:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "09:20",
+              "inicio": "07:30"
+            }
+          ],
+          "numero": 1
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Algoritmos y estructuras de datos II",
+          "choca_con_alguno": 1,
+          "area": "computacion",
+          "creditos": 4,
+          "requisitos": [
+            "CE1103",
+            "CE1105",
+            "CE1105"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "CE2103"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "11:20",
+              "inicio": "09:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "11:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 2
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Circuitos eléctricos en corriente continua",
+          "choca_con_alguno": 1,
+          "area": "electronica",
+          "creditos": 4,
+          "requisitos": [
+            "FI1101",
+            "MA1102",
+            "MA1102"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "EL2113"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "MIE",
+              "fin": "11:20",
+              "inicio": "09:30"
+            },
+            {
+              "dia": "VIE",
+              "fin": "11:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 1
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Cálculo superior",
+          "choca_con_alguno": 1,
+          "area": "matematica",
+          "creditos": 4,
+          "requisitos": [
+            "MA1103"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "MA2104"
+        }
+      }
+    ],
+    "creditos_totales": 12,
+    "carreras_origen": [
+      "Ingeniería en Computadores"
+    ]
+  },
+  {
+    "pares": [
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "09:20",
+              "inicio": "07:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "09:20",
+              "inicio": "07:30"
+            }
+          ],
+          "numero": 1
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Algoritmos y estructuras de datos II",
+          "choca_con_alguno": 1,
+          "area": "computacion",
+          "creditos": 4,
+          "requisitos": [
+            "CE1103",
+            "CE1105",
+            "CE1105"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "CE2103"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "LUN",
+              "fin": "11:20",
+              "inicio": "07:30"
+            }
+          ],
+          "numero": 3
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Circuitos eléctricos en corriente continua",
+          "choca_con_alguno": 1,
+          "area": "electronica",
+          "creditos": 4,
+          "requisitos": [
+            "FI1101",
+            "MA1102",
+            "MA1102"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "EL2113"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "11:20",
+              "inicio": "09:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "11:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 3
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Física general II",
+          "choca_con_alguno": 1,
+          "area": "ciencias_basicas",
+          "creditos": 3,
+          "requisitos": [
+            "FI1101"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "FI1102"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "19:50",
+              "inicio": "18:00"
+            },
+            {
+              "dia": "MAR",
+              "fin": "19:50",
+              "inicio": "18:00"
+            }
+          ],
+          "numero": 2
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Cálculo superior",
+          "choca_con_alguno": 1,
+          "area": "matematica",
+          "creditos": 4,
+          "requisitos": [
+            "MA1103"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "MA2104"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "VIE",
+              "fin": "12:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 1
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Ambiente humano",
+          "choca_con_alguno": 1,
+          "area": "humanidades",
+          "creditos": 2,
+          "requisitos": [
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "CS2101"
+        }
+      }
+    ],
+    "creditos_totales": 17,
+    "carreras_origen": [
+      "Ingeniería en Computadores"
+    ]
+  },
+  {
+    "pares": [
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "09:20",
+              "inicio": "07:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "09:20",
+              "inicio": "07:30"
+            }
+          ],
+          "numero": 1
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Algoritmos y estructuras de datos II",
+          "choca_con_alguno": 1,
+          "area": "computacion",
+          "creditos": 4,
+          "requisitos": [
+            "CE1103",
+            "CE1105",
+            "CE1105"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "CE2103"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "LUN",
+              "fin": "11:20",
+              "inicio": "07:30"
+            }
+          ],
+          "numero": 3
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Circuitos eléctricos en corriente continua",
+          "choca_con_alguno": 1,
+          "area": "electronica",
+          "creditos": 4,
+          "requisitos": [
+            "FI1101",
+            "MA1102",
+            "MA1102"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "EL2113"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "11:20",
+              "inicio": "09:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "11:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 3
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Física general II",
+          "choca_con_alguno": 1,
+          "area": "ciencias_basicas",
+          "creditos": 3,
+          "requisitos": [
+            "FI1101"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "FI1102"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "19:50",
+              "inicio": "18:00"
+            },
+            {
+              "dia": "MAR",
+              "fin": "19:50",
+              "inicio": "18:00"
+            }
+          ],
+          "numero": 2
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Cálculo superior",
+          "choca_con_alguno": 1,
+          "area": "matematica",
+          "creditos": 4,
+          "requisitos": [
+            "MA1103"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "MA2104"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "MIE",
+              "fin": "12:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 3
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Ambiente humano",
+          "choca_con_alguno": 1,
+          "area": "humanidades",
+          "creditos": 2,
+          "requisitos": [
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "CS2101"
+        }
+      }
+    ],
+    "creditos_totales": 17,
+    "carreras_origen": [
+      "Ingeniería en Computadores"
+    ]
+  },
+  {
+    "pares": [
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "09:20",
+              "inicio": "07:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "09:20",
+              "inicio": "07:30"
+            }
+          ],
+          "numero": 1
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Algoritmos y estructuras de datos II",
+          "choca_con_alguno": 1,
+          "area": "computacion",
+          "creditos": 4,
+          "requisitos": [
+            "CE1103",
+            "CE1105",
+            "CE1105"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "CE2103"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "LUN",
+              "fin": "11:20",
+              "inicio": "07:30"
+            }
+          ],
+          "numero": 3
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Circuitos eléctricos en corriente continua",
+          "choca_con_alguno": 1,
+          "area": "electronica",
+          "creditos": 4,
+          "requisitos": [
+            "FI1101",
+            "MA1102",
+            "MA1102"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "EL2113"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "11:20",
+              "inicio": "09:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "11:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 3
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Física general II",
+          "choca_con_alguno": 1,
+          "area": "ciencias_basicas",
+          "creditos": 3,
+          "requisitos": [
+            "FI1101"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "FI1102"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "19:50",
+              "inicio": "18:00"
+            },
+            {
+              "dia": "MAR",
+              "fin": "19:50",
+              "inicio": "18:00"
+            }
+          ],
+          "numero": 2
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Cálculo superior",
+          "choca_con_alguno": 1,
+          "area": "matematica",
+          "creditos": 4,
+          "requisitos": [
+            "MA1103"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "MA2104"
+        }
+      }
+    ],
+    "creditos_totales": 15,
+    "carreras_origen": [
+      "Ingeniería en Computadores"
+    ]
+  },
+  {
+    "pares": [
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "09:20",
+              "inicio": "07:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "09:20",
+              "inicio": "07:30"
+            }
+          ],
+          "numero": 1
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Algoritmos y estructuras de datos II",
+          "choca_con_alguno": 1,
+          "area": "computacion",
+          "creditos": 4,
+          "requisitos": [
+            "CE1103",
+            "CE1105",
+            "CE1105"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "CE2103"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "LUN",
+              "fin": "11:20",
+              "inicio": "07:30"
+            }
+          ],
+          "numero": 3
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Circuitos eléctricos en corriente continua",
+          "choca_con_alguno": 1,
+          "area": "electronica",
+          "creditos": 4,
+          "requisitos": [
+            "FI1101",
+            "MA1102",
+            "MA1102"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "EL2113"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "11:20",
+              "inicio": "09:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "11:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 3
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Física general II",
+          "choca_con_alguno": 1,
+          "area": "ciencias_basicas",
+          "creditos": 3,
+          "requisitos": [
+            "FI1101"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "FI1102"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "MIE",
+              "fin": "11:20",
+              "inicio": "09:30"
+            },
+            {
+              "dia": "VIE",
+              "fin": "11:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 1
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Cálculo superior",
+          "choca_con_alguno": 1,
+          "area": "matematica",
+          "creditos": 4,
+          "requisitos": [
+            "MA1103"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "MA2104"
+        }
+      }
+    ],
+    "creditos_totales": 15,
+    "carreras_origen": [
+      "Ingeniería en Computadores"
+    ]
+  },
+  {
+    "pares": [
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "09:20",
+              "inicio": "07:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "09:20",
+              "inicio": "07:30"
+            }
+          ],
+          "numero": 1
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Algoritmos y estructuras de datos II",
+          "choca_con_alguno": 1,
+          "area": "computacion",
+          "creditos": 4,
+          "requisitos": [
+            "CE1103",
+            "CE1105",
+            "CE1105"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "CE2103"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "LUN",
+              "fin": "11:20",
+              "inicio": "07:30"
+            }
+          ],
+          "numero": 3
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Circuitos eléctricos en corriente continua",
+          "choca_con_alguno": 1,
+          "area": "electronica",
+          "creditos": 4,
+          "requisitos": [
+            "FI1101",
+            "MA1102",
+            "MA1102"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "EL2113"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "11:20",
+              "inicio": "09:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "11:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 3
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Física general II",
+          "choca_con_alguno": 1,
+          "area": "ciencias_basicas",
+          "creditos": 3,
+          "requisitos": [
+            "FI1101"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "FI1102"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "VIE",
+              "fin": "12:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 1
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Ambiente humano",
+          "choca_con_alguno": 1,
+          "area": "humanidades",
+          "creditos": 2,
+          "requisitos": [
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "CS2101"
+        }
+      }
+    ],
+    "creditos_totales": 13,
+    "carreras_origen": [
+      "Ingeniería en Computadores"
+    ]
+  },
+  {
+    "pares": [
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "09:20",
+              "inicio": "07:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "09:20",
+              "inicio": "07:30"
+            }
+          ],
+          "numero": 1
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Algoritmos y estructuras de datos II",
+          "choca_con_alguno": 1,
+          "area": "computacion",
+          "creditos": 4,
+          "requisitos": [
+            "CE1103",
+            "CE1105",
+            "CE1105"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "CE2103"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "LUN",
+              "fin": "11:20",
+              "inicio": "07:30"
+            }
+          ],
+          "numero": 3
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Circuitos eléctricos en corriente continua",
+          "choca_con_alguno": 1,
+          "area": "electronica",
+          "creditos": 4,
+          "requisitos": [
+            "FI1101",
+            "MA1102",
+            "MA1102"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "EL2113"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "11:20",
+              "inicio": "09:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "11:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 3
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Física general II",
+          "choca_con_alguno": 1,
+          "area": "ciencias_basicas",
+          "creditos": 3,
+          "requisitos": [
+            "FI1101"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "FI1102"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "MIE",
+              "fin": "12:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 3
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Ambiente humano",
+          "choca_con_alguno": 1,
+          "area": "humanidades",
+          "creditos": 2,
+          "requisitos": [
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "CS2101"
+        }
+      }
+    ],
+    "creditos_totales": 13,
+    "carreras_origen": [
+      "Ingeniería en Computadores"
+    ]
+  },
+  {
+    "pares": [
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "09:20",
+              "inicio": "07:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "09:20",
+              "inicio": "07:30"
+            }
+          ],
+          "numero": 1
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Algoritmos y estructuras de datos II",
+          "choca_con_alguno": 1,
+          "area": "computacion",
+          "creditos": 4,
+          "requisitos": [
+            "CE1103",
+            "CE1105",
+            "CE1105"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "CE2103"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "LUN",
+              "fin": "11:20",
+              "inicio": "07:30"
+            }
+          ],
+          "numero": 3
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Circuitos eléctricos en corriente continua",
+          "choca_con_alguno": 1,
+          "area": "electronica",
+          "creditos": 4,
+          "requisitos": [
+            "FI1101",
+            "MA1102",
+            "MA1102"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "EL2113"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "11:20",
+              "inicio": "09:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "11:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 2
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Física general II",
+          "choca_con_alguno": 1,
+          "area": "ciencias_basicas",
+          "creditos": 3,
+          "requisitos": [
+            "FI1101"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "FI1102"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "19:50",
+              "inicio": "18:00"
+            },
+            {
+              "dia": "MAR",
+              "fin": "19:50",
+              "inicio": "18:00"
+            }
+          ],
+          "numero": 2
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Cálculo superior",
+          "choca_con_alguno": 1,
+          "area": "matematica",
+          "creditos": 4,
+          "requisitos": [
+            "MA1103"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "MA2104"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "VIE",
+              "fin": "12:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 1
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Ambiente humano",
+          "choca_con_alguno": 1,
+          "area": "humanidades",
+          "creditos": 2,
+          "requisitos": [
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "CS2101"
+        }
+      }
+    ],
+    "creditos_totales": 17,
+    "carreras_origen": [
+      "Ingeniería en Computadores"
+    ]
+  },
+  {
+    "pares": [
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "09:20",
+              "inicio": "07:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "09:20",
+              "inicio": "07:30"
+            }
+          ],
+          "numero": 1
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Algoritmos y estructuras de datos II",
+          "choca_con_alguno": 1,
+          "area": "computacion",
+          "creditos": 4,
+          "requisitos": [
+            "CE1103",
+            "CE1105",
+            "CE1105"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "CE2103"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "LUN",
+              "fin": "11:20",
+              "inicio": "07:30"
+            }
+          ],
+          "numero": 3
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Circuitos eléctricos en corriente continua",
+          "choca_con_alguno": 1,
+          "area": "electronica",
+          "creditos": 4,
+          "requisitos": [
+            "FI1101",
+            "MA1102",
+            "MA1102"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "EL2113"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "11:20",
+              "inicio": "09:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "11:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 2
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Física general II",
+          "choca_con_alguno": 1,
+          "area": "ciencias_basicas",
+          "creditos": 3,
+          "requisitos": [
+            "FI1101"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "FI1102"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "19:50",
+              "inicio": "18:00"
+            },
+            {
+              "dia": "MAR",
+              "fin": "19:50",
+              "inicio": "18:00"
+            }
+          ],
+          "numero": 2
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Cálculo superior",
+          "choca_con_alguno": 1,
+          "area": "matematica",
+          "creditos": 4,
+          "requisitos": [
+            "MA1103"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "MA2104"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "MIE",
+              "fin": "12:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 3
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Ambiente humano",
+          "choca_con_alguno": 1,
+          "area": "humanidades",
+          "creditos": 2,
+          "requisitos": [
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "CS2101"
+        }
+      }
+    ],
+    "creditos_totales": 17,
+    "carreras_origen": [
+      "Ingeniería en Computadores"
+    ]
+  },
+  {
+    "pares": [
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "09:20",
+              "inicio": "07:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "09:20",
+              "inicio": "07:30"
+            }
+          ],
+          "numero": 1
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Algoritmos y estructuras de datos II",
+          "choca_con_alguno": 1,
+          "area": "computacion",
+          "creditos": 4,
+          "requisitos": [
+            "CE1103",
+            "CE1105",
+            "CE1105"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "CE2103"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "LUN",
+              "fin": "11:20",
+              "inicio": "07:30"
+            }
+          ],
+          "numero": 3
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Circuitos eléctricos en corriente continua",
+          "choca_con_alguno": 1,
+          "area": "electronica",
+          "creditos": 4,
+          "requisitos": [
+            "FI1101",
+            "MA1102",
+            "MA1102"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "EL2113"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "11:20",
+              "inicio": "09:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "11:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 2
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Física general II",
+          "choca_con_alguno": 1,
+          "area": "ciencias_basicas",
+          "creditos": 3,
+          "requisitos": [
+            "FI1101"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "FI1102"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "19:50",
+              "inicio": "18:00"
+            },
+            {
+              "dia": "MAR",
+              "fin": "19:50",
+              "inicio": "18:00"
+            }
+          ],
+          "numero": 2
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Cálculo superior",
+          "choca_con_alguno": 1,
+          "area": "matematica",
+          "creditos": 4,
+          "requisitos": [
+            "MA1103"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "MA2104"
+        }
+      }
+    ],
+    "creditos_totales": 15,
+    "carreras_origen": [
+      "Ingeniería en Computadores"
+    ]
+  },
+  {
+    "pares": [
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "09:20",
+              "inicio": "07:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "09:20",
+              "inicio": "07:30"
+            }
+          ],
+          "numero": 1
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Algoritmos y estructuras de datos II",
+          "choca_con_alguno": 1,
+          "area": "computacion",
+          "creditos": 4,
+          "requisitos": [
+            "CE1103",
+            "CE1105",
+            "CE1105"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "CE2103"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "LUN",
+              "fin": "11:20",
+              "inicio": "07:30"
+            }
+          ],
+          "numero": 3
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Circuitos eléctricos en corriente continua",
+          "choca_con_alguno": 1,
+          "area": "electronica",
+          "creditos": 4,
+          "requisitos": [
+            "FI1101",
+            "MA1102",
+            "MA1102"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "EL2113"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "11:20",
+              "inicio": "09:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "11:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 2
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Física general II",
+          "choca_con_alguno": 1,
+          "area": "ciencias_basicas",
+          "creditos": 3,
+          "requisitos": [
+            "FI1101"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "FI1102"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "MIE",
+              "fin": "11:20",
+              "inicio": "09:30"
+            },
+            {
+              "dia": "VIE",
+              "fin": "11:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 1
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Cálculo superior",
+          "choca_con_alguno": 1,
+          "area": "matematica",
+          "creditos": 4,
+          "requisitos": [
+            "MA1103"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "MA2104"
+        }
+      }
+    ],
+    "creditos_totales": 15,
+    "carreras_origen": [
+      "Ingeniería en Computadores"
+    ]
+  },
+  {
+    "pares": [
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "09:20",
+              "inicio": "07:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "09:20",
+              "inicio": "07:30"
+            }
+          ],
+          "numero": 1
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Algoritmos y estructuras de datos II",
+          "choca_con_alguno": 1,
+          "area": "computacion",
+          "creditos": 4,
+          "requisitos": [
+            "CE1103",
+            "CE1105",
+            "CE1105"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "CE2103"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "LUN",
+              "fin": "11:20",
+              "inicio": "07:30"
+            }
+          ],
+          "numero": 3
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Circuitos eléctricos en corriente continua",
+          "choca_con_alguno": 1,
+          "area": "electronica",
+          "creditos": 4,
+          "requisitos": [
+            "FI1101",
+            "MA1102",
+            "MA1102"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "EL2113"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "11:20",
+              "inicio": "09:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "11:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 2
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Física general II",
+          "choca_con_alguno": 1,
+          "area": "ciencias_basicas",
+          "creditos": 3,
+          "requisitos": [
+            "FI1101"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "FI1102"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "VIE",
+              "fin": "12:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 1
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Ambiente humano",
+          "choca_con_alguno": 1,
+          "area": "humanidades",
+          "creditos": 2,
+          "requisitos": [
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "CS2101"
+        }
+      }
+    ],
+    "creditos_totales": 13,
+    "carreras_origen": [
+      "Ingeniería en Computadores"
+    ]
+  },
+  {
+    "pares": [
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "09:20",
+              "inicio": "07:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "09:20",
+              "inicio": "07:30"
+            }
+          ],
+          "numero": 1
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Algoritmos y estructuras de datos II",
+          "choca_con_alguno": 1,
+          "area": "computacion",
+          "creditos": 4,
+          "requisitos": [
+            "CE1103",
+            "CE1105",
+            "CE1105"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "CE2103"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "LUN",
+              "fin": "11:20",
+              "inicio": "07:30"
+            }
+          ],
+          "numero": 3
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Circuitos eléctricos en corriente continua",
+          "choca_con_alguno": 1,
+          "area": "electronica",
+          "creditos": 4,
+          "requisitos": [
+            "FI1101",
+            "MA1102",
+            "MA1102"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "EL2113"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "11:20",
+              "inicio": "09:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "11:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 2
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Física general II",
+          "choca_con_alguno": 1,
+          "area": "ciencias_basicas",
+          "creditos": 3,
+          "requisitos": [
+            "FI1101"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "FI1102"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "MIE",
+              "fin": "12:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 3
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Ambiente humano",
+          "choca_con_alguno": 1,
+          "area": "humanidades",
+          "creditos": 2,
+          "requisitos": [
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "CS2101"
+        }
+      }
+    ],
+    "creditos_totales": 13,
+    "carreras_origen": [
+      "Ingeniería en Computadores"
+    ]
+  },
+  {
+    "pares": [
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "09:20",
+              "inicio": "07:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "09:20",
+              "inicio": "07:30"
+            }
+          ],
+          "numero": 1
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Algoritmos y estructuras de datos II",
+          "choca_con_alguno": 1,
+          "area": "computacion",
+          "creditos": 4,
+          "requisitos": [
+            "CE1103",
+            "CE1105",
+            "CE1105"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "CE2103"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "LUN",
+              "fin": "11:20",
+              "inicio": "07:30"
+            }
+          ],
+          "numero": 3
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Circuitos eléctricos en corriente continua",
+          "choca_con_alguno": 1,
+          "area": "electronica",
+          "creditos": 4,
+          "requisitos": [
+            "FI1101",
+            "MA1102",
+            "MA1102"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "EL2113"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "19:50",
+              "inicio": "18:00"
+            },
+            {
+              "dia": "MAR",
+              "fin": "19:50",
+              "inicio": "18:00"
+            }
+          ],
+          "numero": 2
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Cálculo superior",
+          "choca_con_alguno": 1,
+          "area": "matematica",
+          "creditos": 4,
+          "requisitos": [
+            "MA1103"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "MA2104"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "VIE",
+              "fin": "12:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 1
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Ambiente humano",
+          "choca_con_alguno": 1,
+          "area": "humanidades",
+          "creditos": 2,
+          "requisitos": [
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "CS2101"
+        }
+      }
+    ],
+    "creditos_totales": 14,
+    "carreras_origen": [
+      "Ingeniería en Computadores"
+    ]
+  },
+  {
+    "pares": [
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "09:20",
+              "inicio": "07:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "09:20",
+              "inicio": "07:30"
+            }
+          ],
+          "numero": 1
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Algoritmos y estructuras de datos II",
+          "choca_con_alguno": 1,
+          "area": "computacion",
+          "creditos": 4,
+          "requisitos": [
+            "CE1103",
+            "CE1105",
+            "CE1105"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "CE2103"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "LUN",
+              "fin": "11:20",
+              "inicio": "07:30"
+            }
+          ],
+          "numero": 3
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Circuitos eléctricos en corriente continua",
+          "choca_con_alguno": 1,
+          "area": "electronica",
+          "creditos": 4,
+          "requisitos": [
+            "FI1101",
+            "MA1102",
+            "MA1102"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "EL2113"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "19:50",
+              "inicio": "18:00"
+            },
+            {
+              "dia": "MAR",
+              "fin": "19:50",
+              "inicio": "18:00"
+            }
+          ],
+          "numero": 2
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Cálculo superior",
+          "choca_con_alguno": 1,
+          "area": "matematica",
+          "creditos": 4,
+          "requisitos": [
+            "MA1103"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "MA2104"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "MIE",
+              "fin": "12:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 3
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Ambiente humano",
+          "choca_con_alguno": 1,
+          "area": "humanidades",
+          "creditos": 2,
+          "requisitos": [
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "CS2101"
+        }
+      }
+    ],
+    "creditos_totales": 14,
+    "carreras_origen": [
+      "Ingeniería en Computadores"
+    ]
+  },
+  {
+    "pares": [
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "09:20",
+              "inicio": "07:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "09:20",
+              "inicio": "07:30"
+            }
+          ],
+          "numero": 1
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Algoritmos y estructuras de datos II",
+          "choca_con_alguno": 1,
+          "area": "computacion",
+          "creditos": 4,
+          "requisitos": [
+            "CE1103",
+            "CE1105",
+            "CE1105"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "CE2103"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "LUN",
+              "fin": "11:20",
+              "inicio": "07:30"
+            }
+          ],
+          "numero": 3
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Circuitos eléctricos en corriente continua",
+          "choca_con_alguno": 1,
+          "area": "electronica",
+          "creditos": 4,
+          "requisitos": [
+            "FI1101",
+            "MA1102",
+            "MA1102"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "EL2113"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "19:50",
+              "inicio": "18:00"
+            },
+            {
+              "dia": "MAR",
+              "fin": "19:50",
+              "inicio": "18:00"
+            }
+          ],
+          "numero": 2
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Cálculo superior",
+          "choca_con_alguno": 1,
+          "area": "matematica",
+          "creditos": 4,
+          "requisitos": [
+            "MA1103"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "MA2104"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "MAR",
+              "fin": "12:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 2
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Ambiente humano",
+          "choca_con_alguno": 1,
+          "area": "humanidades",
+          "creditos": 2,
+          "requisitos": [
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "CS2101"
+        }
+      }
+    ],
+    "creditos_totales": 14,
+    "carreras_origen": [
+      "Ingeniería en Computadores"
+    ]
+  },
+  {
+    "pares": [
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "09:20",
+              "inicio": "07:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "09:20",
+              "inicio": "07:30"
+            }
+          ],
+          "numero": 1
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Algoritmos y estructuras de datos II",
+          "choca_con_alguno": 1,
+          "area": "computacion",
+          "creditos": 4,
+          "requisitos": [
+            "CE1103",
+            "CE1105",
+            "CE1105"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "CE2103"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "LUN",
+              "fin": "11:20",
+              "inicio": "07:30"
+            }
+          ],
+          "numero": 3
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Circuitos eléctricos en corriente continua",
+          "choca_con_alguno": 1,
+          "area": "electronica",
+          "creditos": 4,
+          "requisitos": [
+            "FI1101",
+            "MA1102",
+            "MA1102"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "EL2113"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "19:50",
+              "inicio": "18:00"
+            },
+            {
+              "dia": "MAR",
+              "fin": "19:50",
+              "inicio": "18:00"
+            }
+          ],
+          "numero": 2
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Cálculo superior",
+          "choca_con_alguno": 1,
+          "area": "matematica",
+          "creditos": 4,
+          "requisitos": [
+            "MA1103"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "MA2104"
+        }
+      }
+    ],
+    "creditos_totales": 12,
+    "carreras_origen": [
+      "Ingeniería en Computadores"
+    ]
+  },
+  {
+    "pares": [
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "09:20",
+              "inicio": "07:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "09:20",
+              "inicio": "07:30"
+            }
+          ],
+          "numero": 1
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Algoritmos y estructuras de datos II",
+          "choca_con_alguno": 1,
+          "area": "computacion",
+          "creditos": 4,
+          "requisitos": [
+            "CE1103",
+            "CE1105",
+            "CE1105"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "CE2103"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "LUN",
+              "fin": "11:20",
+              "inicio": "07:30"
+            }
+          ],
+          "numero": 3
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Circuitos eléctricos en corriente continua",
+          "choca_con_alguno": 1,
+          "area": "electronica",
+          "creditos": 4,
+          "requisitos": [
+            "FI1101",
+            "MA1102",
+            "MA1102"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "EL2113"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "11:20",
+              "inicio": "09:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "11:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 4
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Cálculo superior",
+          "choca_con_alguno": 1,
+          "area": "matematica",
+          "creditos": 4,
+          "requisitos": [
+            "MA1103"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "MA2104"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "VIE",
+              "fin": "12:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 1
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Ambiente humano",
+          "choca_con_alguno": 1,
+          "area": "humanidades",
+          "creditos": 2,
+          "requisitos": [
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "CS2101"
+        }
+      }
+    ],
+    "creditos_totales": 14,
+    "carreras_origen": [
+      "Ingeniería en Computadores"
+    ]
+  },
+  {
+    "pares": [
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "09:20",
+              "inicio": "07:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "09:20",
+              "inicio": "07:30"
+            }
+          ],
+          "numero": 1
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Algoritmos y estructuras de datos II",
+          "choca_con_alguno": 1,
+          "area": "computacion",
+          "creditos": 4,
+          "requisitos": [
+            "CE1103",
+            "CE1105",
+            "CE1105"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "CE2103"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "LUN",
+              "fin": "11:20",
+              "inicio": "07:30"
+            }
+          ],
+          "numero": 3
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Circuitos eléctricos en corriente continua",
+          "choca_con_alguno": 1,
+          "area": "electronica",
+          "creditos": 4,
+          "requisitos": [
+            "FI1101",
+            "MA1102",
+            "MA1102"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "EL2113"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "11:20",
+              "inicio": "09:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "11:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 4
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Cálculo superior",
+          "choca_con_alguno": 1,
+          "area": "matematica",
+          "creditos": 4,
+          "requisitos": [
+            "MA1103"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "MA2104"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "MIE",
+              "fin": "12:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 3
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Ambiente humano",
+          "choca_con_alguno": 1,
+          "area": "humanidades",
+          "creditos": 2,
+          "requisitos": [
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "CS2101"
+        }
+      }
+    ],
+    "creditos_totales": 14,
+    "carreras_origen": [
+      "Ingeniería en Computadores"
+    ]
+  },
+  {
+    "pares": [
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "09:20",
+              "inicio": "07:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "09:20",
+              "inicio": "07:30"
+            }
+          ],
+          "numero": 1
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Algoritmos y estructuras de datos II",
+          "choca_con_alguno": 1,
+          "area": "computacion",
+          "creditos": 4,
+          "requisitos": [
+            "CE1103",
+            "CE1105",
+            "CE1105"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "CE2103"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "LUN",
+              "fin": "11:20",
+              "inicio": "07:30"
+            }
+          ],
+          "numero": 3
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Circuitos eléctricos en corriente continua",
+          "choca_con_alguno": 1,
+          "area": "electronica",
+          "creditos": 4,
+          "requisitos": [
+            "FI1101",
+            "MA1102",
+            "MA1102"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "EL2113"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "11:20",
+              "inicio": "09:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "11:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 4
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Cálculo superior",
+          "choca_con_alguno": 1,
+          "area": "matematica",
+          "creditos": 4,
+          "requisitos": [
+            "MA1103"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "MA2104"
+        }
+      }
+    ],
+    "creditos_totales": 12,
+    "carreras_origen": [
+      "Ingeniería en Computadores"
+    ]
+  },
+  {
+    "pares": [
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "09:20",
+              "inicio": "07:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "09:20",
+              "inicio": "07:30"
+            }
+          ],
+          "numero": 1
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Algoritmos y estructuras de datos II",
+          "choca_con_alguno": 1,
+          "area": "computacion",
+          "creditos": 4,
+          "requisitos": [
+            "CE1103",
+            "CE1105",
+            "CE1105"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "CE2103"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "LUN",
+              "fin": "11:20",
+              "inicio": "07:30"
+            }
+          ],
+          "numero": 3
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Circuitos eléctricos en corriente continua",
+          "choca_con_alguno": 1,
+          "area": "electronica",
+          "creditos": 4,
+          "requisitos": [
+            "FI1101",
+            "MA1102",
+            "MA1102"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "EL2113"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "MIE",
+              "fin": "11:20",
+              "inicio": "09:30"
+            },
+            {
+              "dia": "VIE",
+              "fin": "11:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 1
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Cálculo superior",
+          "choca_con_alguno": 1,
+          "area": "matematica",
+          "creditos": 4,
+          "requisitos": [
+            "MA1103"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "MA2104"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "MAR",
+              "fin": "12:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 2
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Ambiente humano",
+          "choca_con_alguno": 1,
+          "area": "humanidades",
+          "creditos": 2,
+          "requisitos": [
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "CS2101"
+        }
+      }
+    ],
+    "creditos_totales": 14,
+    "carreras_origen": [
+      "Ingeniería en Computadores"
+    ]
+  },
+  {
+    "pares": [
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "09:20",
+              "inicio": "07:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "09:20",
+              "inicio": "07:30"
+            }
+          ],
+          "numero": 1
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Algoritmos y estructuras de datos II",
+          "choca_con_alguno": 1,
+          "area": "computacion",
+          "creditos": 4,
+          "requisitos": [
+            "CE1103",
+            "CE1105",
+            "CE1105"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "CE2103"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "LUN",
+              "fin": "11:20",
+              "inicio": "07:30"
+            }
+          ],
+          "numero": 3
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Circuitos eléctricos en corriente continua",
+          "choca_con_alguno": 1,
+          "area": "electronica",
+          "creditos": 4,
+          "requisitos": [
+            "FI1101",
+            "MA1102",
+            "MA1102"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "EL2113"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "MIE",
+              "fin": "11:20",
+              "inicio": "09:30"
+            },
+            {
+              "dia": "VIE",
+              "fin": "11:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 1
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Cálculo superior",
+          "choca_con_alguno": 1,
+          "area": "matematica",
+          "creditos": 4,
+          "requisitos": [
+            "MA1103"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "MA2104"
+        }
+      }
+    ],
+    "creditos_totales": 12,
+    "carreras_origen": [
+      "Ingeniería en Computadores"
+    ]
+  },
+  {
+    "pares": [
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "09:20",
+              "inicio": "07:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "09:20",
+              "inicio": "07:30"
+            }
+          ],
+          "numero": 1
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Algoritmos y estructuras de datos II",
+          "choca_con_alguno": 1,
+          "area": "computacion",
+          "creditos": 4,
+          "requisitos": [
+            "CE1103",
+            "CE1105",
+            "CE1105"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "CE2103"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "MIE",
+              "fin": "11:20",
+              "inicio": "09:30"
+            },
+            {
+              "dia": "VIE",
+              "fin": "11:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 1
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Circuitos eléctricos en corriente continua",
+          "choca_con_alguno": 1,
+          "area": "electronica",
+          "creditos": 4,
+          "requisitos": [
+            "FI1101",
+            "MA1102",
+            "MA1102"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "EL2113"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "11:20",
+              "inicio": "09:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "11:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 3
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Física general II",
+          "choca_con_alguno": 1,
+          "area": "ciencias_basicas",
+          "creditos": 3,
+          "requisitos": [
+            "FI1101"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "FI1102"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "19:50",
+              "inicio": "18:00"
+            },
+            {
+              "dia": "MAR",
+              "fin": "19:50",
+              "inicio": "18:00"
+            }
+          ],
+          "numero": 2
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Cálculo superior",
+          "choca_con_alguno": 1,
+          "area": "matematica",
+          "creditos": 4,
+          "requisitos": [
+            "MA1103"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "MA2104"
+        }
+      }
+    ],
+    "creditos_totales": 15,
+    "carreras_origen": [
+      "Ingeniería en Computadores"
+    ]
+  },
+  {
+    "pares": [
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "09:20",
+              "inicio": "07:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "09:20",
+              "inicio": "07:30"
+            }
+          ],
+          "numero": 1
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Algoritmos y estructuras de datos II",
+          "choca_con_alguno": 1,
+          "area": "computacion",
+          "creditos": 4,
+          "requisitos": [
+            "CE1103",
+            "CE1105",
+            "CE1105"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "CE2103"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "MIE",
+              "fin": "11:20",
+              "inicio": "09:30"
+            },
+            {
+              "dia": "VIE",
+              "fin": "11:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 1
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Circuitos eléctricos en corriente continua",
+          "choca_con_alguno": 1,
+          "area": "electronica",
+          "creditos": 4,
+          "requisitos": [
+            "FI1101",
+            "MA1102",
+            "MA1102"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "EL2113"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "11:20",
+              "inicio": "09:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "11:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 2
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Física general II",
+          "choca_con_alguno": 1,
+          "area": "ciencias_basicas",
+          "creditos": 3,
+          "requisitos": [
+            "FI1101"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "FI1102"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "19:50",
+              "inicio": "18:00"
+            },
+            {
+              "dia": "MAR",
+              "fin": "19:50",
+              "inicio": "18:00"
+            }
+          ],
+          "numero": 2
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Cálculo superior",
+          "choca_con_alguno": 1,
+          "area": "matematica",
+          "creditos": 4,
+          "requisitos": [
+            "MA1103"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "MA2104"
+        }
+      }
+    ],
+    "creditos_totales": 15,
+    "carreras_origen": [
+      "Ingeniería en Computadores"
+    ]
+  },
+  {
+    "pares": [
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "09:20",
+              "inicio": "07:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "09:20",
+              "inicio": "07:30"
+            }
+          ],
+          "numero": 1
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Algoritmos y estructuras de datos II",
+          "choca_con_alguno": 1,
+          "area": "computacion",
+          "creditos": 4,
+          "requisitos": [
+            "CE1103",
+            "CE1105",
+            "CE1105"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "CE2103"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "MIE",
+              "fin": "11:20",
+              "inicio": "09:30"
+            },
+            {
+              "dia": "VIE",
+              "fin": "11:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 1
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Circuitos eléctricos en corriente continua",
+          "choca_con_alguno": 1,
+          "area": "electronica",
+          "creditos": 4,
+          "requisitos": [
+            "FI1101",
+            "MA1102",
+            "MA1102"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "EL2113"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "19:50",
+              "inicio": "18:00"
+            },
+            {
+              "dia": "MAR",
+              "fin": "19:50",
+              "inicio": "18:00"
+            }
+          ],
+          "numero": 2
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Cálculo superior",
+          "choca_con_alguno": 1,
+          "area": "matematica",
+          "creditos": 4,
+          "requisitos": [
+            "MA1103"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "MA2104"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "MAR",
+              "fin": "12:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 2
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Ambiente humano",
+          "choca_con_alguno": 1,
+          "area": "humanidades",
+          "creditos": 2,
+          "requisitos": [
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "CS2101"
+        }
+      }
+    ],
+    "creditos_totales": 14,
+    "carreras_origen": [
+      "Ingeniería en Computadores"
+    ]
+  },
+  {
+    "pares": [
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "09:20",
+              "inicio": "07:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "09:20",
+              "inicio": "07:30"
+            }
+          ],
+          "numero": 1
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Algoritmos y estructuras de datos II",
+          "choca_con_alguno": 1,
+          "area": "computacion",
+          "creditos": 4,
+          "requisitos": [
+            "CE1103",
+            "CE1105",
+            "CE1105"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "CE2103"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "MIE",
+              "fin": "11:20",
+              "inicio": "09:30"
+            },
+            {
+              "dia": "VIE",
+              "fin": "11:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 1
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Circuitos eléctricos en corriente continua",
+          "choca_con_alguno": 1,
+          "area": "electronica",
+          "creditos": 4,
+          "requisitos": [
+            "FI1101",
+            "MA1102",
+            "MA1102"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "EL2113"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "19:50",
+              "inicio": "18:00"
+            },
+            {
+              "dia": "MAR",
+              "fin": "19:50",
+              "inicio": "18:00"
+            }
+          ],
+          "numero": 2
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Cálculo superior",
+          "choca_con_alguno": 1,
+          "area": "matematica",
+          "creditos": 4,
+          "requisitos": [
+            "MA1103"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "MA2104"
+        }
+      }
+    ],
+    "creditos_totales": 12,
+    "carreras_origen": [
+      "Ingeniería en Computadores"
+    ]
+  },
+  {
+    "pares": [
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "09:20",
+              "inicio": "07:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "09:20",
+              "inicio": "07:30"
+            }
+          ],
+          "numero": 1
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Algoritmos y estructuras de datos II",
+          "choca_con_alguno": 1,
+          "area": "computacion",
+          "creditos": 4,
+          "requisitos": [
+            "CE1103",
+            "CE1105",
+            "CE1105"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "CE2103"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "MIE",
+              "fin": "11:20",
+              "inicio": "09:30"
+            },
+            {
+              "dia": "VIE",
+              "fin": "11:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 1
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Circuitos eléctricos en corriente continua",
+          "choca_con_alguno": 1,
+          "area": "electronica",
+          "creditos": 4,
+          "requisitos": [
+            "FI1101",
+            "MA1102",
+            "MA1102"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "EL2113"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "11:20",
+              "inicio": "09:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "11:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 4
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Cálculo superior",
+          "choca_con_alguno": 1,
+          "area": "matematica",
+          "creditos": 4,
+          "requisitos": [
+            "MA1103"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "MA2104"
+        }
+      }
+    ],
+    "creditos_totales": 12,
+    "carreras_origen": [
+      "Ingeniería en Computadores"
+    ]
+  },
+  {
+    "pares": [
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "09:20",
+              "inicio": "07:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "09:20",
+              "inicio": "07:30"
+            }
+          ],
+          "numero": 1
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Algoritmos y estructuras de datos II",
+          "choca_con_alguno": 1,
+          "area": "computacion",
+          "creditos": 4,
+          "requisitos": [
+            "CE1103",
+            "CE1105",
+            "CE1105"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "CE2103"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "11:20",
+              "inicio": "09:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "11:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 3
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Física general II",
+          "choca_con_alguno": 1,
+          "area": "ciencias_basicas",
+          "creditos": 3,
+          "requisitos": [
+            "FI1101"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "FI1102"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "19:50",
+              "inicio": "18:00"
+            },
+            {
+              "dia": "MAR",
+              "fin": "19:50",
+              "inicio": "18:00"
+            }
+          ],
+          "numero": 2
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Cálculo superior",
+          "choca_con_alguno": 1,
+          "area": "matematica",
+          "creditos": 4,
+          "requisitos": [
+            "MA1103"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "MA2104"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "VIE",
+              "fin": "12:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 1
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Ambiente humano",
+          "choca_con_alguno": 1,
+          "area": "humanidades",
+          "creditos": 2,
+          "requisitos": [
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "CS2101"
+        }
+      }
+    ],
+    "creditos_totales": 13,
+    "carreras_origen": [
+      "Ingeniería en Computadores"
+    ]
+  },
+  {
+    "pares": [
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "09:20",
+              "inicio": "07:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "09:20",
+              "inicio": "07:30"
+            }
+          ],
+          "numero": 1
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Algoritmos y estructuras de datos II",
+          "choca_con_alguno": 1,
+          "area": "computacion",
+          "creditos": 4,
+          "requisitos": [
+            "CE1103",
+            "CE1105",
+            "CE1105"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "CE2103"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "11:20",
+              "inicio": "09:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "11:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 3
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Física general II",
+          "choca_con_alguno": 1,
+          "area": "ciencias_basicas",
+          "creditos": 3,
+          "requisitos": [
+            "FI1101"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "FI1102"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "19:50",
+              "inicio": "18:00"
+            },
+            {
+              "dia": "MAR",
+              "fin": "19:50",
+              "inicio": "18:00"
+            }
+          ],
+          "numero": 2
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Cálculo superior",
+          "choca_con_alguno": 1,
+          "area": "matematica",
+          "creditos": 4,
+          "requisitos": [
+            "MA1103"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "MA2104"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "MIE",
+              "fin": "12:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 3
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Ambiente humano",
+          "choca_con_alguno": 1,
+          "area": "humanidades",
+          "creditos": 2,
+          "requisitos": [
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "CS2101"
+        }
+      }
+    ],
+    "creditos_totales": 13,
+    "carreras_origen": [
+      "Ingeniería en Computadores"
+    ]
+  },
+  {
+    "pares": [
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "09:20",
+              "inicio": "07:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "09:20",
+              "inicio": "07:30"
+            }
+          ],
+          "numero": 1
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Algoritmos y estructuras de datos II",
+          "choca_con_alguno": 1,
+          "area": "computacion",
+          "creditos": 4,
+          "requisitos": [
+            "CE1103",
+            "CE1105",
+            "CE1105"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "CE2103"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "11:20",
+              "inicio": "09:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "11:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 2
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Física general II",
+          "choca_con_alguno": 1,
+          "area": "ciencias_basicas",
+          "creditos": 3,
+          "requisitos": [
+            "FI1101"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "FI1102"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "19:50",
+              "inicio": "18:00"
+            },
+            {
+              "dia": "MAR",
+              "fin": "19:50",
+              "inicio": "18:00"
+            }
+          ],
+          "numero": 2
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Cálculo superior",
+          "choca_con_alguno": 1,
+          "area": "matematica",
+          "creditos": 4,
+          "requisitos": [
+            "MA1103"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "MA2104"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "VIE",
+              "fin": "12:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 1
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Ambiente humano",
+          "choca_con_alguno": 1,
+          "area": "humanidades",
+          "creditos": 2,
+          "requisitos": [
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "CS2101"
+        }
+      }
+    ],
+    "creditos_totales": 13,
+    "carreras_origen": [
+      "Ingeniería en Computadores"
+    ]
+  },
+  {
+    "pares": [
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "09:20",
+              "inicio": "07:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "09:20",
+              "inicio": "07:30"
+            }
+          ],
+          "numero": 1
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Algoritmos y estructuras de datos II",
+          "choca_con_alguno": 1,
+          "area": "computacion",
+          "creditos": 4,
+          "requisitos": [
+            "CE1103",
+            "CE1105",
+            "CE1105"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "CE2103"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "11:20",
+              "inicio": "09:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "11:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 2
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Física general II",
+          "choca_con_alguno": 1,
+          "area": "ciencias_basicas",
+          "creditos": 3,
+          "requisitos": [
+            "FI1101"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "FI1102"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "19:50",
+              "inicio": "18:00"
+            },
+            {
+              "dia": "MAR",
+              "fin": "19:50",
+              "inicio": "18:00"
+            }
+          ],
+          "numero": 2
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Cálculo superior",
+          "choca_con_alguno": 1,
+          "area": "matematica",
+          "creditos": 4,
+          "requisitos": [
+            "MA1103"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "MA2104"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "MIE",
+              "fin": "12:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 3
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Ambiente humano",
+          "choca_con_alguno": 1,
+          "area": "humanidades",
+          "creditos": 2,
+          "requisitos": [
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "CS2101"
+        }
+      }
+    ],
+    "creditos_totales": 13,
+    "carreras_origen": [
+      "Ingeniería en Computadores"
+    ]
+  },
+  {
+    "pares": [
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "11:20",
+              "inicio": "09:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "11:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 2
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Circuitos eléctricos en corriente continua",
+          "choca_con_alguno": 1,
+          "area": "electronica",
+          "creditos": 4,
+          "requisitos": [
+            "FI1101",
+            "MA1102",
+            "MA1102"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "EL2113"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "09:20",
+              "inicio": "07:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "09:20",
+              "inicio": "07:30"
+            }
+          ],
+          "numero": 1
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Física general II",
+          "choca_con_alguno": 1,
+          "area": "ciencias_basicas",
+          "creditos": 3,
+          "requisitos": [
+            "FI1101"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "FI1102"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "19:50",
+              "inicio": "18:00"
+            },
+            {
+              "dia": "MAR",
+              "fin": "19:50",
+              "inicio": "18:00"
+            }
+          ],
+          "numero": 2
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Cálculo superior",
+          "choca_con_alguno": 1,
+          "area": "matematica",
+          "creditos": 4,
+          "requisitos": [
+            "MA1103"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "MA2104"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "VIE",
+              "fin": "12:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 1
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Ambiente humano",
+          "choca_con_alguno": 1,
+          "area": "humanidades",
+          "creditos": 2,
+          "requisitos": [
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "CS2101"
+        }
+      }
+    ],
+    "creditos_totales": 13,
+    "carreras_origen": [
+      "Ingeniería en Computadores"
+    ]
+  },
+  {
+    "pares": [
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "11:20",
+              "inicio": "09:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "11:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 2
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Circuitos eléctricos en corriente continua",
+          "choca_con_alguno": 1,
+          "area": "electronica",
+          "creditos": 4,
+          "requisitos": [
+            "FI1101",
+            "MA1102",
+            "MA1102"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "EL2113"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "09:20",
+              "inicio": "07:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "09:20",
+              "inicio": "07:30"
+            }
+          ],
+          "numero": 1
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Física general II",
+          "choca_con_alguno": 1,
+          "area": "ciencias_basicas",
+          "creditos": 3,
+          "requisitos": [
+            "FI1101"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "FI1102"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "19:50",
+              "inicio": "18:00"
+            },
+            {
+              "dia": "MAR",
+              "fin": "19:50",
+              "inicio": "18:00"
+            }
+          ],
+          "numero": 2
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Cálculo superior",
+          "choca_con_alguno": 1,
+          "area": "matematica",
+          "creditos": 4,
+          "requisitos": [
+            "MA1103"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "MA2104"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "MIE",
+              "fin": "12:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 3
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Ambiente humano",
+          "choca_con_alguno": 1,
+          "area": "humanidades",
+          "creditos": 2,
+          "requisitos": [
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "CS2101"
+        }
+      }
+    ],
+    "creditos_totales": 13,
+    "carreras_origen": [
+      "Ingeniería en Computadores"
+    ]
+  },
+  {
+    "pares": [
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "LUN",
+              "fin": "11:20",
+              "inicio": "07:30"
+            }
+          ],
+          "numero": 3
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Circuitos eléctricos en corriente continua",
+          "choca_con_alguno": 1,
+          "area": "electronica",
+          "creditos": 4,
+          "requisitos": [
+            "FI1101",
+            "MA1102",
+            "MA1102"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "EL2113"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "11:20",
+              "inicio": "09:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "11:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 3
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Física general II",
+          "choca_con_alguno": 1,
+          "area": "ciencias_basicas",
+          "creditos": 3,
+          "requisitos": [
+            "FI1101"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "FI1102"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "19:50",
+              "inicio": "18:00"
+            },
+            {
+              "dia": "MAR",
+              "fin": "19:50",
+              "inicio": "18:00"
+            }
+          ],
+          "numero": 2
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Cálculo superior",
+          "choca_con_alguno": 1,
+          "area": "matematica",
+          "creditos": 4,
+          "requisitos": [
+            "MA1103"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "MA2104"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "VIE",
+              "fin": "12:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 1
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Ambiente humano",
+          "choca_con_alguno": 1,
+          "area": "humanidades",
+          "creditos": 2,
+          "requisitos": [
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "CS2101"
+        }
+      }
+    ],
+    "creditos_totales": 13,
+    "carreras_origen": [
+      "Ingeniería en Computadores"
+    ]
+  },
+  {
+    "pares": [
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "LUN",
+              "fin": "11:20",
+              "inicio": "07:30"
+            }
+          ],
+          "numero": 3
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Circuitos eléctricos en corriente continua",
+          "choca_con_alguno": 1,
+          "area": "electronica",
+          "creditos": 4,
+          "requisitos": [
+            "FI1101",
+            "MA1102",
+            "MA1102"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "EL2113"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "11:20",
+              "inicio": "09:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "11:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 3
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Física general II",
+          "choca_con_alguno": 1,
+          "area": "ciencias_basicas",
+          "creditos": 3,
+          "requisitos": [
+            "FI1101"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "FI1102"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "19:50",
+              "inicio": "18:00"
+            },
+            {
+              "dia": "MAR",
+              "fin": "19:50",
+              "inicio": "18:00"
+            }
+          ],
+          "numero": 2
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Cálculo superior",
+          "choca_con_alguno": 1,
+          "area": "matematica",
+          "creditos": 4,
+          "requisitos": [
+            "MA1103"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "MA2104"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "MIE",
+              "fin": "12:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 3
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Ambiente humano",
+          "choca_con_alguno": 1,
+          "area": "humanidades",
+          "creditos": 2,
+          "requisitos": [
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "CS2101"
+        }
+      }
+    ],
+    "creditos_totales": 13,
+    "carreras_origen": [
+      "Ingeniería en Computadores"
+    ]
+  },
+  {
+    "pares": [
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "LUN",
+              "fin": "11:20",
+              "inicio": "07:30"
+            }
+          ],
+          "numero": 3
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Circuitos eléctricos en corriente continua",
+          "choca_con_alguno": 1,
+          "area": "electronica",
+          "creditos": 4,
+          "requisitos": [
+            "FI1101",
+            "MA1102",
+            "MA1102"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "EL2113"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "09:20",
+              "inicio": "07:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "09:20",
+              "inicio": "07:30"
+            }
+          ],
+          "numero": 1
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Física general II",
+          "choca_con_alguno": 1,
+          "area": "ciencias_basicas",
+          "creditos": 3,
+          "requisitos": [
+            "FI1101"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "FI1102"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "19:50",
+              "inicio": "18:00"
+            },
+            {
+              "dia": "MAR",
+              "fin": "19:50",
+              "inicio": "18:00"
+            }
+          ],
+          "numero": 2
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Cálculo superior",
+          "choca_con_alguno": 1,
+          "area": "matematica",
+          "creditos": 4,
+          "requisitos": [
+            "MA1103"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "MA2104"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "VIE",
+              "fin": "12:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 1
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Ambiente humano",
+          "choca_con_alguno": 1,
+          "area": "humanidades",
+          "creditos": 2,
+          "requisitos": [
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "CS2101"
+        }
+      }
+    ],
+    "creditos_totales": 13,
+    "carreras_origen": [
+      "Ingeniería en Computadores"
+    ]
+  },
+  {
+    "pares": [
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "LUN",
+              "fin": "11:20",
+              "inicio": "07:30"
+            }
+          ],
+          "numero": 3
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Circuitos eléctricos en corriente continua",
+          "choca_con_alguno": 1,
+          "area": "electronica",
+          "creditos": 4,
+          "requisitos": [
+            "FI1101",
+            "MA1102",
+            "MA1102"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "EL2113"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "09:20",
+              "inicio": "07:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "09:20",
+              "inicio": "07:30"
+            }
+          ],
+          "numero": 1
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Física general II",
+          "choca_con_alguno": 1,
+          "area": "ciencias_basicas",
+          "creditos": 3,
+          "requisitos": [
+            "FI1101"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "FI1102"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "19:50",
+              "inicio": "18:00"
+            },
+            {
+              "dia": "MAR",
+              "fin": "19:50",
+              "inicio": "18:00"
+            }
+          ],
+          "numero": 2
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Cálculo superior",
+          "choca_con_alguno": 1,
+          "area": "matematica",
+          "creditos": 4,
+          "requisitos": [
+            "MA1103"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "MA2104"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "MIE",
+              "fin": "12:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 3
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Ambiente humano",
+          "choca_con_alguno": 1,
+          "area": "humanidades",
+          "creditos": 2,
+          "requisitos": [
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "CS2101"
+        }
+      }
+    ],
+    "creditos_totales": 13,
+    "carreras_origen": [
+      "Ingeniería en Computadores"
+    ]
+  },
+  {
+    "pares": [
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "LUN",
+              "fin": "11:20",
+              "inicio": "07:30"
+            }
+          ],
+          "numero": 3
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Circuitos eléctricos en corriente continua",
+          "choca_con_alguno": 1,
+          "area": "electronica",
+          "creditos": 4,
+          "requisitos": [
+            "FI1101",
+            "MA1102",
+            "MA1102"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "EL2113"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "09:20",
+              "inicio": "07:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "09:20",
+              "inicio": "07:30"
+            }
+          ],
+          "numero": 1
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Física general II",
+          "choca_con_alguno": 1,
+          "area": "ciencias_basicas",
+          "creditos": 3,
+          "requisitos": [
+            "FI1101"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "FI1102"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "19:50",
+              "inicio": "18:00"
+            },
+            {
+              "dia": "MAR",
+              "fin": "19:50",
+              "inicio": "18:00"
+            }
+          ],
+          "numero": 2
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Cálculo superior",
+          "choca_con_alguno": 1,
+          "area": "matematica",
+          "creditos": 4,
+          "requisitos": [
+            "MA1103"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "MA2104"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "MAR",
+              "fin": "12:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 2
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Ambiente humano",
+          "choca_con_alguno": 1,
+          "area": "humanidades",
+          "creditos": 2,
+          "requisitos": [
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "CS2101"
+        }
+      }
+    ],
+    "creditos_totales": 13,
+    "carreras_origen": [
+      "Ingeniería en Computadores"
+    ]
+  },
+  {
+    "pares": [
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "LUN",
+              "fin": "11:20",
+              "inicio": "07:30"
+            }
+          ],
+          "numero": 3
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Circuitos eléctricos en corriente continua",
+          "choca_con_alguno": 1,
+          "area": "electronica",
+          "creditos": 4,
+          "requisitos": [
+            "FI1101",
+            "MA1102",
+            "MA1102"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "EL2113"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "09:20",
+              "inicio": "07:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "09:20",
+              "inicio": "07:30"
+            }
+          ],
+          "numero": 1
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Física general II",
+          "choca_con_alguno": 1,
+          "area": "ciencias_basicas",
+          "creditos": 3,
+          "requisitos": [
+            "FI1101"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "FI1102"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "11:20",
+              "inicio": "09:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "11:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 4
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Cálculo superior",
+          "choca_con_alguno": 1,
+          "area": "matematica",
+          "creditos": 4,
+          "requisitos": [
+            "MA1103"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "MA2104"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "VIE",
+              "fin": "12:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 1
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Ambiente humano",
+          "choca_con_alguno": 1,
+          "area": "humanidades",
+          "creditos": 2,
+          "requisitos": [
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "CS2101"
+        }
+      }
+    ],
+    "creditos_totales": 13,
+    "carreras_origen": [
+      "Ingeniería en Computadores"
+    ]
+  },
+  {
+    "pares": [
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "LUN",
+              "fin": "11:20",
+              "inicio": "07:30"
+            }
+          ],
+          "numero": 3
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Circuitos eléctricos en corriente continua",
+          "choca_con_alguno": 1,
+          "area": "electronica",
+          "creditos": 4,
+          "requisitos": [
+            "FI1101",
+            "MA1102",
+            "MA1102"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "EL2113"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "09:20",
+              "inicio": "07:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "09:20",
+              "inicio": "07:30"
+            }
+          ],
+          "numero": 1
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Física general II",
+          "choca_con_alguno": 1,
+          "area": "ciencias_basicas",
+          "creditos": 3,
+          "requisitos": [
+            "FI1101"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "FI1102"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "11:20",
+              "inicio": "09:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "11:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 4
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Cálculo superior",
+          "choca_con_alguno": 1,
+          "area": "matematica",
+          "creditos": 4,
+          "requisitos": [
+            "MA1103"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "MA2104"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "MIE",
+              "fin": "12:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 3
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Ambiente humano",
+          "choca_con_alguno": 1,
+          "area": "humanidades",
+          "creditos": 2,
+          "requisitos": [
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "CS2101"
+        }
+      }
+    ],
+    "creditos_totales": 13,
+    "carreras_origen": [
+      "Ingeniería en Computadores"
+    ]
+  },
+  {
+    "pares": [
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "LUN",
+              "fin": "11:20",
+              "inicio": "07:30"
+            }
+          ],
+          "numero": 3
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Circuitos eléctricos en corriente continua",
+          "choca_con_alguno": 1,
+          "area": "electronica",
+          "creditos": 4,
+          "requisitos": [
+            "FI1101",
+            "MA1102",
+            "MA1102"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "EL2113"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "09:20",
+              "inicio": "07:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "09:20",
+              "inicio": "07:30"
+            }
+          ],
+          "numero": 1
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Física general II",
+          "choca_con_alguno": 1,
+          "area": "ciencias_basicas",
+          "creditos": 3,
+          "requisitos": [
+            "FI1101"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "FI1102"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "MIE",
+              "fin": "11:20",
+              "inicio": "09:30"
+            },
+            {
+              "dia": "VIE",
+              "fin": "11:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 1
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Cálculo superior",
+          "choca_con_alguno": 1,
+          "area": "matematica",
+          "creditos": 4,
+          "requisitos": [
+            "MA1103"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "MA2104"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "MAR",
+              "fin": "12:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 2
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Ambiente humano",
+          "choca_con_alguno": 1,
+          "area": "humanidades",
+          "creditos": 2,
+          "requisitos": [
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "CS2101"
+        }
+      }
+    ],
+    "creditos_totales": 13,
+    "carreras_origen": [
+      "Ingeniería en Computadores"
+    ]
+  },
+  {
+    "pares": [
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "LUN",
+              "fin": "11:20",
+              "inicio": "07:30"
+            }
+          ],
+          "numero": 3
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Circuitos eléctricos en corriente continua",
+          "choca_con_alguno": 1,
+          "area": "electronica",
+          "creditos": 4,
+          "requisitos": [
+            "FI1101",
+            "MA1102",
+            "MA1102"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "EL2113"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "11:20",
+              "inicio": "09:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "11:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 2
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Física general II",
+          "choca_con_alguno": 1,
+          "area": "ciencias_basicas",
+          "creditos": 3,
+          "requisitos": [
+            "FI1101"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "FI1102"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "19:50",
+              "inicio": "18:00"
+            },
+            {
+              "dia": "MAR",
+              "fin": "19:50",
+              "inicio": "18:00"
+            }
+          ],
+          "numero": 2
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Cálculo superior",
+          "choca_con_alguno": 1,
+          "area": "matematica",
+          "creditos": 4,
+          "requisitos": [
+            "MA1103"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "MA2104"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "VIE",
+              "fin": "12:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 1
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Ambiente humano",
+          "choca_con_alguno": 1,
+          "area": "humanidades",
+          "creditos": 2,
+          "requisitos": [
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "CS2101"
+        }
+      }
+    ],
+    "creditos_totales": 13,
+    "carreras_origen": [
+      "Ingeniería en Computadores"
+    ]
+  },
+  {
+    "pares": [
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "LUN",
+              "fin": "11:20",
+              "inicio": "07:30"
+            }
+          ],
+          "numero": 3
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Circuitos eléctricos en corriente continua",
+          "choca_con_alguno": 1,
+          "area": "electronica",
+          "creditos": 4,
+          "requisitos": [
+            "FI1101",
+            "MA1102",
+            "MA1102"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "EL2113"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "11:20",
+              "inicio": "09:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "11:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 2
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Física general II",
+          "choca_con_alguno": 1,
+          "area": "ciencias_basicas",
+          "creditos": 3,
+          "requisitos": [
+            "FI1101"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "FI1102"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "19:50",
+              "inicio": "18:00"
+            },
+            {
+              "dia": "MAR",
+              "fin": "19:50",
+              "inicio": "18:00"
+            }
+          ],
+          "numero": 2
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Cálculo superior",
+          "choca_con_alguno": 1,
+          "area": "matematica",
+          "creditos": 4,
+          "requisitos": [
+            "MA1103"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "MA2104"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "MIE",
+              "fin": "12:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 3
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Ambiente humano",
+          "choca_con_alguno": 1,
+          "area": "humanidades",
+          "creditos": 2,
+          "requisitos": [
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "CS2101"
+        }
+      }
+    ],
+    "creditos_totales": 13,
+    "carreras_origen": [
+      "Ingeniería en Computadores"
+    ]
+  },
+  {
+    "pares": [
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "MIE",
+              "fin": "11:20",
+              "inicio": "09:30"
+            },
+            {
+              "dia": "VIE",
+              "fin": "11:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 1
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Circuitos eléctricos en corriente continua",
+          "choca_con_alguno": 1,
+          "area": "electronica",
+          "creditos": 4,
+          "requisitos": [
+            "FI1101",
+            "MA1102",
+            "MA1102"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "EL2113"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "09:20",
+              "inicio": "07:30"
+            },
+            {
+              "dia": "MAR",
+              "fin": "09:20",
+              "inicio": "07:30"
+            }
+          ],
+          "numero": 1
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Física general II",
+          "choca_con_alguno": 1,
+          "area": "ciencias_basicas",
+          "creditos": 3,
+          "requisitos": [
+            "FI1101"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "FI1102"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "JUE",
+              "fin": "19:50",
+              "inicio": "18:00"
+            },
+            {
+              "dia": "MAR",
+              "fin": "19:50",
+              "inicio": "18:00"
+            }
+          ],
+          "numero": 2
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Cálculo superior",
+          "choca_con_alguno": 1,
+          "area": "matematica",
+          "creditos": 4,
+          "requisitos": [
+            "MA1103"
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "MA2104"
+        }
+      },
+      {
+        "grupo": {
+          "bloques": [
+            {
+              "dia": "MAR",
+              "fin": "12:20",
+              "inicio": "09:30"
+            }
+          ],
+          "numero": 2
+        },
+        "curso": {
+          "puede_matricular": 1,
+          "nombre": "Ambiente humano",
+          "choca_con_alguno": 1,
+          "area": "humanidades",
+          "creditos": 2,
+          "requisitos": [
+          ],
+          "carrera": "Ingeniería en Computadores",
+          "bloque": 3,
+          "correquisito": null,
+          "codigo": "CS2101"
+        }
+      }
+    ],
+    "creditos_totales": 13,
+    "carreras_origen": [
+      "Ingeniería en Computadores"
+    ]
+  }
+]
