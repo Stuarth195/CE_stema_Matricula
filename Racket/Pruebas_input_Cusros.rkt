@@ -7,21 +7,14 @@
 ;; ============================================================
 ;; PRUEBAS DE IMPORTACION DESDE EL JSON REAL GENERADO POR C
 ;;
-;; Este archivo no modifica el JSON ni los modulos importados.
-;; Pruebas disponibles: Horario-info, Grupo y Curso (general).
-;;
-;; Ejecutar todas:       racket Pruebas.rkt
-;; Ejecutar una sola:    racket Pruebas.rkt horario
-;;                       racket Pruebas.rkt grupo
-;;                       racket Pruebas.rkt curso
+;; Ejecutar todas:    racket Pruebas.rkt
+;; Ejecutar una sola: racket Pruebas.rkt horario|grupo|curso|todas [ruta_catalogo.json]
 ;; ============================================================
 
-;; Ruta original del archivo JSON exportado por el programa en C.
-(: ruta-archivo String)
-(define ruta-archivo
-  "C:/Users/shoko/OneDrive/Attachments/Documents/GitHub/CE_stema_Matricula/catalogo_salida.json")
+(: ruta-archivo-default String)
+(define ruta-archivo-default
+  "../catalogo_salida_Ingenieria_en_Computadores.json")
 
-;; Muestra el nombre de la prueba antes de imprimir resultados.
 (: mostrar-encabezado (-> String Void))
 (define (mostrar-encabezado nombre)
   (newline)
@@ -29,8 +22,6 @@
   (printf "  ~a\n" nombre)
   (displayln "============================================================"))
 
-;; Obtiene una lista asociada a una clave de un objeto JSON.
-;; Si la clave falta o no contiene una lista, devuelve una lista vacia.
 (: obtener-lista-json (-> Any Symbol (Listof Any)))
 (define (obtener-lista-json objeto clave)
   (if (hash? objeto)
@@ -38,7 +29,6 @@
         (if (list? valor) valor '()))
       '()))
 
-;; Exige un objeto JSON real: no fabrica datos de prueba si falta.
 (: primer-objeto-json (-> (Listof Any) String Any))
 (define (primer-objeto-json elementos descripcion)
   (cond
@@ -49,18 +39,16 @@
      (error 'Pruebas
             (format "El primer elemento de ~a no es un objeto JSON." descripcion))]))
 
-;; Lee el JSON una sola vez para las tres pruebas.
-(: cargar-json (-> Any))
-(define (cargar-json)
-  (unless (file-exists? ruta-archivo)
+(: cargar-json (-> String Any))
+(define (cargar-json ruta)
+  (unless (file-exists? ruta)
     (error 'Pruebas
-           (format "No existe el archivo JSON en la ruta:\n~a" ruta-archivo)))
-  (let ([datos (leer-json-intermedio ruta-archivo)])
+           (format "No existe el archivo JSON en la ruta:\n~a" ruta)))
+  (let ([datos (leer-json-intermedio ruta)])
     (unless (hash? datos)
       (error 'Pruebas "La raiz del archivo JSON debe ser un objeto."))
     datos))
 
-;; Imprime los atributos del horario para facilitar su inspeccion.
 (: imprimir-horario-info (-> Horario-info Void))
 (define (imprimir-horario-info horario)
   (printf "Dia: ~a | Inicio: ~a | Fin: ~a\n"
@@ -68,10 +56,6 @@
           (or (Horario-info-inicio horario) "No asignado")
           (or (Horario-info-fin horario) "No asignado")))
 
-;; ------------------------------------------------------------
-;; PRUEBA 1: HORARIO-INFO INDIVIDUAL
-;; Extrae el primer bloque del primer grupo del primer curso.
-;; ------------------------------------------------------------
 (: prueba-horario (-> Any Void))
 (define (prueba-horario datos)
   (mostrar-encabezado "PRUEBA 1/3 - HORARIO-INFO (INDIVIDUAL)")
@@ -87,10 +71,6 @@
     (imprimir-horario-info horario)
     (displayln "--- FIN DE PRUEBA 1 ---")))
 
-;; ------------------------------------------------------------
-;; PRUEBA 2: GRUPO INDIVIDUAL
-;; Imprime solo el objeto Grupo (incluidos todos sus horarios).
-;; ------------------------------------------------------------
 (: prueba-grupo (-> Any Void))
 (define (prueba-grupo datos)
   (mostrar-encabezado "PRUEBA 2/3 - GRUPO (INDIVIDUAL)")
@@ -103,10 +83,6 @@
     (displayln grupo)
     (displayln "--- FIN DE PRUEBA 2 ---")))
 
-;; ------------------------------------------------------------
-;; PRUEBA 3: CURSO GENERAL
-;; Imprime el objeto Curso con sus grupos, horarios y demas datos.
-;; ------------------------------------------------------------
 (: prueba-curso (-> Any Void))
 (define (prueba-curso datos)
   (mostrar-encabezado "PRUEBA 3/3 - CURSO (GENERAL)")
@@ -115,26 +91,32 @@
          [curso (parsear-curso curso-json)])
     (displayln "Objeto Curso completo importado:")
     (displayln curso)
+    (printf "Carrera: ~a | Codigo: ~a | Bloque: ~a | Area: ~a\n"
+            (Curso-carrera curso)
+            (Curso-codigo curso)
+            (Curso-bloque curso)
+            (Curso-area curso))
     (displayln "--- FIN DE PRUEBA 3 ---")))
 
-;; Punto de entrada: por defecto se ejecutan las tres pruebas.
-;; Opcionalmente se puede elegir una desde la terminal.
 (module+ main
   (define argumentos (current-command-line-arguments))
+  (define n-args (vector-length argumentos))
 
   (: seleccion String)
   (define seleccion
-    (if (zero? (vector-length argumentos))
-        "todas"
-        (vector-ref argumentos 0)))
+    (if (zero? n-args) "todas" (vector-ref argumentos 0)))
 
-  (when (> (vector-length argumentos) 1)
-    (error 'Pruebas "Use: racket Pruebas.rkt [horario|grupo|curso|todas]"))
+  (: ruta String)
+  (define ruta
+    (if (= n-args 2) (vector-ref argumentos 1) ruta-archivo-default))
+
+  (when (> n-args 2)
+    (error 'Pruebas "Use: racket Pruebas.rkt [horario|grupo|curso|todas] [ruta_catalogo.json]"))
   (unless (member seleccion '("horario" "grupo" "curso" "todas"))
     (error 'Pruebas "Opcion invalida. Use horario, grupo, curso o todas."))
 
-  (printf "Archivo JSON: ~a\n" ruta-archivo)
-  (let ([datos (cargar-json)])
+  (printf "Archivo JSON: ~a\n" ruta)
+  (let ([datos (cargar-json ruta)])
     (cond
       [(string=? seleccion "horario") (prueba-horario datos)]
       [(string=? seleccion "grupo")   (prueba-grupo datos)]
