@@ -19,7 +19,8 @@
   (hasheq 'numero (Grupo-numero g)
           'bloques (map horario->jsexpr (Grupo-Horario-Grupo g))))
 
-;; 3. Convierte un Curso a JSExpr (propaga bloque y area hacia Prolog).
+;; 3. Convierte un Curso a JSExpr (propaga bloque y area hacia Prolog,
+;;    omitiendo la lista completa de grupos para evitar redundancia).
 (: curso->jsexpr (-> Curso JSExpr))
 (define (curso->jsexpr c)
   (hasheq 'carrera (Curso-carrera c)
@@ -28,7 +29,6 @@
           'creditos (Curso-creditos c)
           'bloque (Curso-bloque c)
           'area (Curso-area c)
-          'grupos (map grupo->jsexpr (Curso-grupos c))
           'requisitos (Curso-requisitos c)
           'correquisito (or (Curso-correquisito c) 'null)
           'choca_con_alguno (Curso-choca-con-alguno c)
@@ -112,3 +112,4 @@
       (escribir-combinaciones-stream combinaciones out-port)
       (display "\n]" out-port))
     #:exists 'replace))
+```[cite: 64]
