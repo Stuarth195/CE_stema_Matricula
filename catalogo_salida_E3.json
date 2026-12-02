@@ -1,0 +1,2347 @@
+{
+  "cursos": [
+    {
+      "carrera": "Ingeniería Computadores",
+      "codigo": "CE1101",
+      "nombre": "Introducción a la programación",
+      "creditos": 3,
+      "grupos": [
+        {
+          "numero": 1,
+          "bloques": [
+            {"dia": "JUE", "inicio": "07:30", "fin": "09:20"},
+            {"dia": "MAR", "inicio": "07:30", "fin": "09:20"}
+          ]
+        },
+        {
+          "numero": 2,
+          "bloques": [
+            {"dia": "JUE", "inicio": "09:30", "fin": "11:20"},
+            {"dia": "MAR", "inicio": "09:30", "fin": "11:20"}
+          ]
+        }
+      ],
+      "requisitos": [],
+      "correquisito": null,
+      "choca_con_alguno": true,
+      "puede_matricular": true
+    },
+    {
+      "carrera": "Ingeniería Computadores",
+      "codigo": "CE1103",
+      "nombre": "Algoritmos y estructuras de datos I",
+      "creditos": 4,
+      "grupos": [
+        {
+          "numero": 3,
+          "bloques": [
+            {"dia": "JUE", "inicio": "09:30", "fin": "11:20"},
+            {"dia": "MAR", "inicio": "09:30", "fin": "11:20"}
+          ]
+        },
+        {
+          "numero": 2,
+          "bloques": [
+            {"dia": "JUE", "inicio": "15:00", "fin": "16:50"},
+            {"dia": "MAR", "inicio": "15:00", "fin": "16:50"}
+          ]
+        },
+        {
+          "numero": 1,
+          "bloques": [
+            {"dia": "MIE", "inicio": "17:00", "fin": "18:50"},
+            {"dia": "VIE", "inicio": "17:00", "fin": "18:50"}
+          ]
+        }
+      ],
+      "requisitos": ["CE1101", "CE1104", "CE1104"],
+      "correquisito": "MA1403",
+      "choca_con_alguno": true,
+      "puede_matricular": false
+    },
+    {
+      "carrera": "Ingeniería Computadores",
+      "codigo": "CE1104",
+      "nombre": "Fundamentos de sistemas computacionales",
+      "creditos": 3,
+      "grupos": [
+        {
+          "numero": 1,
+          "bloques": [
+            {"dia": "JUE", "inicio": "07:30", "fin": "09:20"},
+            {"dia": "MAR", "inicio": "07:30", "fin": "09:20"}
+          ]
+        }
+      ],
+      "requisitos": [],
+      "correquisito": null,
+      "choca_con_alguno": true,
+      "puede_matricular": true
+    },
+    {
+      "carrera": "Ingeniería Computadores",
+      "codigo": "CE1105",
+      "nombre": "Principios de modelado en Ingeniería",
+      "creditos": 3,
+      "grupos": [
+        {
+          "numero": 3,
+          "bloques": [
+            {"dia": "JUE", "inicio": "19:00", "fin": "20:50"},
+            {"dia": "MAR", "inicio": "19:00", "fin": "20:50"}
+          ]
+        },
+        {
+          "numero": 1,
+          "bloques": [
+            {"dia": "JUE", "inicio": "17:00", "fin": "18:50"},
+            {"dia": "MAR", "inicio": "17:00", "fin": "18:50"}
+          ]
+        },
+        {
+          "numero": 2,
+          "bloques": [
+            {"dia": "MIE", "inicio": "17:00", "fin": "18:50"},
+            {"dia": "VIE", "inicio": "17:00", "fin": "18:50"}
+          ]
+        }
+      ],
+      "requisitos": ["CE1104"],
+      "correquisito": null,
+      "choca_con_alguno": true,
+      "puede_matricular": false
+    },
+    {
+      "carrera": "Ingeniería Computadores",
+      "codigo": "CE1106",
+      "nombre": "Paradigmas de programación",
+      "creditos": 3,
+      "grupos": [
+        {
+          "numero": 1,
+          "bloques": [
+            {"dia": "MIE", "inicio": "09:30", "fin": "11:20"},
+            {"dia": "VIE", "inicio": "09:30", "fin": "11:20"}
+          ]
+        },
+        {
+          "numero": 2,
+          "bloques": [
+            {"dia": "JUE", "inicio": "17:00", "fin": "18:50"},
+            {"dia": "MAR", "inicio": "17:00", "fin": "18:50"}
+          ]
+        }
+      ],
+      "requisitos": ["CE2103"],
+      "correquisito": null,
+      "choca_con_alguno": true,
+      "puede_matricular": false
+    },
+    {
+      "carrera": "Ingeniería Computadores",
+      "codigo": "CE1107",
+      "nombre": "Fundamentos de Arquitectura de Computadores",
+      "creditos": 4,
+      "grupos": [
+        {
+          "numero": 1,
+          "bloques": [
+            {"dia": "JUE", "inicio": "09:30", "fin": "11:20"},
+            {"dia": "MAR", "inicio": "09:30", "fin": "11:20"}
+          ]
+        }
+      ],
+      "requisitos": ["EL2207"],
+      "correquisito": null,
+      "choca_con_alguno": true,
+      "puede_matricular": false
+    },
+    {
+      "carrera": "Ingeniería Computadores",
+      "codigo": "CE1108",
+      "nombre": "Compiladores e intérpretes",
+      "creditos": 4,
+      "grupos": [
+        {
+          "numero": 1,
+          "bloques": [
+            {"dia": "MIE", "inicio": "13:00", "fin": "14:50"},
+            {"dia": "VIE", "inicio": "13:00", "fin": "14:50"}
+          ]
+        }
+      ],
+      "requisitos": ["CE1107"],
+      "correquisito": null,
+      "choca_con_alguno": true,
+      "puede_matricular": true
+    },
+    {
+      "carrera": "Ingeniería Computadores",
+      "codigo": "CE1109",
+      "nombre": "Circuitos analógicos",
+      "creditos": 4,
+      "grupos": [
+        {
+          "numero": 1,
+          "bloques": [
+            {"dia": "JUE", "inicio": "17:00", "fin": "18:50"},
+            {"dia": "MAR", "inicio": "17:00", "fin": "18:50"}
+          ]
+        }
+      ],
+      "requisitos": ["EL2207", "SO4604", "SO4604"],
+      "correquisito": null,
+      "choca_con_alguno": true,
+      "puede_matricular": false
+    },
+    {
+      "carrera": "Ingeniería Computadores",
+      "codigo": "CE1110",
+      "nombre": "Análisis de señales mixtas",
+      "creditos": 4,
+      "grupos": [
+        {
+          "numero": 1,
+          "bloques": [
+            {"dia": "MIE", "inicio": "09:30", "fin": "11:20"},
+            {"dia": "VIE", "inicio": "09:30", "fin": "11:20"}
+          ]
+        }
+      ],
+      "requisitos": ["EL2114", "MA2105", "MA2105"],
+      "correquisito": null,
+      "choca_con_alguno": true,
+      "puede_matricular": false
+    },
+    {
+      "carrera": "Ingeniería Computadores",
+      "codigo": "CE2103",
+      "nombre": "Algoritmos y estructuras de datos II",
+      "creditos": 4,
+      "grupos": [
+        {
+          "numero": 1,
+          "bloques": [
+            {"dia": "JUE", "inicio": "07:30", "fin": "09:20"},
+            {"dia": "MAR", "inicio": "07:30", "fin": "09:20"}
+          ]
+        }
+      ],
+      "requisitos": ["CE1103", "CE1105", "CE1105"],
+      "correquisito": null,
+      "choca_con_alguno": true,
+      "puede_matricular": false
+    },
+    {
+      "carrera": "Ingeniería Computadores",
+      "codigo": "CE2201",
+      "nombre": "Laboratorio de circuitos eléctricos",
+      "creditos": 1,
+      "grupos": [
+        {
+          "numero": 1,
+          "bloques": [
+            {"dia": "LUN", "inicio": "09:30", "fin": "11:20"}
+          ]
+        },
+        {
+          "numero": 2,
+          "bloques": [
+            {"dia": "LUN", "inicio": "07:30", "fin": "09:20"}
+          ]
+        }
+      ],
+      "requisitos": ["FI1202"],
+      "correquisito": null,
+      "choca_con_alguno": true,
+      "puede_matricular": false
+    },
+    {
+      "carrera": "Ingeniería Computadores",
+      "codigo": "CE3101",
+      "nombre": "Bases de datos",
+      "creditos": 4,
+      "grupos": [
+        {
+          "numero": 2,
+          "bloques": [
+            {"dia": "MIE", "inicio": "19:00", "fin": "20:50"},
+            {"dia": "VIE", "inicio": "19:00", "fin": "20:50"}
+          ]
+        },
+        {
+          "numero": 1,
+          "bloques": [
+            {"dia": "MIE", "inicio": "19:00", "fin": "20:50"},
+            {"dia": "VIE", "inicio": "19:00", "fin": "20:50"}
+          ]
+        }
+      ],
+      "requisitos": ["CE1106"],
+      "correquisito": null,
+      "choca_con_alguno": true,
+      "puede_matricular": false
+    },
+    {
+      "carrera": "Ingeniería Computadores",
+      "codigo": "CE3201",
+      "nombre": "Taller de diseño digital",
+      "creditos": 2,
+      "grupos": [
+        {
+          "numero": 1,
+          "bloques": [
+            {"dia": "JUE", "inicio": "13:00", "fin": "14:50"},
+            {"dia": "SAB", "inicio": "08:30", "fin": "10:20"}
+          ]
+        },
+        {
+          "numero": 2,
+          "bloques": [
+            {"dia": "MAR", "inicio": "13:00", "fin": "14:50"},
+            {"dia": "SAB", "inicio": "10:30", "fin": "12:20"}
+          ]
+        },
+        {
+          "numero": 1,
+          "bloques": [
+            {"dia": "JUE", "inicio": "13:00", "fin": "14:50"},
+            {"dia": "SAB", "inicio": "08:30", "fin": "10:20"}
+          ]
+        },
+        {
+          "numero": 2,
+          "bloques": [
+            {"dia": "MAR", "inicio": "13:00", "fin": "14:50"},
+            {"dia": "SAB", "inicio": "10:30", "fin": "12:20"}
+          ]
+        }
+      ],
+      "requisitos": ["CE2201"],
+      "correquisito": null,
+      "choca_con_alguno": true,
+      "puede_matricular": false
+    },
+    {
+      "carrera": "Ingeniería Computadores",
+      "codigo": "CE4301",
+      "nombre": "Arquitectura de computadores I",
+      "creditos": 4,
+      "grupos": [
+        {
+          "numero": 1,
+          "bloques": [
+            {"dia": "MIE", "inicio": "15:00", "fin": "16:50"},
+            {"dia": "VIE", "inicio": "15:00", "fin": "16:50"}
+          ]
+        }
+      ],
+      "requisitos": ["CE1107", "CE3201", "CE3201"],
+      "correquisito": null,
+      "choca_con_alguno": true,
+      "puede_matricular": false
+    },
+    {
+      "carrera": "Ingeniería Computadores",
+      "codigo": "CI1407",
+      "nombre": "Habilidades de comunicación en Ingeniería",
+      "creditos": 2,
+      "grupos": [
+        {
+          "numero": 1,
+          "bloques": [
+            {"dia": "LUN", "inicio": "09:30", "fin": "12:20"}
+          ]
+        },
+        {
+          "numero": 3,
+          "bloques": [
+            {"dia": "MAR", "inicio": "13:00", "fin": "15:50"}
+          ]
+        },
+        {
+          "numero": 2,
+          "bloques": [
+            {"dia": "JUE", "inicio": "13:00", "fin": "15:50"}
+          ]
+        },
+        {
+          "numero": 4,
+          "bloques": [
+            {"dia": "VIE", "inicio": "07:30", "fin": "10:20"}
+          ]
+        }
+      ],
+      "requisitos": [],
+      "correquisito": null,
+      "choca_con_alguno": true,
+      "puede_matricular": true
+    },
+    {
+      "carrera": "Ingeniería Computadores",
+      "codigo": "CI3203",
+      "nombre": "Inglés especializado para ingenierías en computadores",
+      "creditos": 2,
+      "grupos": [
+        {
+          "numero": 1,
+          "bloques": [
+            {"dia": "MAR", "inicio": "13:00", "fin": "15:50"}
+          ]
+        }
+      ],
+      "requisitos": ["CI0205"],
+      "correquisito": null,
+      "choca_con_alguno": true,
+      "puede_matricular": false
+    },
+    {
+      "carrera": "Ingeniería Computadores",
+      "codigo": "CS1502",
+      "nombre": "Introducción a la técnica ciencia y tecnología",
+      "creditos": 1,
+      "grupos": [
+        {
+          "numero": 2,
+          "bloques": [
+            {"dia": "MIE", "inicio": "09:30", "fin": "11:20"}
+          ]
+        },
+        {
+          "numero": 3,
+          "bloques": [
+            {"dia": "MIE", "inicio": "17:00", "fin": "18:50"}
+          ]
+        },
+        {
+          "numero": 4,
+          "bloques": [
+            {"dia": "MAR", "inicio": "15:00", "fin": "16:50"}
+          ]
+        },
+        {
+          "numero": 5,
+          "bloques": [
+            {"dia": "MIE", "inicio": "09:30", "fin": "11:20"}
+          ]
+        },
+        {
+          "numero": 1,
+          "bloques": [
+            {"dia": "JUE", "inicio": "09:30", "fin": "11:20"}
+          ]
+        }
+      ],
+      "requisitos": [],
+      "correquisito": null,
+      "choca_con_alguno": true,
+      "puede_matricular": true
+    },
+    {
+      "carrera": "Ingeniería Computadores",
+      "codigo": "CS2101",
+      "nombre": "Ambiente humano",
+      "creditos": 2,
+      "grupos": [
+        {
+          "numero": 5,
+          "bloques": [
+            {"dia": "JUE", "inicio": "09:30", "fin": "12:20"}
+          ]
+        },
+        {
+          "numero": 1,
+          "bloques": [
+            {"dia": "VIE", "inicio": "09:30", "fin": "12:20"}
+          ]
+        },
+        {
+          "numero": 3,
+          "bloques": [
+            {"dia": "MIE", "inicio": "09:30", "fin": "12:20"}
+          ]
+        },
+        {
+          "numero": 4,
+          "bloques": [
+            {"dia": "MIE", "inicio": "15:00", "fin": "17:50"}
+          ]
+        },
+        {
+          "numero": 2,
+          "bloques": [
+            {"dia": "MAR", "inicio": "09:30", "fin": "12:20"}
+          ]
+        },
+        {
+          "numero": 6,
+          "bloques": [
+            {"dia": "LUN", "inicio": "07:30", "fin": "10:20"}
+          ]
+        },
+        {
+          "numero": 7,
+          "bloques": [
+            {"dia": "LUN", "inicio": "18:00", "fin": "20:50"}
+          ]
+        },
+        {
+          "numero": 8,
+          "bloques": [
+            {"dia": "MAR", "inicio": "18:00", "fin": "20:50"}
+          ]
+        }
+      ],
+      "requisitos": [],
+      "correquisito": null,
+      "choca_con_alguno": true,
+      "puede_matricular": true
+    },
+    {
+      "carrera": "Ingeniería Computadores",
+      "codigo": "EL2113",
+      "nombre": "Circuitos eléctricos en corriente continua",
+      "creditos": 4,
+      "grupos": [
+        {
+          "numero": 4,
+          "bloques": [
+            {"dia": "LUN", "inicio": "07:30", "fin": "09:20"},
+            {"dia": "MIE", "inicio": "07:30", "fin": "09:20"}
+          ]
+        },
+        {
+          "numero": 2,
+          "bloques": [
+            {"dia": "JUE", "inicio": "09:30", "fin": "11:20"},
+            {"dia": "MAR", "inicio": "09:30", "fin": "11:20"}
+          ]
+        },
+        {
+          "numero": 3,
+          "bloques": [
+            {"dia": "LUN", "inicio": "07:30", "fin": "11:20"}
+          ]
+        },
+        {
+          "numero": 1,
+          "bloques": [
+            {"dia": "MIE", "inicio": "09:30", "fin": "11:20"},
+            {"dia": "VIE", "inicio": "09:30", "fin": "11:20"}
+          ]
+        }
+      ],
+      "requisitos": ["FI1101", "MA1102", "MA1102"],
+      "correquisito": null,
+      "choca_con_alguno": true,
+      "puede_matricular": false
+    },
+    {
+      "carrera": "Ingeniería Computadores",
+      "codigo": "EL2114",
+      "nombre": "Circuitos eléctricos en corriente alterna",
+      "creditos": 4,
+      "grupos": [
+        {
+          "numero": 1,
+          "bloques": [
+            {"dia": "MIE", "inicio": "17:00", "fin": "18:50"},
+            {"dia": "VIE", "inicio": "17:00", "fin": "18:50"}
+          ]
+        },
+        {
+          "numero": 4,
+          "bloques": [
+            {"dia": "JUE", "inicio": "17:00", "fin": "18:50"},
+            {"dia": "MAR", "inicio": "17:00", "fin": "18:50"}
+          ]
+        },
+        {
+          "numero": 2,
+          "bloques": [
+            {"dia": "JUE", "inicio": "09:30", "fin": "11:20"},
+            {"dia": "MAR", "inicio": "09:30", "fin": "11:20"}
+          ]
+        },
+        {
+          "numero": 3,
+          "bloques": [
+            {"dia": "MIE", "inicio": "07:30", "fin": "09:20"},
+            {"dia": "VIE", "inicio": "07:30", "fin": "09:20"}
+          ]
+        }
+      ],
+      "requisitos": ["EL2113"],
+      "correquisito": null,
+      "choca_con_alguno": true,
+      "puede_matricular": true
+    },
+    {
+      "carrera": "Ingeniería Computadores",
+      "codigo": "EL2207",
+      "nombre": "Elementos activos",
+      "creditos": 4,
+      "grupos": [
+        {
+          "numero": 2,
+          "bloques": [
+            {"dia": "JUE", "inicio": "07:30", "fin": "09:20"},
+            {"dia": "MAR", "inicio": "07:30", "fin": "09:20"}
+          ]
+        },
+        {
+          "numero": 4,
+          "bloques": [
+            {"dia": "MIE", "inicio": "17:00", "fin": "18:50"},
+            {"dia": "VIE", "inicio": "09:30", "fin": "11:20"}
+          ]
+        },
+        {
+          "numero": 1,
+          "bloques": [
+            {"dia": "JUE", "inicio": "15:00", "fin": "16:50"},
+            {"dia": "MAR", "inicio": "15:00", "fin": "16:50"}
+          ]
+        },
+        {
+          "numero": 3,
+          "bloques": [
+            {"dia": "MIE", "inicio": "15:00", "fin": "16:50"},
+            {"dia": "VIE", "inicio": "15:00", "fin": "16:50"}
+          ]
+        }
+      ],
+      "requisitos": ["EL2113"],
+      "correquisito": null,
+      "choca_con_alguno": true,
+      "puede_matricular": false
+    },
+    {
+      "carrera": "Ingeniería Computadores",
+      "codigo": "FI1101",
+      "nombre": "Física general I",
+      "creditos": 3,
+      "grupos": [
+        {
+          "numero": 13,
+          "bloques": [
+            {"dia": "MIE", "inicio": "09:30", "fin": "11:20"},
+            {"dia": "VIE", "inicio": "09:30", "fin": "11:20"}
+          ]
+        },
+        {
+          "numero": 8,
+          "bloques": [
+            {"dia": "JUE", "inicio": "15:00", "fin": "16:50"},
+            {"dia": "MAR", "inicio": "15:00", "fin": "16:50"}
+          ]
+        },
+        {
+          "numero": 9,
+          "bloques": [
+            {"dia": "JUE", "inicio": "17:00", "fin": "18:50"},
+            {"dia": "MAR", "inicio": "17:00", "fin": "18:50"}
+          ]
+        },
+        {
+          "numero": 4,
+          "bloques": [
+            {"dia": "JUE", "inicio": "09:30", "fin": "11:20"},
+            {"dia": "MAR", "inicio": "09:30", "fin": "11:20"}
+          ]
+        },
+        {
+          "numero": 5,
+          "bloques": [
+            {"dia": "JUE", "inicio": "13:00", "fin": "14:50"},
+            {"dia": "MAR", "inicio": "13:00", "fin": "14:50"}
+          ]
+        },
+        {
+          "numero": 14,
+          "bloques": [
+            {"dia": "MIE", "inicio": "09:30", "fin": "11:20"},
+            {"dia": "VIE", "inicio": "09:30", "fin": "11:20"}
+          ]
+        },
+        {
+          "numero": 11,
+          "bloques": [
+            {"dia": "MIE", "inicio": "07:30", "fin": "09:20"},
+            {"dia": "VIE", "inicio": "07:30", "fin": "09:20"}
+          ]
+        },
+        {
+          "numero": 1,
+          "bloques": [
+            {"dia": "JUE", "inicio": "07:30", "fin": "09:20"},
+            {"dia": "MAR", "inicio": "07:30", "fin": "09:20"}
+          ]
+        },
+        {
+          "numero": 2,
+          "bloques": [
+            {"dia": "JUE", "inicio": "07:30", "fin": "09:20"},
+            {"dia": "MAR", "inicio": "07:30", "fin": "09:20"}
+          ]
+        },
+        {
+          "numero": 3,
+          "bloques": [
+            {"dia": "JUE", "inicio": "09:30", "fin": "11:20"},
+            {"dia": "MAR", "inicio": "09:30", "fin": "11:20"}
+          ]
+        },
+        {
+          "numero": 7,
+          "bloques": [
+            {"dia": "JUE", "inicio": "15:00", "fin": "16:50"},
+            {"dia": "MAR", "inicio": "15:00", "fin": "16:50"}
+          ]
+        },
+        {
+          "numero": 17,
+          "bloques": [
+            {"dia": "MIE", "inicio": "15:00", "fin": "16:50"},
+            {"dia": "VIE", "inicio": "15:00", "fin": "16:50"}
+          ]
+        },
+        {
+          "numero": 19,
+          "bloques": [
+            {"dia": "JUE", "inicio": "09:30", "fin": "11:20"},
+            {"dia": "MAR", "inicio": "09:30", "fin": "11:20"}
+          ]
+        },
+        {
+          "numero": 15,
+          "bloques": [
+            {"dia": "MIE", "inicio": "13:00", "fin": "14:50"},
+            {"dia": "VIE", "inicio": "13:00", "fin": "14:50"}
+          ]
+        },
+        {
+          "numero": 18,
+          "bloques": [
+            {"dia": "MIE", "inicio": "17:00", "fin": "18:50"},
+            {"dia": "VIE", "inicio": "17:00", "fin": "18:50"}
+          ]
+        },
+        {
+          "numero": 20,
+          "bloques": [
+            {"dia": "MIE", "inicio": "09:30", "fin": "11:20"},
+            {"dia": "VIE", "inicio": "09:30", "fin": "11:20"}
+          ]
+        }
+      ],
+      "requisitos": ["MA1102"],
+      "correquisito": null,
+      "choca_con_alguno": true,
+      "puede_matricular": false
+    },
+    {
+      "carrera": "Ingeniería Computadores",
+      "codigo": "FI1102",
+      "nombre": "Física general II",
+      "creditos": 3,
+      "grupos": [
+        {
+          "numero": 3,
+          "bloques": [
+            {"dia": "JUE", "inicio": "09:30", "fin": "11:20"},
+            {"dia": "MAR", "inicio": "09:30", "fin": "11:20"}
+          ]
+        },
+        {
+          "numero": 9,
+          "bloques": [
+            {"dia": "MIE", "inicio": "15:00", "fin": "16:50"},
+            {"dia": "VIE", "inicio": "15:00", "fin": "16:50"}
+          ]
+        },
+        {
+          "numero": 1,
+          "bloques": [
+            {"dia": "JUE", "inicio": "07:30", "fin": "09:20"},
+            {"dia": "MAR", "inicio": "07:30", "fin": "09:20"}
+          ]
+        },
+        {
+          "numero": 6,
+          "bloques": [
+            {"dia": "MIE", "inicio": "07:30", "fin": "09:20"},
+            {"dia": "VIE", "inicio": "07:30", "fin": "09:20"}
+          ]
+        },
+        {
+          "numero": 11,
+          "bloques": [
+            {"dia": "JUE", "inicio": "09:30", "fin": "11:20"},
+            {"dia": "MAR", "inicio": "09:30", "fin": "11:20"}
+          ]
+        },
+        {
+          "numero": 8,
+          "bloques": [
+            {"dia": "MIE", "inicio": "13:00", "fin": "14:50"},
+            {"dia": "VIE", "inicio": "13:00", "fin": "14:50"}
+          ]
+        },
+        {
+          "numero": 7,
+          "bloques": [
+            {"dia": "MIE", "inicio": "09:30", "fin": "11:20"},
+            {"dia": "VIE", "inicio": "09:30", "fin": "11:20"}
+          ]
+        },
+        {
+          "numero": 4,
+          "bloques": [
+            {"dia": "JUE", "inicio": "13:00", "fin": "14:50"},
+            {"dia": "MAR", "inicio": "13:00", "fin": "14:50"}
+          ]
+        },
+        {
+          "numero": 5,
+          "bloques": [
+            {"dia": "JUE", "inicio": "17:00", "fin": "18:50"},
+            {"dia": "MAR", "inicio": "17:00", "fin": "18:50"}
+          ]
+        },
+        {
+          "numero": 10,
+          "bloques": [
+            {"dia": "JUE", "inicio": "07:30", "fin": "09:20"},
+            {"dia": "MAR", "inicio": "07:30", "fin": "09:20"}
+          ]
+        },
+        {
+          "numero": 2,
+          "bloques": [
+            {"dia": "JUE", "inicio": "09:30", "fin": "11:20"},
+            {"dia": "MAR", "inicio": "09:30", "fin": "11:20"}
+          ]
+        }
+      ],
+      "requisitos": ["FI1101"],
+      "correquisito": null,
+      "choca_con_alguno": true,
+      "puede_matricular": true
+    },
+    {
+      "carrera": "Ingeniería Computadores",
+      "codigo": "FI1201",
+      "nombre": "Laboratorio física general I",
+      "creditos": 1,
+      "grupos": [
+        {
+          "numero": 11,
+          "bloques": [
+            {"dia": "JUE", "inicio": "07:30", "fin": "09:20"}
+          ]
+        },
+        {
+          "numero": 27,
+          "bloques": [
+            {"dia": "JUE", "inicio": "17:00", "fin": "18:50"}
+          ]
+        },
+        {
+          "numero": 23,
+          "bloques": [
+            {"dia": "MIE", "inicio": "15:00", "fin": "16:50"}
+          ]
+        },
+        {
+          "numero": 24,
+          "bloques": [
+            {"dia": "MIE", "inicio": "17:00", "fin": "18:50"}
+          ]
+        },
+        {
+          "numero": 3,
+          "bloques": [
+            {"dia": "MAR", "inicio": "13:00", "fin": "14:50"}
+          ]
+        },
+        {
+          "numero": 4,
+          "bloques": [
+            {"dia": "MAR", "inicio": "15:00", "fin": "16:50"}
+          ]
+        },
+        {
+          "numero": 10,
+          "bloques": [
+            {"dia": "MIE", "inicio": "17:00", "fin": "18:50"}
+          ]
+        },
+        {
+          "numero": 18,
+          "bloques": [
+            {"dia": "VIE", "inicio": "13:00", "fin": "14:50"}
+          ]
+        },
+        {
+          "numero": 22,
+          "bloques": [
+            {"dia": "MIE", "inicio": "09:30", "fin": "11:20"}
+          ]
+        },
+        {
+          "numero": 2,
+          "bloques": [
+            {"dia": "MAR", "inicio": "09:30", "fin": "11:20"}
+          ]
+        },
+        {
+          "numero": 7,
+          "bloques": [
+            {"dia": "MIE", "inicio": "09:30", "fin": "11:20"}
+          ]
+        },
+        {
+          "numero": 8,
+          "bloques": [
+            {"dia": "MIE", "inicio": "13:00", "fin": "14:50"}
+          ]
+        },
+        {
+          "numero": 12,
+          "bloques": [
+            {"dia": "JUE", "inicio": "09:30", "fin": "11:20"}
+          ]
+        },
+        {
+          "numero": 14,
+          "bloques": [
+            {"dia": "JUE", "inicio": "15:00", "fin": "16:50"}
+          ]
+        },
+        {
+          "numero": 16,
+          "bloques": [
+            {"dia": "VIE", "inicio": "07:30", "fin": "09:20"}
+          ]
+        },
+        {
+          "numero": 17,
+          "bloques": [
+            {"dia": "VIE", "inicio": "09:30", "fin": "11:20"}
+          ]
+        }
+      ],
+      "requisitos": [],
+      "correquisito": null,
+      "choca_con_alguno": true,
+      "puede_matricular": true
+    },
+    {
+      "carrera": "Ingeniería Computadores",
+      "codigo": "FI1202",
+      "nombre": "Laboratorio física general II",
+      "creditos": 1,
+      "grupos": [
+        {
+          "numero": 1,
+          "bloques": [
+            {"dia": "MAR", "inicio": "09:30", "fin": "11:20"}
+          ]
+        },
+        {
+          "numero": 2,
+          "bloques": [
+            {"dia": "MAR", "inicio": "13:00", "fin": "14:50"}
+          ]
+        },
+        {
+          "numero": 4,
+          "bloques": [
+            {"dia": "MIE", "inicio": "07:30", "fin": "09:20"}
+          ]
+        },
+        {
+          "numero": 7,
+          "bloques": [
+            {"dia": "JUE", "inicio": "09:30", "fin": "11:20"}
+          ]
+        },
+        {
+          "numero": 8,
+          "bloques": [
+            {"dia": "VIE", "inicio": "13:00", "fin": "14:50"}
+          ]
+        },
+        {
+          "numero": 5,
+          "bloques": [
+            {"dia": "MIE", "inicio": "09:30", "fin": "11:20"}
+          ]
+        },
+        {
+          "numero": 6,
+          "bloques": [
+            {"dia": "MIE", "inicio": "15:00", "fin": "16:50"}
+          ]
+        },
+        {
+          "numero": 9,
+          "bloques": [
+            {"dia": "MIE", "inicio": "13:00", "fin": "14:50"}
+          ]
+        },
+        {
+          "numero": 3,
+          "bloques": [
+            {"dia": "MAR", "inicio": "17:00", "fin": "18:50"}
+          ]
+        }
+      ],
+      "requisitos": ["FI1201"],
+      "correquisito": null,
+      "choca_con_alguno": true,
+      "puede_matricular": false
+    },
+    {
+      "carrera": "Ingeniería Computadores",
+      "codigo": "MA1102",
+      "nombre": "Cálculo diferencial e integral",
+      "creditos": 4,
+      "grupos": [
+        {
+          "numero": 2,
+          "bloques": [
+            {"dia": "JUE", "inicio": "07:30", "fin": "10:20"},
+            {"dia": "MAR", "inicio": "07:30", "fin": "09:20"}
+          ]
+        },
+        {
+          "numero": 9,
+          "bloques": [
+            {"dia": "JUE", "inicio": "17:00", "fin": "18:50"},
+            {"dia": "MAR", "inicio": "17:00", "fin": "19:50"}
+          ]
+        },
+        {
+          "numero": 10,
+          "bloques": [
+            {"dia": "JUE", "inicio": "18:00", "fin": "19:50"},
+            {"dia": "MAR", "inicio": "18:00", "fin": "20:50"}
+          ]
+        },
+        {
+          "numero": 17,
+          "bloques": [
+            {"dia": "MIE", "inicio": "16:00", "fin": "18:50"},
+            {"dia": "VIE", "inicio": "16:00", "fin": "17:50"}
+          ]
+        },
+        {
+          "numero": 12,
+          "bloques": [
+            {"dia": "MIE", "inicio": "07:30", "fin": "10:20"},
+            {"dia": "VIE", "inicio": "07:30", "fin": "09:20"}
+          ]
+        },
+        {
+          "numero": 21,
+          "bloques": [
+            {"dia": "SAB", "inicio": "07:30", "fin": "12:20"}
+          ]
+        },
+        {
+          "numero": 20,
+          "bloques": [
+            {"dia": "MIE", "inicio": "18:00", "fin": "20:50"},
+            {"dia": "VIE", "inicio": "18:00", "fin": "19:50"}
+          ]
+        },
+        {
+          "numero": 3,
+          "bloques": [
+            {"dia": "JUE", "inicio": "09:30", "fin": "12:20"},
+            {"dia": "MAR", "inicio": "09:30", "fin": "11:20"}
+          ]
+        },
+        {
+          "numero": 7,
+          "bloques": [
+            {"dia": "JUE", "inicio": "16:00", "fin": "17:50"},
+            {"dia": "MAR", "inicio": "16:00", "fin": "18:50"}
+          ]
+        },
+        {
+          "numero": 19,
+          "bloques": [
+            {"dia": "MIE", "inicio": "17:00", "fin": "19:50"},
+            {"dia": "VIE", "inicio": "17:00", "fin": "18:50"}
+          ]
+        },
+        {
+          "numero": 14,
+          "bloques": [
+            {"dia": "MIE", "inicio": "09:30", "fin": "12:20"},
+            {"dia": "VIE", "inicio": "10:30", "fin": "12:20"}
+          ]
+        },
+        {
+          "numero": 16,
+          "bloques": [
+            {"dia": "MIE", "inicio": "15:00", "fin": "17:50"},
+            {"dia": "VIE", "inicio": "15:00", "fin": "16:50"}
+          ]
+        },
+        {
+          "numero": 15,
+          "bloques": [
+            {"dia": "MIE", "inicio": "13:00", "fin": "15:50"},
+            {"dia": "VIE", "inicio": "13:00", "fin": "14:50"}
+          ]
+        },
+        {
+          "numero": 4,
+          "bloques": [
+            {"dia": "JUE", "inicio": "10:30", "fin": "12:20"},
+            {"dia": "MAR", "inicio": "09:30", "fin": "12:20"}
+          ]
+        },
+        {
+          "numero": 11,
+          "bloques": [
+            {"dia": "MIE", "inicio": "07:30", "fin": "09:20"},
+            {"dia": "VIE", "inicio": "07:30", "fin": "10:20"}
+          ]
+        },
+        {
+          "numero": 6,
+          "bloques": [
+            {"dia": "JUE", "inicio": "15:00", "fin": "17:50"},
+            {"dia": "MAR", "inicio": "15:00", "fin": "16:50"}
+          ]
+        }
+      ],
+      "requisitos": ["MA0101"],
+      "correquisito": null,
+      "choca_con_alguno": true,
+      "puede_matricular": false
+    },
+    {
+      "carrera": "Ingeniería Computadores",
+      "codigo": "MA1103",
+      "nombre": "Cálculo y álgebra lineal",
+      "creditos": 4,
+      "grupos": [
+        {
+          "numero": 11,
+          "bloques": [
+            {"dia": "MIE", "inicio": "07:30", "fin": "09:20"},
+            {"dia": "VIE", "inicio": "07:30", "fin": "09:20"}
+          ]
+        },
+        {
+          "numero": 9,
+          "bloques": [
+            {"dia": "JUE", "inicio": "18:00", "fin": "19:50"},
+            {"dia": "MAR", "inicio": "18:00", "fin": "19:50"}
+          ]
+        },
+        {
+          "numero": 7,
+          "bloques": [
+            {"dia": "JUE", "inicio": "16:00", "fin": "17:50"},
+            {"dia": "MAR", "inicio": "16:00", "fin": "17:50"}
+          ]
+        },
+        {
+          "numero": 18,
+          "bloques": [
+            {"dia": "SAB", "inicio": "07:30", "fin": "11:20"}
+          ]
+        },
+        {
+          "numero": 14,
+          "bloques": [
+            {"dia": "MIE", "inicio": "15:00", "fin": "16:50"},
+            {"dia": "VIE", "inicio": "15:00", "fin": "16:50"}
+          ]
+        },
+        {
+          "numero": 16,
+          "bloques": [
+            {"dia": "MIE", "inicio": "17:00", "fin": "18:50"},
+            {"dia": "VIE", "inicio": "17:00", "fin": "18:50"}
+          ]
+        },
+        {
+          "numero": 1,
+          "bloques": [
+            {"dia": "JUE", "inicio": "07:30", "fin": "09:20"},
+            {"dia": "MAR", "inicio": "07:30", "fin": "09:20"}
+          ]
+        },
+        {
+          "numero": 4,
+          "bloques": [
+            {"dia": "JUE", "inicio": "13:00", "fin": "14:50"},
+            {"dia": "MAR", "inicio": "13:00", "fin": "14:50"}
+          ]
+        },
+        {
+          "numero": 2,
+          "bloques": [
+            {"dia": "JUE", "inicio": "07:30", "fin": "09:20"},
+            {"dia": "MAR", "inicio": "07:30", "fin": "09:20"}
+          ]
+        },
+        {
+          "numero": 3,
+          "bloques": [
+            {"dia": "JUE", "inicio": "09:30", "fin": "11:20"},
+            {"dia": "MAR", "inicio": "09:30", "fin": "11:20"}
+          ]
+        },
+        {
+          "numero": 6,
+          "bloques": [
+            {"dia": "JUE", "inicio": "15:00", "fin": "16:50"},
+            {"dia": "MAR", "inicio": "15:00", "fin": "16:50"}
+          ]
+        },
+        {
+          "numero": 10,
+          "bloques": [
+            {"dia": "JUE", "inicio": "18:00", "fin": "19:50"},
+            {"dia": "MAR", "inicio": "18:00", "fin": "19:50"}
+          ]
+        },
+        {
+          "numero": 13,
+          "bloques": [
+            {"dia": "MIE", "inicio": "13:00", "fin": "14:50"},
+            {"dia": "VIE", "inicio": "13:00", "fin": "14:50"}
+          ]
+        },
+        {
+          "numero": 8,
+          "bloques": [
+            {"dia": "JUE", "inicio": "17:00", "fin": "18:50"},
+            {"dia": "MAR", "inicio": "17:00", "fin": "18:50"}
+          ]
+        },
+        {
+          "numero": 12,
+          "bloques": [
+            {"dia": "MIE", "inicio": "09:30", "fin": "11:20"},
+            {"dia": "VIE", "inicio": "09:30", "fin": "11:20"}
+          ]
+        },
+        {
+          "numero": 19,
+          "bloques": [
+            {"dia": "JUE", "inicio": "07:30", "fin": "11:20"}
+          ]
+        }
+      ],
+      "requisitos": ["MA1102"],
+      "correquisito": null,
+      "choca_con_alguno": true,
+      "puede_matricular": true
+    },
+    {
+      "carrera": "Ingeniería Computadores",
+      "codigo": "MA1403",
+      "nombre": "Matemática discreta",
+      "creditos": 4,
+      "grupos": [
+        {
+          "numero": 6,
+          "bloques": [
+            {"dia": "MIE", "inicio": "07:30", "fin": "09:20"},
+            {"dia": "VIE", "inicio": "07:30", "fin": "09:20"}
+          ]
+        },
+        {
+          "numero": 2,
+          "bloques": [
+            {"dia": "MIE", "inicio": "09:30", "fin": "11:20"},
+            {"dia": "VIE", "inicio": "09:30", "fin": "11:20"}
+          ]
+        },
+        {
+          "numero": 5,
+          "bloques": [
+            {"dia": "JUE", "inicio": "15:00", "fin": "16:50"},
+            {"dia": "MAR", "inicio": "15:00", "fin": "16:50"}
+          ]
+        },
+        {
+          "numero": 4,
+          "bloques": [
+            {"dia": "JUE", "inicio": "13:00", "fin": "14:50"},
+            {"dia": "MAR", "inicio": "13:00", "fin": "14:50"}
+          ]
+        },
+        {
+          "numero": 1,
+          "bloques": [
+            {"dia": "MIE", "inicio": "07:30", "fin": "09:20"},
+            {"dia": "VIE", "inicio": "07:30", "fin": "09:20"}
+          ]
+        },
+        {
+          "numero": 3,
+          "bloques": [
+            {"dia": "JUE", "inicio": "18:00", "fin": "19:50"},
+            {"dia": "MAR", "inicio": "18:00", "fin": "19:50"}
+          ]
+        }
+      ],
+      "requisitos": [],
+      "correquisito": null,
+      "choca_con_alguno": true,
+      "puede_matricular": true
+    },
+    {
+      "carrera": "Ingeniería Computadores",
+      "codigo": "MA2104",
+      "nombre": "Cálculo superior",
+      "creditos": 4,
+      "grupos": [
+        {
+          "numero": 2,
+          "bloques": [
+            {"dia": "JUE", "inicio": "18:00", "fin": "19:50"},
+            {"dia": "MAR", "inicio": "18:00", "fin": "19:50"}
+          ]
+        },
+        {
+          "numero": 7,
+          "bloques": [
+            {"dia": "JUE", "inicio": "13:00", "fin": "14:50"},
+            {"dia": "MAR", "inicio": "13:00", "fin": "14:50"}
+          ]
+        },
+        {
+          "numero": 6,
+          "bloques": [
+            {"dia": "SAB", "inicio": "07:30", "fin": "11:20"}
+          ]
+        },
+        {
+          "numero": 4,
+          "bloques": [
+            {"dia": "JUE", "inicio": "09:30", "fin": "11:20"},
+            {"dia": "MAR", "inicio": "09:30", "fin": "11:20"}
+          ]
+        },
+        {
+          "numero": 1,
+          "bloques": [
+            {"dia": "MIE", "inicio": "09:30", "fin": "11:20"},
+            {"dia": "VIE", "inicio": "09:30", "fin": "11:20"}
+          ]
+        },
+        {
+          "numero": 5,
+          "bloques": [
+            {"dia": "MIE", "inicio": "18:00", "fin": "19:50"},
+            {"dia": "VIE", "inicio": "18:00", "fin": "19:50"}
+          ]
+        },
+        {
+          "numero": 3,
+          "bloques": [
+            {"dia": "MIE", "inicio": "15:00", "fin": "16:50"},
+            {"dia": "VIE", "inicio": "15:00", "fin": "16:50"}
+          ]
+        }
+      ],
+      "requisitos": ["MA1103"],
+      "correquisito": null,
+      "choca_con_alguno": true,
+      "puede_matricular": false
+    },
+    {
+      "carrera": "Ingeniería Computadores",
+      "codigo": "MA2105",
+      "nombre": "Ecuaciones diferenciales",
+      "creditos": 4,
+      "grupos": [
+        {
+          "numero": 5,
+          "bloques": [
+            {"dia": "SAB", "inicio": "07:30", "fin": "11:20"}
+          ]
+        },
+        {
+          "numero": 1,
+          "bloques": [
+            {"dia": "JUE", "inicio": "07:30", "fin": "09:20"},
+            {"dia": "MAR", "inicio": "07:30", "fin": "09:20"}
+          ]
+        },
+        {
+          "numero": 3,
+          "bloques": [
+            {"dia": "JUE", "inicio": "09:30", "fin": "11:20"},
+            {"dia": "MAR", "inicio": "09:30", "fin": "11:20"}
+          ]
+        },
+        {
+          "numero": 2,
+          "bloques": [
+            {"dia": "MIE", "inicio": "13:00", "fin": "14:50"},
+            {"dia": "VIE", "inicio": "13:00", "fin": "14:50"}
+          ]
+        },
+        {
+          "numero": 4,
+          "bloques": [
+            {"dia": "MIE", "inicio": "17:00", "fin": "18:50"},
+            {"dia": "VIE", "inicio": "17:00", "fin": "18:50"}
+          ]
+        },
+        {
+          "numero": 8,
+          "bloques": [
+            {"dia": "JUE", "inicio": "17:00", "fin": "18:50"},
+            {"dia": "MAR", "inicio": "17:00", "fin": "18:50"}
+          ]
+        },
+        {
+          "numero": 9,
+          "bloques": [
+            {"dia": "SAB", "inicio": "07:30", "fin": "11:20"}
+          ]
+        },
+        {
+          "numero": 6,
+          "bloques": [
+            {"dia": "MIE", "inicio": "15:00", "fin": "16:50"},
+            {"dia": "VIE", "inicio": "15:00", "fin": "16:50"}
+          ]
+        },
+        {
+          "numero": 10,
+          "bloques": [
+            {"dia": "MIE", "inicio": "09:30", "fin": "11:20"},
+            {"dia": "VIE", "inicio": "09:30", "fin": "11:20"}
+          ]
+        },
+        {
+          "numero": 7,
+          "bloques": [
+            {"dia": "JUE", "inicio": "17:00", "fin": "18:50"},
+            {"dia": "MAR", "inicio": "17:00", "fin": "18:50"}
+          ]
+        }
+      ],
+      "requisitos": ["MA1103"],
+      "correquisito": null,
+      "choca_con_alguno": true,
+      "puede_matricular": false
+    },
+    {
+      "carrera": "Ingeniería Computadores",
+      "codigo": "PI2609",
+      "nombre": "Probabilidad y estadística",
+      "creditos": 2,
+      "grupos": [
+        {
+          "numero": 2,
+          "bloques": [
+            {"dia": "MIE", "inicio": "13:00", "fin": "15:50"}
+          ]
+        },
+        {
+          "numero": 3,
+          "bloques": [
+            {"dia": "JUE", "inicio": "13:00", "fin": "15:50"}
+          ]
+        },
+        {
+          "numero": 1,
+          "bloques": [
+            {"dia": "LUN", "inicio": "07:30", "fin": "10:20"}
+          ]
+        }
+      ],
+      "requisitos": ["MA2104"],
+      "correquisito": null,
+      "choca_con_alguno": true,
+      "puede_matricular": false
+    },
+    {
+      "carrera": "Ingeniería Computadores",
+      "codigo": "PI5516",
+      "nombre": "Ingeniería económica",
+      "creditos": 3,
+      "grupos": [
+        {
+          "numero": 1,
+          "bloques": [
+            {"dia": "MAR", "inicio": "17:00", "fin": "20:50"}
+          ]
+        },
+        {
+          "numero": 2,
+          "bloques": [
+            {"dia": "VIE", "inicio": "17:00", "fin": "20:50"}
+          ]
+        }
+      ],
+      "requisitos": ["PI2609"],
+      "correquisito": null,
+      "choca_con_alguno": true,
+      "puede_matricular": false
+    },
+    {
+      "carrera": "Ingeniería Computadores",
+      "codigo": "QU1102",
+      "nombre": "Laboratorio de química básica I",
+      "creditos": 1,
+      "grupos": [
+        {
+          "numero": 2,
+          "bloques": [
+            {"dia": "MAR", "inicio": "09:30", "fin": "11:20"}
+          ]
+        },
+        {
+          "numero": 3,
+          "bloques": [
+            {"dia": "MAR", "inicio": "13:00", "fin": "14:50"}
+          ]
+        },
+        {
+          "numero": 11,
+          "bloques": [
+            {"dia": "JUE", "inicio": "13:00", "fin": "14:50"}
+          ]
+        },
+        {
+          "numero": 8,
+          "bloques": [
+            {"dia": "MIE", "inicio": "15:00", "fin": "16:50"}
+          ]
+        },
+        {
+          "numero": 15,
+          "bloques": [
+            {"dia": "VIE", "inicio": "13:00", "fin": "14:50"}
+          ]
+        },
+        {
+          "numero": 4,
+          "bloques": [
+            {"dia": "MAR", "inicio": "15:00", "fin": "16:50"}
+          ]
+        },
+        {
+          "numero": 5,
+          "bloques": [
+            {"dia": "MIE", "inicio": "07:30", "fin": "09:20"}
+          ]
+        },
+        {
+          "numero": 6,
+          "bloques": [
+            {"dia": "MIE", "inicio": "09:30", "fin": "11:20"}
+          ]
+        },
+        {
+          "numero": 7,
+          "bloques": [
+            {"dia": "MIE", "inicio": "13:00", "fin": "14:50"}
+          ]
+        },
+        {
+          "numero": 9,
+          "bloques": [
+            {"dia": "JUE", "inicio": "07:30", "fin": "09:20"}
+          ]
+        },
+        {
+          "numero": 10,
+          "bloques": [
+            {"dia": "JUE", "inicio": "09:30", "fin": "11:20"}
+          ]
+        },
+        {
+          "numero": 1,
+          "bloques": [
+            {"dia": "MAR", "inicio": "07:30", "fin": "09:20"}
+          ]
+        },
+        {
+          "numero": 13,
+          "bloques": [
+            {"dia": "VIE", "inicio": "07:30", "fin": "09:20"}
+          ]
+        }
+      ],
+      "requisitos": [],
+      "correquisito": null,
+      "choca_con_alguno": true,
+      "puede_matricular": true
+    },
+    {
+      "carrera": "Ingeniería Computadores",
+      "codigo": "QU1106",
+      "nombre": "Química básica I",
+      "creditos": 3,
+      "grupos": [
+        {
+          "numero": 2,
+          "bloques": [
+            {"dia": "JUE", "inicio": "07:30", "fin": "09:20"},
+            {"dia": "MAR", "inicio": "07:30", "fin": "09:20"}
+          ]
+        },
+        {
+          "numero": 1,
+          "bloques": [
+            {"dia": "JUE", "inicio": "07:30", "fin": "09:20"},
+            {"dia": "MAR", "inicio": "07:30", "fin": "09:20"}
+          ]
+        },
+        {
+          "numero": 3,
+          "bloques": [
+            {"dia": "JUE", "inicio": "09:30", "fin": "11:20"},
+            {"dia": "MAR", "inicio": "09:30", "fin": "11:20"}
+          ]
+        },
+        {
+          "numero": 9,
+          "bloques": [
+            {"dia": "MIE", "inicio": "09:30", "fin": "11:20"},
+            {"dia": "VIE", "inicio": "09:30", "fin": "11:20"}
+          ]
+        },
+        {
+          "numero": 7,
+          "bloques": [
+            {"dia": "JUE", "inicio": "15:00", "fin": "16:50"},
+            {"dia": "MAR", "inicio": "15:00", "fin": "16:50"}
+          ]
+        },
+        {
+          "numero": 5,
+          "bloques": [
+            {"dia": "JUE", "inicio": "13:00", "fin": "14:50"},
+            {"dia": "MAR", "inicio": "13:00", "fin": "14:50"}
+          ]
+        },
+        {
+          "numero": 11,
+          "bloques": [
+            {"dia": "MIE", "inicio": "13:00", "fin": "14:50"},
+            {"dia": "VIE", "inicio": "13:00", "fin": "14:50"}
+          ]
+        }
+      ],
+      "requisitos": [],
+      "correquisito": null,
+      "choca_con_alguno": true,
+      "puede_matricular": true
+    },
+    {
+      "carrera": "Ingeniería Computadores",
+      "codigo": "SE1101",
+      "nombre": "Artes dramáticas",
+      "creditos": 0,
+      "grupos": [
+        {
+          "numero": 1,
+          "bloques": [
+            {"dia": "LUN", "inicio": "09:30", "fin": "11:20"}
+          ]
+        },
+        {
+          "numero": 1,
+          "bloques": [
+            {"dia": "LUN", "inicio": "09:30", "fin": "11:20"}
+          ]
+        },
+        {
+          "numero": 2,
+          "bloques": [
+            {"dia": "MAR", "inicio": "17:00", "fin": "18:50"}
+          ]
+        }
+      ],
+      "requisitos": [],
+      "correquisito": null,
+      "choca_con_alguno": true,
+      "puede_matricular": true
+    },
+    {
+      "carrera": "Ingeniería Computadores",
+      "codigo": "SE1102",
+      "nombre": "Acción social",
+      "creditos": 0,
+      "grupos": [
+        {
+          "numero": 2,
+          "bloques": [
+            {"dia": "LUN", "inicio": "18:00", "fin": "19:50"}
+          ]
+        },
+        {
+          "numero": 6,
+          "bloques": [
+            {"dia": "MAR", "inicio": "09:30", "fin": "11:20"}
+          ]
+        },
+        {
+          "numero": 1,
+          "bloques": [
+            {"dia": "LUN", "inicio": "07:30", "fin": "09:20"}
+          ]
+        },
+        {
+          "numero": 5,
+          "bloques": [
+            {"dia": "MIE", "inicio": "09:30", "fin": "11:20"}
+          ]
+        },
+        {
+          "numero": 2,
+          "bloques": [
+            {"dia": "LUN", "inicio": "18:00", "fin": "19:50"}
+          ]
+        },
+        {
+          "numero": 6,
+          "bloques": [
+            {"dia": "MAR", "inicio": "09:30", "fin": "11:20"}
+          ]
+        },
+        {
+          "numero": 1,
+          "bloques": [
+            {"dia": "LUN", "inicio": "07:30", "fin": "09:20"}
+          ]
+        },
+        {
+          "numero": 5,
+          "bloques": [
+            {"dia": "MIE", "inicio": "09:30", "fin": "11:20"}
+          ]
+        }
+      ],
+      "requisitos": [],
+      "correquisito": null,
+      "choca_con_alguno": true,
+      "puede_matricular": true
+    },
+    {
+      "carrera": "Ingeniería Computadores",
+      "codigo": "SE1103",
+      "nombre": "Danza",
+      "creditos": 0,
+      "grupos": [
+        {
+          "numero": 1,
+          "bloques": [
+            {"dia": "JUE", "inicio": "09:30", "fin": "11:20"}
+          ]
+        }
+      ],
+      "requisitos": [],
+      "correquisito": null,
+      "choca_con_alguno": true,
+      "puede_matricular": true
+    },
+    {
+      "carrera": "Ingeniería Computadores",
+      "codigo": "SE1104",
+      "nombre": "Artes visuales",
+      "creditos": 0,
+      "grupos": [
+        {
+          "numero": 1,
+          "bloques": [
+            {"dia": "LUN", "inicio": "17:00", "fin": "18:50"}
+          ]
+        },
+        {
+          "numero": 2,
+          "bloques": [
+            {"dia": "MAR", "inicio": "17:00", "fin": "18:50"}
+          ]
+        },
+        {
+          "numero": 1,
+          "bloques": [
+            {"dia": "LUN", "inicio": "17:00", "fin": "18:50"}
+          ]
+        },
+        {
+          "numero": 2,
+          "bloques": [
+            {"dia": "MAR", "inicio": "17:00", "fin": "18:50"}
+          ]
+        }
+      ],
+      "requisitos": [],
+      "correquisito": null,
+      "choca_con_alguno": true,
+      "puede_matricular": true
+    },
+    {
+      "carrera": "Ingeniería Computadores",
+      "codigo": "SE1105",
+      "nombre": "Artes musicales",
+      "creditos": 0,
+      "grupos": [
+        {
+          "numero": 1,
+          "bloques": [
+            {"dia": "LUN", "inicio": "07:30", "fin": "09:20"}
+          ]
+        },
+        {
+          "numero": 8,
+          "bloques": [
+            {"dia": "VIE", "inicio": "13:00", "fin": "14:50"}
+          ]
+        },
+        {
+          "numero": 5,
+          "bloques": [
+            {"dia": "MAR", "inicio": "17:00", "fin": "18:50"}
+          ]
+        },
+        {
+          "numero": 6,
+          "bloques": [
+            {"dia": "JUE", "inicio": "15:00", "fin": "16:50"}
+          ]
+        },
+        {
+          "numero": 2,
+          "bloques": [
+            {"dia": "MAR", "inicio": "09:30", "fin": "11:20"}
+          ]
+        },
+        {
+          "numero": 7,
+          "bloques": [
+            {"dia": "JUE", "inicio": "18:00", "fin": "19:50"}
+          ]
+        },
+        {
+          "numero": 1,
+          "bloques": [
+            {"dia": "LUN", "inicio": "07:30", "fin": "09:20"}
+          ]
+        },
+        {
+          "numero": 8,
+          "bloques": [
+            {"dia": "VIE", "inicio": "13:00", "fin": "14:50"}
+          ]
+        },
+        {
+          "numero": 5,
+          "bloques": [
+            {"dia": "MAR", "inicio": "17:00", "fin": "18:50"}
+          ]
+        },
+        {
+          "numero": 6,
+          "bloques": [
+            {"dia": "JUE", "inicio": "15:00", "fin": "16:50"}
+          ]
+        },
+        {
+          "numero": 2,
+          "bloques": [
+            {"dia": "MAR", "inicio": "09:30", "fin": "11:20"}
+          ]
+        },
+        {
+          "numero": 7,
+          "bloques": [
+            {"dia": "JUE", "inicio": "18:00", "fin": "19:50"}
+          ]
+        }
+      ],
+      "requisitos": [],
+      "correquisito": null,
+      "choca_con_alguno": true,
+      "puede_matricular": true
+    },
+    {
+      "carrera": "Ingeniería Computadores",
+      "codigo": "SE1106",
+      "nombre": "Apreciación literaria",
+      "creditos": 0,
+      "grupos": [
+        {
+          "numero": 1,
+          "bloques": [
+            {"dia": "MAR", "inicio": "07:30", "fin": "09:20"}
+          ]
+        },
+        {
+          "numero": 1,
+          "bloques": [
+            {"dia": "MAR", "inicio": "07:30", "fin": "09:20"}
+          ]
+        }
+      ],
+      "requisitos": [],
+      "correquisito": null,
+      "choca_con_alguno": true,
+      "puede_matricular": true
+    },
+    {
+      "carrera": "Ingeniería Computadores",
+      "codigo": "SE1107",
+      "nombre": "Apreciación de cine",
+      "creditos": 0,
+      "grupos": [
+        {
+          "numero": 1,
+          "bloques": [
+            {"dia": "MAR", "inicio": "09:30", "fin": "11:20"}
+          ]
+        },
+        {
+          "numero": 2,
+          "bloques": [
+            {"dia": "VIE", "inicio": "13:00", "fin": "14:50"}
+          ]
+        }
+      ],
+      "requisitos": [],
+      "correquisito": null,
+      "choca_con_alguno": true,
+      "puede_matricular": true
+    },
+    {
+      "carrera": "Ingeniería Computadores",
+      "codigo": "SE1109",
+      "nombre": "Dinámica de la cultura",
+      "creditos": 0,
+      "grupos": [
+        {
+          "numero": 1,
+          "bloques": [
+            {"dia": "LUN", "inicio": "07:30", "fin": "09:20"}
+          ]
+        },
+        {
+          "numero": 2,
+          "bloques": [
+            {"dia": "MIE", "inicio": "07:30", "fin": "09:20"}
+          ]
+        },
+        {
+          "numero": 1,
+          "bloques": [
+            {"dia": "LUN", "inicio": "07:30", "fin": "09:20"}
+          ]
+        },
+        {
+          "numero": 2,
+          "bloques": [
+            {"dia": "MIE", "inicio": "07:30", "fin": "09:20"}
+          ]
+        }
+      ],
+      "requisitos": [],
+      "correquisito": null,
+      "choca_con_alguno": true,
+      "puede_matricular": true
+    },
+    {
+      "carrera": "Ingeniería Computadores",
+      "codigo": "SE1201",
+      "nombre": "Atletismo",
+      "creditos": 0,
+      "grupos": [
+        {
+          "numero": 1,
+          "bloques": [
+            {"dia": "MAR", "inicio": "07:30", "fin": "09:20"}
+          ]
+        },
+        {
+          "numero": 2,
+          "bloques": [
+            {"dia": "MIE", "inicio": "07:30", "fin": "09:20"}
+          ]
+        },
+        {
+          "numero": 1,
+          "bloques": [
+            {"dia": "MAR", "inicio": "07:30", "fin": "09:20"}
+          ]
+        },
+        {
+          "numero": 2,
+          "bloques": [
+            {"dia": "MIE", "inicio": "07:30", "fin": "09:20"}
+          ]
+        }
+      ],
+      "requisitos": [],
+      "correquisito": null,
+      "choca_con_alguno": true,
+      "puede_matricular": true
+    },
+    {
+      "carrera": "Ingeniería Computadores",
+      "codigo": "SE1204",
+      "nombre": "Natación",
+      "creditos": 0,
+      "grupos": [
+        {
+          "numero": 1,
+          "bloques": [
+            {"dia": "LUN", "inicio": "07:30", "fin": "09:20"}
+          ]
+        },
+        {
+          "numero": 2,
+          "bloques": [
+            {"dia": "LUN", "inicio": "09:30", "fin": "11:20"}
+          ]
+        },
+        {
+          "numero": 6,
+          "bloques": [
+            {"dia": "MIE", "inicio": "13:00", "fin": "14:50"}
+          ]
+        },
+        {
+          "numero": 7,
+          "bloques": [
+            {"dia": "MIE", "inicio": "15:00", "fin": "16:50"}
+          ]
+        },
+        {
+          "numero": 8,
+          "bloques": [
+            {"dia": "JUE", "inicio": "09:30", "fin": "11:20"}
+          ]
+        },
+        {
+          "numero": 5,
+          "bloques": [
+            {"dia": "MIE", "inicio": "09:30", "fin": "11:20"}
+          ]
+        },
+        {
+          "numero": 1,
+          "bloques": [
+            {"dia": "LUN", "inicio": "07:30", "fin": "09:20"}
+          ]
+        },
+        {
+          "numero": 2,
+          "bloques": [
+            {"dia": "LUN", "inicio": "09:30", "fin": "11:20"}
+          ]
+        },
+        {
+          "numero": 9,
+          "bloques": [
+            {"dia": "JUE", "inicio": "17:00", "fin": "18:50"}
+          ]
+        },
+        {
+          "numero": 6,
+          "bloques": [
+            {"dia": "MIE", "inicio": "13:00", "fin": "14:50"}
+          ]
+        },
+        {
+          "numero": 7,
+          "bloques": [
+            {"dia": "MIE", "inicio": "15:00", "fin": "16:50"}
+          ]
+        },
+        {
+          "numero": 8,
+          "bloques": [
+            {"dia": "JUE", "inicio": "09:30", "fin": "11:20"}
+          ]
+        }
+      ],
+      "requisitos": [],
+      "correquisito": null,
+      "choca_con_alguno": true,
+      "puede_matricular": true
+    },
+    {
+      "carrera": "Ingeniería Computadores",
+      "codigo": "SE1205",
+      "nombre": "Juegos y deportes en conjunto",
+      "creditos": 0,
+      "grupos": [
+        {
+          "numero": 1,
+          "bloques": [
+            {"dia": "LUN", "inicio": "09:30", "fin": "11:20"}
+          ]
+        },
+        {
+          "numero": 6,
+          "bloques": [
+            {"dia": "JUE", "inicio": "07:30", "fin": "09:20"}
+          ]
+        },
+        {
+          "numero": 5,
+          "bloques": [
+            {"dia": "MIE", "inicio": "09:30", "fin": "11:20"}
+          ]
+        },
+        {
+          "numero": 2,
+          "bloques": [
+            {"dia": "MAR", "inicio": "07:30", "fin": "09:20"}
+          ]
+        },
+        {
+          "numero": 1,
+          "bloques": [
+            {"dia": "LUN", "inicio": "09:30", "fin": "11:20"}
+          ]
+        },
+        {
+          "numero": 6,
+          "bloques": [
+            {"dia": "JUE", "inicio": "07:30", "fin": "09:20"}
+          ]
+        },
+        {
+          "numero": 7,
+          "bloques": [
+            {"dia": "JUE", "inicio": "09:30", "fin": "11:20"}
+          ]
+        }
+      ],
+      "requisitos": [],
+      "correquisito": null,
+      "choca_con_alguno": true,
+      "puede_matricular": true
+    },
+    {
+      "carrera": "Ingeniería Computadores",
+      "codigo": "SE1206",
+      "nombre": "Acondicionamiento físico",
+      "creditos": 0,
+      "grupos": [
+        {
+          "numero": 1,
+          "bloques": [
+            {"dia": "MAR", "inicio": "09:30", "fin": "11:20"}
+          ]
+        },
+        {
+          "numero": 5,
+          "bloques": [
+            {"dia": "LUN", "inicio": "07:30", "fin": "09:20"}
+          ]
+        },
+        {
+          "numero": 2,
+          "bloques": [
+            {"dia": "MAR", "inicio": "09:30", "fin": "11:20"}
+          ]
+        },
+        {
+          "numero": 6,
+          "bloques": [
+            {"dia": "VIE", "inicio": "13:00", "fin": "14:50"}
+          ]
+        }
+      ],
+      "requisitos": [],
+      "correquisito": null,
+      "choca_con_alguno": true,
+      "puede_matricular": true
+    },
+    {
+      "carrera": "Ingeniería Computadores",
+      "codigo": "SE1209",
+      "nombre": "Béisbol-softbol",
+      "creditos": 0,
+      "grupos": [
+        {
+          "numero": 1,
+          "bloques": [
+            {"dia": "LUN", "inicio": "07:30", "fin": "09:20"}
+          ]
+        },
+        {
+          "numero": 2,
+          "bloques": [
+            {"dia": "MAR", "inicio": "09:30", "fin": "11:20"}
+          ]
+        }
+      ],
+      "requisitos": [],
+      "correquisito": null,
+      "choca_con_alguno": true,
+      "puede_matricular": true
+    },
+    {
+      "carrera": "Ingeniería Computadores",
+      "codigo": "SE1218",
+      "nombre": "Ajedrez",
+      "creditos": 0,
+      "grupos": [
+        {
+          "numero": 1,
+          "bloques": [
+            {"dia": "MAR", "inicio": "09:30", "fin": "11:20"}
+          ]
+        },
+        {
+          "numero": 1,
+          "bloques": [
+            {"dia": "MAR", "inicio": "09:30", "fin": "11:20"}
+          ]
+        }
+      ],
+      "requisitos": [],
+      "correquisito": null,
+      "choca_con_alguno": true,
+      "puede_matricular": true
+    },
+    {
+      "carrera": "Ingeniería Computadores",
+      "codigo": "SE1219",
+      "nombre": "Baloncesto recreativo",
+      "creditos": 0,
+      "grupos": [
+        {
+          "numero": 1,
+          "bloques": [
+            {"dia": "LUN", "inicio": "07:30", "fin": "09:20"}
+          ]
+        },
+        {
+          "numero": 2,
+          "bloques": [
+            {"dia": "MAR", "inicio": "15:00", "fin": "16:50"}
+          ]
+        }
+      ],
+      "requisitos": [],
+      "correquisito": null,
+      "choca_con_alguno": true,
+      "puede_matricular": true
+    },
+    {
+      "carrera": "Ingeniería Computadores",
+      "codigo": "SE1221",
+      "nombre": "Futbol I",
+      "creditos": 0,
+      "grupos": [
+        {
+          "numero": 1,
+          "bloques": [
+            {"dia": "MAR", "inicio": "09:30", "fin": "11:20"}
+          ]
+        },
+        {
+          "numero": 1,
+          "bloques": [
+            {"dia": "MAR", "inicio": "09:30", "fin": "11:20"}
+          ]
+        }
+      ],
+      "requisitos": [],
+      "correquisito": null,
+      "choca_con_alguno": true,
+      "puede_matricular": true
+    },
+    {
+      "carrera": "Ingeniería Computadores",
+      "codigo": "SE1222",
+      "nombre": "Futbol sala",
+      "creditos": 0,
+      "grupos": [
+        {
+          "numero": 1,
+          "bloques": [
+            {"dia": "MIE", "inicio": "09:30", "fin": "11:20"}
+          ]
+        },
+        {
+          "numero": 2,
+          "bloques": [
+            {"dia": "VIE", "inicio": "09:30", "fin": "11:20"}
+          ]
+        },
+        {
+          "numero": 1,
+          "bloques": [
+            {"dia": "MIE", "inicio": "09:30", "fin": "11:20"}
+          ]
+        },
+        {
+          "numero": 2,
+          "bloques": [
+            {"dia": "VIE", "inicio": "09:30", "fin": "11:20"}
+          ]
+        }
+      ],
+      "requisitos": [],
+      "correquisito": null,
+      "choca_con_alguno": true,
+      "puede_matricular": true
+    },
+    {
+      "carrera": "Ingeniería Computadores",
+      "codigo": "SO4604",
+      "nombre": "Seguridad y salud ocupacional",
+      "creditos": 3,
+      "grupos": [
+        {
+          "numero": 2,
+          "bloques": [
+            {"dia": "JUE", "inicio": "13:00", "fin": "15:50"}
+          ]
+        },
+        {
+          "numero": 1,
+          "bloques": [
+            {"dia": "LUN", "inicio": "07:30", "fin": "10:20"}
+          ]
+        },
+        {
+          "numero": 3,
+          "bloques": [
+            {"dia": "JUE", "inicio": "17:00", "fin": "19:50"}
+          ]
+        },
+        {
+          "numero": 4,
+          "bloques": [
+            {"dia": "MIE", "inicio": "13:00", "fin": "15:50"}
+          ]
+        },
+        {
+          "numero": 5,
+          "bloques": [
+            {"dia": "VIE", "inicio": "07:30", "fin": "10:20"}
+          ]
+        }
+      ],
+      "requisitos": ["FI1102"],
+      "correquisito": null,
+      "choca_con_alguno": true,
+      "puede_matricular": false
+    }
+  ]
+}

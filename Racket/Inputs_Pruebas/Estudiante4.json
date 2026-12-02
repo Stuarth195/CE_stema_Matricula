@@ -1,0 +1,45 @@
+{
+  "carnet": "2022011223",
+  "cursos_interes": [
+    {
+      "codigo": "EL2113",
+      "grupos": [
+        4,
+        5
+      ]
+    },
+    {
+      "codigo": "SE1100",
+      "grupos": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "codigo": "CS2101",
+      "grupos": [
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "codigo": "MA2404",
+      "grupos": [
+        1,
+        4,
+        6
+      ]
+    },
+    {
+      "codigo": "IC3101",
+      "grupos": [
+        1,
+        3
+      ]
+    }
+  ],
+  "creditos_min": 10,
+  "creditos_max": 18
+}

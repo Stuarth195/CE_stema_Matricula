@@ -1,0 +1,18 @@
+{
+  "carnet": "2024123456",
+  "nombre": "Estudiante CE 1",
+  "carrera": "Ingeniería en Computadores",
+  "cursos_aprobados": [
+    "CE1101", "CE1104", "MA1102", "MA1403", "QU1106", "QU1102",
+    "CE1103", "CE1105", "FI1101", "FI1201", "MA1103"
+  ],
+  "cursos_interes": [
+    { "codigo": "CE2103", "grupos": [1] },
+    { "codigo": "EL2113", "grupos": [1, 2, 3] },
+    { "codigo": "FI1102", "grupos": [1, 2, 3] },
+    { "codigo": "MA2104", "grupos": [1, 2, 4] },
+    { "codigo": "CS2101", "grupos": [1, 2, 3] }
+  ],
+  "creditos_min": 12,
+  "creditos_max": 18
+}

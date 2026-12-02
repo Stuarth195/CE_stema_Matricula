@@ -11,7 +11,7 @@ static void minutos_a_hora(int minutos, char *buffer, size_t tam) {
     snprintf(buffer, tam, "%02d:%02d", minutos / 60, minutos % 60);
 }
 
-//Escapa comillas y backslashes para que el string sea JSON valido
+// Escapa comillas y backslashes para que el string sea JSON valido
 static void escribir_json_string(FILE *f, const char *s) {
     fputc('"', f);
     for (const char *p = s; *p != '\0'; p++) {
@@ -43,7 +43,7 @@ void marcar_matriculables(Curso *catalogo, int total_cursos,
     }
 }
 
-//--- Sub-parte: bloque individual dentro de un grupo 
+// --- Sub-parte: bloque individual dentro de un grupo 
 static void escribir_bloque(FILE *f, const Bloque *b, int indent) {
     if (b->dia == -1) {
         fprintf(f, "%*s{\"dia\": null, \"inicio\": null, \"fin\": null}", indent, "");
@@ -74,7 +74,7 @@ static void escribir_grupo(FILE *f, const Grupo *g, int indent) {
     fprintf(f, "%*s}", indent, "");
 }
 
-//--- Parte principal: un curso completo, con sus sub-partes anidadas 
+// --- Parte principal: un curso completo, con sus sub-partes anidadas 
 static void escribir_curso(FILE *f, const Curso *c, int indent) {
     fprintf(f, "%*s{\n", indent, "");
 
@@ -92,6 +92,11 @@ static void escribir_curso(FILE *f, const Curso *c, int indent) {
     fprintf(f, ",\n");
 
     fprintf(f, "%*s\"creditos\": %d,\n", indent + 2, "", c->creditos);
+    fprintf(f, "%*s\"bloque\": %d,\n", indent + 2, "", c->bloque);
+
+    fprintf(f, "%*s\"area\": ", indent + 2, "");
+    escribir_json_string(f, c->area);
+    fprintf(f, ",\n");
 
     // Sub-parte: grupos -> bloques 
     fprintf(f, "%*s\"grupos\": [\n", indent + 2, "");
@@ -129,6 +134,7 @@ static void escribir_curso(FILE *f, const Curso *c, int indent) {
 
     fprintf(f, "%*s}", indent, "");
 }
+
 // --- Parte final: exportar todo el catalogo a un archivo JSON
 void exportar_catalogo_json(const char *path, const Curso *catalogo, int total_cursos) {
     FILE *f = fopen(path, "w");

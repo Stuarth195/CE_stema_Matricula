@@ -3,8 +3,8 @@
 
 #define MAX_LINE_LENGTH 2048
 #define MAX_CURSOS 512
-#define MAX_GRUPOS 16
-#define CSV_FIELD_COUNT 14
+#define MAX_GRUPOS 64
+#define CSV_FIELD_COUNT 16
 #define CSV_FIELD_SIZE 64
 
 #endif
