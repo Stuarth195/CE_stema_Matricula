@@ -42,12 +42,32 @@ public sealed class CatalogoAdapter
                 dto.Creditos,
                 dto.Area,
                 dto.Carrera,
-                dto.PuedeMatricular,
+                ParsearBoolFlexible(dto.PuedeMatricular, porDefecto: false),
                 dto.Requisitos,
-                dto.Correquisito));
+                dto.Correquisito,
+                dto.Bloque));
         }
 
         return new CatalogoCursos(cursos);
+    }
+
+    private static bool ParsearBoolFlexible(JsonElement? elemento, bool porDefecto)
+    {
+        if (elemento is not { } el) return porDefecto;
+
+        return el.ValueKind switch
+        {
+            JsonValueKind.True => true,
+            JsonValueKind.False => false,
+            JsonValueKind.Number => el.TryGetInt32(out int n) ? n != 0 : porDefecto,
+            JsonValueKind.String => el.GetString()?.Trim().ToLowerInvariant() switch
+            {
+                "true" or "1" or "si" or "sí" => true,
+                "false" or "0" or "no" => false,
+                _ => porDefecto
+            },
+            _ => porDefecto
+        };
     }
 
     private sealed class CatalogoRoot
@@ -62,8 +82,9 @@ public sealed class CatalogoAdapter
         [JsonPropertyName("creditos")] public int Creditos { get; set; }
         [JsonPropertyName("area")] public string Area { get; set; } = "";
         [JsonPropertyName("carrera")] public string Carrera { get; set; } = "";
+        [JsonPropertyName("bloque")] public int Bloque { get; set; }
         [JsonPropertyName("requisitos")] public List<string> Requisitos { get; set; } = new();
         [JsonPropertyName("correquisito")] public string? Correquisito { get; set; }
-        [JsonPropertyName("puede_matricular")] public bool PuedeMatricular { get; set; }
+        [JsonPropertyName("puede_matricular")] public JsonElement? PuedeMatricular { get; set; }
     }
 }

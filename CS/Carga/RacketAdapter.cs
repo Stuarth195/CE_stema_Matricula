@@ -1,3 +1,4 @@
+using System.Globalization;
 using System.Text.Json;
 using System.Text.Json.Serialization;
 using CS.Dominio;
@@ -6,6 +7,8 @@ namespace CS.Carga;
 
 public sealed class RacketAdapter : ICombinacionSource
 {
+    private static readonly string[] FormatosHora = ["HH:mm", "H:mm"];
+
     private readonly string _ruta;
     private readonly CatalogoCursos _catalogo;
 
@@ -71,9 +74,10 @@ public sealed class RacketAdapter : ICombinacionSource
             par.Curso.Creditos,
             par.Curso.Area,
             par.Curso.Carrera,
-            puedeMatricular: par.Curso.PuedeMatricular != 0,
+            puedeMatricular: ParsearBoolFlexible(par.Curso.PuedeMatricular, porDefecto: true),
             requisitos: par.Curso.Requisitos,
-            correquisito: par.Curso.Correquisito);
+            correquisito: par.Curso.Correquisito,
+            bloque: par.Curso.Bloque);
 
         Curso curso = cursoRacket;
         if (_catalogo.Contiene(par.Curso.Codigo))
@@ -97,9 +101,33 @@ public sealed class RacketAdapter : ICombinacionSource
         return new Grupo(par.Grupo.Numero, curso, bloques);
     }
 
+    private static bool ParsearBoolFlexible(JsonElement? elemento, bool porDefecto)
+    {
+        if (elemento is not { } el) return porDefecto;
+
+        return el.ValueKind switch
+        {
+            JsonValueKind.True => true,
+            JsonValueKind.False => false,
+            JsonValueKind.Number => el.TryGetInt32(out int n) ? n != 0 : porDefecto,
+            JsonValueKind.String => el.GetString()?.Trim().ToLowerInvariant() switch
+            {
+                "true" or "1" or "si" or "sí" => true,
+                "false" or "0" or "no" => false,
+                _ => porDefecto
+            },
+            _ => porDefecto
+        };
+    }
+
     private static TimeOnly ParsearHora(string hhmm)
     {
-        if (!TimeOnly.TryParseExact(hhmm, "HH:mm", out var t))
+        if (!TimeOnly.TryParseExact(
+                hhmm.Trim(),
+                FormatosHora,
+                CultureInfo.InvariantCulture,
+                DateTimeStyles.None,
+                out var t))
             throw new FormatException($"Hora inválida: '{hhmm}'");
         return t;
     }
@@ -139,8 +167,9 @@ public sealed class RacketAdapter : ICombinacionSource
         [JsonPropertyName("creditos")] public int Creditos { get; set; }
         [JsonPropertyName("area")] public string Area { get; set; } = "";
         [JsonPropertyName("carrera")] public string Carrera { get; set; } = "";
+        [JsonPropertyName("bloque")] public int Bloque { get; set; }
         [JsonPropertyName("requisitos")] public List<string> Requisitos { get; set; } = new();
         [JsonPropertyName("correquisito")] public string? Correquisito { get; set; }
-        [JsonPropertyName("puede_matricular")] public int PuedeMatricular { get; set; } = 1;
+        [JsonPropertyName("puede_matricular")] public JsonElement? PuedeMatricular { get; set; }
     }
 }
