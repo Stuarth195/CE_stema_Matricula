@@ -297,13 +297,12 @@ Si persiste un empate, la clase base compara los identificadores en orden ascend
 
 ## 7. Compilación y ejecución durante el desarrollo
 
-Todos los comandos de esta sección y de las siguientes se ejecutan en **PowerShell, desde la raíz del repositorio**, es decir, la carpeta que contiene `CS` y `CEstema_Matricula_GUI`.
+Los comandos de compilación, ejecución y publicación de la GUI se ejecutan en **PowerShell, desde la carpeta que contiene la subcarpeta `CEstema_Matricula_GUI` con el archivo `.csproj`**. Según la estructura de la sección 3, esta carpeta corresponde a `Repositorio/CEstema_Matricula_GUI/`.
 
-Definir la ruta del proyecto gráfico (repetir si se abre una terminal nueva):
+Verificar la ruta relativa del proyecto gráfico desde la terminal:
 
 ```powershell
-$gui = '.\CEstema_Matricula_GUI\CEstema_Matricula_GUI\CEstema_Matricula_GUI.csproj'
-Test-Path $gui
+Test-Path .\CEstema_Matricula_GUI\CEstema_Matricula_GUI.csproj
 ```
 
 El último comando debe devolver `True`. Se debe utilizar el `.csproj` gráfico, no el de consola ni el de pruebas.
@@ -311,8 +310,8 @@ El último comando debe devolver `True`. Se debe utilizar el `.csproj` gráfico,
 ### 7.1. Restaurar y compilar
 
 ```powershell
-dotnet restore $gui
-dotnet build $gui -c Debug
+dotnet restore .\CEstema_Matricula_GUI\CEstema_Matricula_GUI.csproj
+dotnet build .\CEstema_Matricula_GUI\CEstema_Matricula_GUI.csproj -c Debug
 ```
 
 La referencia a `CS.csproj` permite compilar automáticamente el dominio, los adaptadores y la Strategy junto con la aplicación. La compilación Debug incluye los componentes de prueba internos y los mensajes de depuración.
@@ -320,7 +319,7 @@ La referencia a `CS.csproj` permite compilar automáticamente el dominio, los ad
 ### 7.2. Ejecutar desde terminal
 
 ```powershell
-dotnet run --project $gui -c Debug
+dotnet run --project .\CEstema_Matricula_GUI\CEstema_Matricula_GUI.csproj -c Debug
 ```
 
 ### 7.3. Ejecutar desde Visual Studio
@@ -334,8 +333,7 @@ La ventana **Salida → Depuración** permite consultar los mensajes `[INFO]`, `
 ### 7.4. Compilar en Release
 
 ```powershell
-dotnet build $gui -c Release
-dotnet run --project $gui -c Release
+dotnet build .\CEstema_Matricula_GUI\CEstema_Matricula_GUI.csproj -c Release
 ```
 
 La configuración Release utiliza los mismos adaptadores y estrategias definitivos, pero excluye las pruebas internas condicionadas mediante `#if DEBUG`. Debe comprobarse que la aplicación abre y permite cargar resultados antes de distribuirla.
@@ -346,10 +344,10 @@ La configuración Release utiliza los mismos adaptadores y estrategias definitiv
 
 Esta opción genera una publicación Release para Windows de 64 bits que incluye el entorno de ejecución de .NET. Permite utilizar la GUI sin instalar Visual Studio ni el SDK de .NET en el equipo de destino.
 
-Desde la raíz del repositorio, con `$gui` definido como en la sección 7:
+Desde la misma carpeta indicada en la sección 7:
 
 ```powershell
-dotnet publish $gui -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -p:PublishTrimmed=false -p:DebugType=None -p:DebugSymbols=false -o .\artifacts\CEmestre-win-x64
+dotnet publish .\CEstema_Matricula_GUI\CEstema_Matricula_GUI.csproj -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -p:PublishTrimmed=false -p:DebugType=None -p:DebugSymbols=false -o .\Ejecutable
 ```
 
 | Opción | Propósito |
@@ -368,19 +366,19 @@ La primera publicación puede necesitar conexión a Internet para restaurar los 
 ### 8.2. Localizar y ejecutar el archivo publicado
 
 ```powershell
-Get-ChildItem .\artifacts\CEmestre-win-x64
+explorer .\Ejecutable
 ```
 
 Ubicación esperada del ejecutable:
 
 ```text
-artifacts/CEmestre-win-x64/CEstema_Matricula_GUI.exe
+Ejecutable/CEstema_Matricula_GUI.exe
 ```
 
 Para abrir la aplicación, basta con hacer doble clic sobre `CEstema_Matricula_GUI.exe` desde el Explorador de archivos. Alternativamente:
 
 ```powershell
-& '.\artifacts\CEmestre-win-x64\CEstema_Matricula_GUI.exe'
+& '.\Ejecutable\CEstema_Matricula_GUI.exe'
 ```
 
 La publicación está diseñada para concentrar las dependencias en el ejecutable. Si se generan archivos adicionales necesarios para la ejecución, deben conservarse junto al `.exe`. Antes de distribuir, probar la publicación desde una carpeta independiente del código fuente.
@@ -392,7 +390,7 @@ Los JSON de entrada se mantienen como archivos externos; no deben incorporarse a
 Si el equipo de destino ya tiene instalado **.NET Desktop Runtime 8.0 para Windows x64**, puede utilizarse una publicación más pequeña:
 
 ```powershell
-dotnet publish $gui -c Release -r win-x64 --self-contained false -o .\artifacts\CEmestre-framework
+dotnet publish .\CEstema_Matricula_GUI\CEstema_Matricula_GUI.csproj -c Release -r win-x64 --self-contained false -o .\artifacts\CEmestre-framework
 ```
 
 En esta modalidad se distribuye la carpeta publicada completa, no solamente el `.exe`, ya que contiene dependencias requeridas para su ejecución.
@@ -423,12 +421,14 @@ El proyecto xUnit contiene pruebas de invariantes del dominio, métricas, lectur
 
 ### 10.2. Pruebas internas de la GUI
 
+Desde la carpeta indicada en la sección 7:
+
 ```powershell
 # Controlador e interfaz con escenarios simulados
-dotnet run --project $gui -c Debug -- --pruebas
+dotnet run --project .\CEstema_Matricula_GUI\CEstema_Matricula_GUI.csproj -c Debug -- --pruebas
 
 # Adaptadores reales y mapeador con archivos de prueba controlados
-dotnet run --project $gui -c Debug -- --pruebas-carga
+dotnet run --project .\CEstema_Matricula_GUI\CEstema_Matricula_GUI.csproj -c Debug -- --pruebas-carga
 ```
 
 `--pruebas` utiliza datos simulados para comprobar la carga, selección, reordenamiento, conservación de la selección y limpieza de listas. `--pruebas-carga` verifica el servicio de carga y el mapeo con JSON temporales, incluyendo entradas inválidas; si finaliza correctamente, continúa hacia la aplicación normal.
@@ -453,11 +453,11 @@ Las pruebas automatizadas complementan, pero no sustituyen, la ejecución de la 
 | Problema | Acción recomendada |
 | --- | --- |
 | `dotnet` no se reconoce. | Instalar .NET SDK 8.0 para compilar o publicar. |
-| No se encuentra el proyecto. | Ejecutar los comandos desde la raíz del repositorio y verificar `$gui` con `Test-Path`. |
+| No se encuentra el proyecto. | Ejecutar los comandos desde la carpeta indicada en la sección 7 y verificar la ruta relativa con `Test-Path`. |
 | No se encuentra un archivo asociado. | Conservar juntos los JSON de la misma ejecución, con sus nombres originales. |
 | JSON inválido o resultados pendientes. | Revisar los archivos de entrada y utilizar un conjunto completo de resultados de la misma ejecución. |
 | Se muestran advertencias de nulabilidad (`CS86xx`). | Revisar las advertencias del compilador; no impiden por sí solas la compilación, pero pueden señalar riesgos durante la ejecución. |
 | Se solicita instalar .NET al abrir el `.exe`. | Utilizar la publicación autocontenida o instalar .NET Desktop Runtime 8.0 para la publicación dependiente del framework. |
 | El `.exe` no abre al copiarlo desde `bin`. | Utilizar la salida de `dotnet publish`; conservar las dependencias de la modalidad elegida. |
 
-Los directorios generados (`bin/`, `obj/`, `.vs/` y la carpeta local `artifacts/`) no forman parte del código fuente. Se recomienda excluirlos del control de versiones y distribuir la publicación por separado cuando corresponda.
+Los directorios generados (`bin/`, `obj/`, `.vs/` y las carpetas locales `Ejecutable/` y `artifacts/`) no forman parte del código fuente. Se recomienda excluirlos del control de versiones y distribuir la publicación por separado cuando corresponda.
