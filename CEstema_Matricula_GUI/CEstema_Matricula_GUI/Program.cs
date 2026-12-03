@@ -1,10 +1,9 @@
 using System;
 using System.Windows.Forms;
-#if DEBUG
 using System.Diagnostics;
 using System.Linq;
 using CS.Dominio;
-#endif
+using CS.Ordenamiento;
 
 namespace CEstema_Matricula_GUI
 {
@@ -16,9 +15,9 @@ namespace CEstema_Matricula_GUI
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
 
-#if DEBUG
             try
             {
+#if DEBUG
                 // Ejecutar las pruebas aisladas de interfaz y controlador.
                 if (args.Contains("--pruebas"))
                 {
@@ -30,25 +29,48 @@ namespace CEstema_Matricula_GUI
                 if (args.Contains("--pruebas-carga"))
                     PruebasCargaReal.Ejecutar();
 
-                // Conectar la carga y el mapeo reales con criterios temporales.
+#endif
+
+                // Obtener las estrategias disponibles y asociarlas a identificadores únicos.
+                var criterios = OrdenadorCombinaciones.ObtenerCriteriosDisponibles();
+                var criteriosPorId = criterios.ToDictionary(
+                    criterio => criterio.GetType().Name, StringComparer.Ordinal);
+
+                // Preparar las opciones del selector sin trasladar la lógica a la vista.
+                var criteriosVista = criterios.Select(criterio =>
+                    new CriterioOrdenVista(criterio.GetType().Name, criterio.Nombre)).ToList();
+
+                // Inicializar el contexto Strategy con el primer criterio disponible.
+                var ordenador = new OrdenadorCombinaciones(criterios[0]);
+
+                Debug.WriteLine("[OK] Estrategias disponibles: " + criterios.Count);
+                foreach (var criterio in criterios)
+                    Debug.WriteLine("[INFO] Criterio: " + criterio.Nombre);
+
+                // Conectar la carga, el ordenamiento y el mapeo definitivos.
                 using (var formulario = new Form1())
                 using (var controlador = new ControladorInterfaz<Combinacion>(
                     formulario,
                     ServicioCarga.Cargar,
-                    (datos, criterio) => criterio switch
+                    (datos, identificador) =>
                     {
-                        "prueba_asc" => datos.OrderBy(c => c.Id).ToList(),
-                        "prueba_desc" => datos.OrderByDescending(c => c.Id).ToList(),
-                        _ => throw new ArgumentException("Criterio de prueba desconocido.")
+                        // Resolver la estrategia seleccionada por el usuario.
+                        if (!criteriosPorId.TryGetValue(identificador, out var estrategia))
+                            throw new ArgumentException("Criterio desconocido: " + identificador);
+
+                        // Intercambiar la estrategia sin recargar los archivos.
+                        ordenador.EstablecerCriterio(estrategia);
+                        Debug.WriteLine("[INFO] Estrategia activa: " + estrategia.Nombre);
+
+                        // Delegar el ordenamiento sin modificar la colección original.
+                        var resultado = ordenador.Ordenar(datos);
+                        Debug.WriteLine("[OK] Combinaciones ordenadas: " + resultado.Count);
+                        return resultado;
                     },
                     MapeadorVista.Convertir,
-                    new[]
-                    {
-                        new CriterioOrdenVista("prueba_asc", "ID ascendente (prueba)"),
-                        new CriterioOrdenVista("prueba_desc", "ID descendente (prueba)")
-                    }))
+                    criteriosVista))
                 {
-                    Debug.WriteLine("[INFO] Carga real; ordenamiento temporal de prueba.");
+                    Debug.WriteLine("[OK] Integración de componentes completada.");
                     Application.Run(formulario);
                 }
             }
@@ -58,11 +80,6 @@ namespace CEstema_Matricula_GUI
                 MessageBox.Show(ex.Message, "Error de inicio", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 Environment.ExitCode = 1;
             }
-#else
-            // Evitar distribuir la configuración de pruebas como integración definitiva.
-            MessageBox.Show("La conexión de los criterios definitivos de ordenamiento está pendiente.",
-                "Integración pendiente", MessageBoxButtons.OK, MessageBoxIcon.Information);
-#endif
         }
     }
 }
