@@ -45,7 +45,7 @@ public sealed class PrologAdapter
                 ? new Valida()
                 : new Rechazada(string.IsNullOrWhiteSpace(v.Razon) ? "rechazada" : v.Razon);
 
-            resultado.Add(new Combinacion(c.Id, c.Grupos, res, c.CarrerasOrigen));
+            resultado.Add(new Combinacion(c.Id, c.Grupos, res, c.CarrerasOrigen, v.DispersionBloques));
         }
 
         if (root.Resumen is not null)
@@ -72,6 +72,7 @@ public sealed class PrologAdapter
         [JsonPropertyName("id")] public int Id { get; set; }
         [JsonPropertyName("cumple")] public bool Cumple { get; set; }
         [JsonPropertyName("razon")] public string Razon { get; set; } = "";
+        [JsonPropertyName("dispersion_bloques")] public int? DispersionBloques { get; set; }
     }
 
     private sealed class ResumenDto

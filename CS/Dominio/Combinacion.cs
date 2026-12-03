@@ -2,6 +2,8 @@ namespace CS.Dominio;
 
 public sealed class Combinacion
 {
+    private readonly int? _dispersionBloquesProlog;
+
     public int Id { get; }
     public IReadOnlyList<Grupo> Grupos { get; }
     public ResultadoValidacion Resultado { get; }
@@ -11,12 +13,14 @@ public sealed class Combinacion
         int id,
         IEnumerable<Grupo> grupos,
         ResultadoValidacion resultado,
-        IEnumerable<string>? carrerasOrigen = null)
+        IEnumerable<string>? carrerasOrigen = null,
+        int? dispersionBloques = null)
     {
         Id = id;
         Grupos = grupos.ToList().AsReadOnly();
         Resultado = resultado ?? throw new ArgumentNullException(nameof(resultado));
         CarrerasOrigen = (carrerasOrigen ?? Enumerable.Empty<string>()).ToList().AsReadOnly();
+        _dispersionBloquesProlog = dispersionBloques;
     }
 
     public int CreditosTotales => Grupos.Sum(g => g.Curso.Creditos);
@@ -49,6 +53,21 @@ public sealed class Combinacion
               .Select(b => b.HoraInicio.Hour * 60 + b.HoraInicio.Minute)
               .DefaultIfEmpty(0)
               .Average();
+
+    public int BloqueMin =>
+        Grupos.Select(g => g.Curso.Bloque)
+              .Where(b => b > 0)
+              .DefaultIfEmpty(0)
+              .Min();
+
+    public int BloqueMax =>
+        Grupos.Select(g => g.Curso.Bloque)
+              .Where(b => b > 0)
+              .DefaultIfEmpty(0)
+              .Max();
+
+    public int DispersionBloques =>
+        _dispersionBloquesProlog ?? (BloqueMax > 0 && BloqueMin > 0 ? BloqueMax - BloqueMin : 0);
 
     public override string ToString() =>
         $"#{Id} — {(Resultado.EsValida ? "VÁLIDA" : Resultado.EstaPendiente ? "PENDIENTE" : "RECHAZADA: " + Resultado.Razon)} " +
